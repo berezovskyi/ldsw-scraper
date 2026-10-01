@@ -1,52 +1,47 @@
-<?xml version="1.0" encoding="utf-16"?>
-<!DOCTYPE rdf:RDF [
-	<!ENTITY rdf 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
-	<!ENTITY rdfs 'http://www.w3.org/2000/01/rdf-schema#'>
-	<!ENTITY xsd 'http://www.w3.org/2001/XMLSchema#'>
-]>
+<?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:ns0="http://www.w3.org/2002/07/owl#" xmlns:ns1="https://posccaesar.org/metadata/" xmlns:ns2="https://posccaesar.org/metadata/log/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/rights">
-    <rdfs:label rdf:datatype="&xsd;string">rights</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rights</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor">
-    <rdfs:label rdf:datatype="&xsd;string">contributor</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contributor</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator">
-    <rdfs:label rdf:datatype="&xsd;string">creator</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">creator</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
-    <rdfs:label rdf:datatype="&xsd;string">description</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">description</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued">
-    <rdfs:label rdf:datatype="&xsd;string">issued</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">issued</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
-    <rdfs:label rdf:datatype="&xsd;string">license</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">license</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified">
-    <rdfs:label rdf:datatype="&xsd;string">modified</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">modified</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher">
-    <rdfs:label rdf:datatype="&xsd;string">publisher</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">publisher</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/title">
-    <rdfs:label rdf:datatype="&xsd;string">title</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">title</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/createdBy">
-    <rdfs:label rdf:datatype="&xsd;string">Created by</rdfs:label>
-    <rdfs:label rdf:datatype="&xsd;string">createdBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Created by</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">createdBy</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/hasEarlierVersion">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/lastUpdateOn">
-    <rdfs:label rdf:datatype="&xsd;string">lastUpdateOn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lastUpdateOn</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/previousVersion">
-    <rdfs:label rdf:datatype="&xsd;string">previousVersion</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">previousVersion</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/lis14/ont/core">
-    <ns3:rights rdf:datatype="&xsd;string" xmlns:ns3="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns3:rights>
+    <ns3:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns3="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns3:rights>
     <ns4:contributor rdf:resource="https://orcid.org/0000-0001-8076-7460" xmlns:ns4="http://purl.org/dc/terms/" />
     <ns5:contributor rdf:resource="https://orcid.org/0000-0002-4174-4634" xmlns:ns5="http://purl.org/dc/terms/" />
     <ns6:contributor rdf:resource="https://orcid.org/0000-0002-5509-8899" xmlns:ns6="http://purl.org/dc/terms/" />
@@ -61,21 +56,21 @@
     <ns15:contributor rdf:resource="https://orcid.org/0009-0008-9403-4872" xmlns:ns15="http://purl.org/dc/terms/" />
     <ns16:contributor rdf:resource="https://orcid.org/0009-0009-4214-0355" xmlns:ns16="http://purl.org/dc/terms/" />
     <ns17:creator rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns17="http://purl.org/dc/terms/" />
-    <ns18:description rdf:datatype="&xsd;string" xmlns:ns18="http://purl.org/dc/terms/">The Industrial Data Ontology (IDO) is a Web Ontology Language (OWL) ontology. IDO is intended for building vocabularies and managing models which employ reference data libraries and exploit OWL DL. IDO is intended for use in all life cycle phases of industrial assets and processes.</ns18:description>
+    <ns18:description rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns18="http://purl.org/dc/terms/">The Industrial Data Ontology (IDO) is a Web Ontology Language (OWL) ontology. IDO is intended for building vocabularies and managing models which employ reference data libraries and exploit OWL DL. IDO is intended for use in all life cycle phases of industrial assets and processes.</ns18:description>
     <ns19:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns19="http://purl.org/dc/terms/" />
-    <ns20:modified rdf:datatype="&xsd;date" xmlns:ns20="http://purl.org/dc/terms/">2026-04-10</ns20:modified>
+    <ns20:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns20="http://purl.org/dc/terms/">2026-04-10</ns20:modified>
     <ns21:publisher rdf:resource="https://www.posccaesar.org/" xmlns:ns21="http://purl.org/dc/terms/" />
-    <ns22:title rdf:datatype="&xsd;string" xmlns:ns22="http://purl.org/dc/terms/">Industrial Data Ontology</ns22:title>
+    <ns22:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns22="http://purl.org/dc/terms/">Industrial Data Ontology</ns22:title>
     <ns23:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/1.0" xmlns:ns23="http://purl.org/pav/" />
     <ns24:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/2.0" xmlns:ns24="http://purl.org/pav/" />
     <ns25:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/3.0" xmlns:ns25="http://purl.org/pav/" />
     <ns26:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.0" xmlns:ns26="http://purl.org/pav/" />
     <ns27:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.1" xmlns:ns27="http://purl.org/pav/" />
-    <ns28:lastUpdateOn rdf:datatype="&xsd;dateTime" xmlns:ns28="http://purl.org/pav/">2026-04-10T16:00:00Z</ns28:lastUpdateOn>
+    <ns28:lastUpdateOn rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime" xmlns:ns28="http://purl.org/pav/">2026-04-10T16:00:00Z</ns28:lastUpdateOn>
     <ns29:previousVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.1" xmlns:ns29="http://purl.org/pav/" />
-    <rdfs:label rdf:datatype="&xsd;string">Industrial Data Ontology</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Industrial Data Ontology</rdfs:label>
     <ns0:versionIRI rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.2" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">4.2 FDIS proposal submitted April 2026</ns0:versionInfo>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4.2 FDIS proposal submitted April 2026</ns0:versionInfo>
   </ns0:Ontology>
   <ns1:Provenance rdf:about="http://rds.posccaesar.org/ontology/lis14/ont/core-provenance">
     <ns1:hasLogEntry rdf:resource="https://posccaesar.org/provisioning/logentry/966360d2-f255-4400-b1bd-8dbe8768916c" />
@@ -83,659 +78,659 @@
   </ns1:Provenance>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Activity">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Activity</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activity</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/ActivityProfile">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">ActivityProfile</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ActivityProfile</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Actual">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Actual</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Actual</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Capability">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Capability</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Capability</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Compound">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">MateriallyClassifiedObject</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MateriallyClassifiedObject</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Dependent">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Dependent</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dependent</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Disposition">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Disposition</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disposition</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Event">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Event</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Event</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Feature">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Feature</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Feature</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Function">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Function</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Function</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/FunctionalObject">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">FunctionalObject</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FunctionalObject</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/InanimatePhysicalObject">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">InanimatePhysicalObject</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InanimatePhysicalObject</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">InformationObject</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InformationObject</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Instant">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Instant</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Instant</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/InstantRegion">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">InstantRegion</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InstantRegion</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Interest">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Interest</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interest</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Interval">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Interval</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interval</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/IntervalRegion">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">IntervalRegion</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IntervalRegion</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/LineInSpace">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">LineInSpace</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LineInSpace</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Location">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Location</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Location</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/MaterialCompositionQuality">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">MaterialCompositionQuality</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MaterialCompositionQuality</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Object">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Object</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Object</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Organism">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Organism</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Organism</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Organization">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Organization</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Organization</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Person">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Person</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Person</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Phase">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Phase</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phase</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/PhaseQuality">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">PhaseQuality</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PhaseQuality</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalArtefact">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">PhysicalArtefact</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PhysicalArtefact</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">PhysicalObject</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PhysicalObject</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalQuantity">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">PhysicalQuantity</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PhysicalQuantity</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/PlaneInSpace">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">PlaneInSpace</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PlaneInSpace</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/PointInSpace">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">PointInSpace</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PointInSpace</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Potential">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Potential</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Potential</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Quality">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Quality</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quality</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">QualityDatum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">QualityDatum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Role">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Role</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/ScalarQuantityDatum">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">ScalarQuantityDatum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ScalarQuantityDatum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Scale">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Scale</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scale</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/ShapeQuality">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">ShapeQuality</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ShapeQuality</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Site">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Site</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Site</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/SpatialLocation">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">SpatialLocation</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SpatialLocation</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/SpatiotemporalRegion">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">SpatiotemporalRegion</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SpatiotemporalRegion</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Specified">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Specified</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Specified</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Stream">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Stream</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stream</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/System">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">System</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">System</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/Temporal">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">Temporal</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Temporal</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/TemporalDatum">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">TemporalDatum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TemporalDatum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/TemporalRegion">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">TemporalRegion</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TemporalRegion</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/UnitOfMeasure">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">UnitOfMeasure</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UnitOfMeasure</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/VolumeInSpace">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">VolumeInSpace</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VolumeInSpace</rdfs:label>
   </ns0:Class>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/activeParticipantIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">activeParticipantIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activeParticipantIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/activityBoundOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">activityBoundOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activityBoundOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/activityPartOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">activityPartOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activityPartOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/activityProfileOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">activityProfileOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activityProfileOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/after">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">after</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">after</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/arrangedPartOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">arrangedPartOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">arrangedPartOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/assembledPartOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">assembledPartOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">assembledPartOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/before">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">before</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">before</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/begins">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">begins</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">begins</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/capabilityOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">capabilityOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">capabilityOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/concretizedBy">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">concretizedBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">concretizedBy</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/concretizes">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">concretizes</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">concretizes</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:SymmetricProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/connectedTo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">connectedTo</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">connectedTo</rdfs:label>
   </ns0:SymmetricProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/consumedBy">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">consumedBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">consumedBy</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/consumes">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">consumes</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">consumes</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/containedBy">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">containedBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">containedBy</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/contains">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">contains</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contains</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/contentPartOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">contentPartOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contentPartOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/createdBy">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">createdBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">createdBy</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/creates">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">creates</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">creates</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:FunctionalProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/datumUOM">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">datumUOM</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datumUOM</rdfs:label>
   </ns0:FunctionalProperty>
   <ns0:FunctionalProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/datumValue">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">datumValue</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datumValue</rdfs:label>
   </ns0:FunctionalProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/determinesSite">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">determinesSite</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">determinesSite</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:SymmetricProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/directlyConnectedTo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">directlyConnectedTo</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">directlyConnectedTo</rdfs:label>
   </ns0:SymmetricProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/dispositionOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">dispositionOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dispositionOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/ends">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">ends</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ends</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/featureOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">featureOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">featureOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/functionOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">functionOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">functionOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/functionalPartOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">functionalPartOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">functionalPartOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasActiveParticipant">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasActiveParticipant</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasActiveParticipant</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityBound">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasActivityBound</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasActivityBound</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasActivityPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasActivityPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasActivityProfile">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasActivityProfile</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasActivityProfile</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasArrangedPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasArrangedPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasArrangedPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasAssembledPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasAssembledPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasAssembledPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasBeginning">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasBeginning</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasBeginning</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasCapability">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasCapability</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasCapability</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasContentPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasContentPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasContentPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasDisposition">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasDisposition</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasDisposition</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasEnding">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasEnding</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasEnding</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasFeature">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasFeature</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasFeature</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasFunction">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasFunction</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasFunction</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasFunctionalPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasFunctionalPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasFunctionalPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasInterest">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasInterest</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasInterest</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasMaterialPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasMaterialPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasMaterialPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipant">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasParticipant</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasParticipant</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasParticipantQualityQuantifiedAs">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasParticipantQualityQuantifiedAs</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasParticipantQualityQuantifiedAs</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasPassiveParticipant">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasPassiveParticipant</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasPassiveParticipant</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasPhysicalQuantity">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasPhysicalQuantity</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasPhysicalQuantity</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasPotential">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasPotential</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasPotential</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasPrimaryParticipant">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasPrimaryParticipant</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasPrimaryParticipant</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasQuality">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasQuality</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasQuality</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasQualityQuantifiedAs">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasQualityQuantifiedAs</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasQualityQuantifiedAs</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasResident">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasResident</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasResident</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasRole">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasRole</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasRole</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasSiteInside">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasSiteInside</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasSiteInside</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatialExtent">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasSpatialExtent</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasSpatialExtent</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasSpatiotemporalExtent">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasSpatiotemporalExtent</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasSpatiotemporalExtent</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasSubLocation">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasSubLocation</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasSubLocation</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalExtent">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasTemporalExtent</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasTemporalExtent</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalPart">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasTemporalPart</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasTemporalPart</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/hasTemporalRegion">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">hasTemporalRegion</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hasTemporalRegion</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">implementedBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implementedBy</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/implements">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">implements</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implements</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/interestOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">interestOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">interestOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/isAbout">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">isAbout</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">isAbout</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:SymmetricProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/locatedRelativeTo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">locatedRelativeTo</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">locatedRelativeTo</rdfs:label>
   </ns0:SymmetricProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/materialPartOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">materialPartOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">materialPartOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/mergedFrom">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">mergedFrom</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mergedFrom</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/occursIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">occursIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">occursIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:SymmetricProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/occursRelativeTo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">occursRelativeTo</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">occursRelativeTo</rdfs:label>
   </ns0:SymmetricProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/originatesFrom">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">originatesFrom</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">originatesFrom</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/partOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">partOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">partOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/participantIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">participantIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">participantIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/passiveParticipantIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">passiveParticipantIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">passiveParticipantIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/physicalQuantityOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">physicalQuantityOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">physicalQuantityOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/potentialOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">potentialOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">potentialOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/primaryParticipantIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">primaryParticipantIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primaryParticipantIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/profileOfQuality">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">profileOfQuality</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">profileOfQuality</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/profileQuantityDatum">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">profileQuantityDatum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">profileQuantityDatum</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/qualityOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">qualityOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">qualityOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/qualityProfiledIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">qualityProfiledIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">qualityProfiledIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantifiedAs">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">qualityQuantifiedAs</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">qualityQuantifiedAs</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:DatatypeProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/qualityQuantityValue">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">qualityQuantityValue</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">qualityQuantityValue</rdfs:label>
   </ns0:DatatypeProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQuality">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">quantifiesQuality</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">quantifiesQuality</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">quantifiesQualityOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">quantifiesQualityOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesQualityOfParticipantIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">quantifiesQualityOfParticipantIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">quantifiesQualityOfParticipantIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/quantifiesTemporalRegion">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">quantifiesTemporalRegion</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">quantifiesTemporalRegion</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/quantityDatumOfProfile">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">quantityDatumOfProfile</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">quantityDatumOfProfile</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/realizedIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">realizedIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">realizedIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/realizes">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">realizes</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">realizes</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/representedIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">representedIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">representedIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/residesIn">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">residesIn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">residesIn</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/roleOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">roleOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">roleOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/siteDeterminedBy">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">siteDeterminedBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">siteDeterminedBy</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/siteInsideOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">siteInsideOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">siteInsideOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/siteOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">siteOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">siteOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/spatialExtentOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">spatialExtentOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">spatialExtentOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/spatiotemporalExtentOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">spatiotemporalExtentOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">spatiotemporalExtentOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/splitFrom">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">splitFrom</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">splitFrom</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/subLocationOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">subLocationOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subLocationOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/temporalExtentOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">temporalExtentOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">temporalExtentOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/temporalPartOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">temporalPartOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">temporalPartOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/temporalRegionOf">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">temporalRegionOf</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">temporalRegionOf</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/temporalRegionQuantifiedAs">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">temporalRegionQuantifiedAs</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">temporalRegionQuantifiedAs</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:DatatypeProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/temporalValue">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">temporalValue</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">temporalValue</rdfs:label>
   </ns0:DatatypeProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/transformedFrom">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">transformedFrom</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">transformedFrom</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/lis14/rdl/uomOfDatum">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
-    <rdfs:label rdf:datatype="&xsd;string">uomOfDatum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">uomOfDatum</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/plm/ont/core">
     <ns30:status rdf:resource="http://ns.ottr.xyz/0.4/incomplete" xmlns:ns30="http://ns.ottr.xyz/0.4/" />
     <ns31:creator rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns31="http://purl.org/dc/elements/1.1/" />
-    <ns32:description rdf:datatype="&xsd;string" xmlns:ns32="http://purl.org/dc/elements/1.1/">Core ontology for PLM RDL. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns32:description>
-    <ns33:title rdf:datatype="&xsd;string" xmlns:ns33="http://purl.org/dc/elements/1.1/">core</ns33:title>
-    <ns34:issued rdf:datatype="&xsd;date" xmlns:ns34="http://purl.org/dc/terms/">2022-01-26</ns34:issued>
+    <ns32:description rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns32="http://purl.org/dc/elements/1.1/">Core ontology for PLM RDL. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns32:description>
+    <ns33:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns33="http://purl.org/dc/elements/1.1/">core</ns33:title>
+    <ns34:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns34="http://purl.org/dc/terms/">2022-01-26</ns34:issued>
     <ns35:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns35="http://purl.org/dc/terms/" />
-    <ns36:modified rdf:datatype="&xsd;date" xmlns:ns36="http://purl.org/dc/terms/">2022-09-26</ns36:modified>
+    <ns36:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns36="http://purl.org/dc/terms/">2022-09-26</ns36:modified>
     <ns37:publisher rdf:resource="http://www.posccaesar.org/" xmlns:ns37="http://purl.org/dc/terms/" />
     <ns38:createdBy rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns38="http://purl.org/pav/" />
     <ns39:hasPreviousVersion rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/core/0.9.0" xmlns:ns39="http://purl.org/pav/" />
-    <ns40:lastUpdateOn rdf:datatype="&xsd;dateTime" xmlns:ns40="http://purl.org/pav/">2022-09-26T23:40:00Z</ns40:lastUpdateOn>
-    <ns41:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns41="http://purl.org/vocab/vann/">rdl</ns41:preferredNamespacePrefix>
+    <ns40:lastUpdateOn rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime" xmlns:ns40="http://purl.org/pav/">2022-09-26T23:40:00Z</ns40:lastUpdateOn>
+    <ns41:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns41="http://purl.org/vocab/vann/">rdl</ns41:preferredNamespacePrefix>
     <ns42:preferredNamespaceUri rdf:resource="http://rds.posccaesar.org/ontology/plm/rdl/" xmlns:ns42="http://purl.org/vocab/vann/" />
     <ns43:exampleResource rdf:resource="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011" xmlns:ns43="http://rdfs.org/ns/void#" />
     <ns44:feature rdf:resource="http://www.w3.org/ns/formats/JSON-LD" xmlns:ns44="http://rdfs.org/ns/void#" />
@@ -744,108 +739,108 @@
     <ns47:feature rdf:resource="http://www.w3.org/ns/formats/RDF_XML" xmlns:ns47="http://rdfs.org/ns/void#" />
     <ns48:feature rdf:resource="http://www.w3.org/ns/formats/Turtle" xmlns:ns48="http://rdfs.org/ns/void#" />
     <ns49:sparqlEndpoint rdf:resource="https://rds.posccaesar.org/ontology/sparql" xmlns:ns49="http://rdfs.org/ns/void#" />
-    <rdfs:comment rdf:datatype="&xsd;string">Core ontology for PLM RDL. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
-    <rdfs:label rdf:datatype="&xsd;string">core</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Core ontology for PLM RDL. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">core</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:versionIRI rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/core/0.9.1" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.9.1</ns0:versionInfo>
-    <ns50:changeNote rdf:datatype="&xsd;string" xmlns:ns50="http://www.w3.org/2004/02/skos/core#">2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values.</ns50:changeNote>
-    <ns51:changeNote rdf:datatype="&xsd;string" xmlns:ns51="http://www.w3.org/2004/02/skos/core#">Moved definitions from core to chebi/uom.</ns51:changeNote>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.9.1</ns0:versionInfo>
+    <ns50:changeNote rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns50="http://www.w3.org/2004/02/skos/core#">2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values.</ns50:changeNote>
+    <ns51:changeNote rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns51="http://www.w3.org/2004/02/skos/core#">Moved definitions from core to chebi/uom.</ns51:changeNote>
     <ns52:homepage rdf:resource="http://rds.posccaesar.org/ontology/plm/doc/core" xmlns:ns52="http://xmlns.com/foaf/0.1/" />
   </ns0:Ontology>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty" />
   </ns0:ObjectProperty>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011">
-    <rdfs:label rdf:datatype="&xsd;string">Pumping</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pumping</rdfs:label>
   </ns0:Class>
-  <ns0:AnnotationProperty rdf:about="&rdfs;comment">
-    <rdfs:label rdf:datatype="&xsd;string">comment</rdfs:label>
+  <ns0:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#comment">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">comment</rdfs:label>
   </ns0:AnnotationProperty>
-  <ns0:AnnotationProperty rdf:about="&rdfs;label">
-    <rdfs:label rdf:datatype="&xsd;string">label</rdfs:label>
+  <ns0:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">label</rdfs:label>
   </ns0:AnnotationProperty>
-  <ns0:AnnotationProperty rdf:about="&rdfs;seeAlso">
-    <rdfs:label rdf:datatype="&xsd;string">see also</rdfs:label>
+  <ns0:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#seeAlso">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">see also</rdfs:label>
   </ns0:AnnotationProperty>
-  <rdfs:Datatype rdf:about="&xsd;date">
-    <rdf:type rdf:resource="&rdfs;Datatype" />
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype" />
   </rdfs:Datatype>
-  <rdfs:Datatype rdf:about="&xsd;dateTime">
-    <rdf:type rdf:resource="&rdfs;Datatype" />
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#dateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype" />
   </rdfs:Datatype>
   <ns0:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionInfo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition">
-    <rdfs:label rdf:datatype="&xsd;string">definition</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">definition</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/15926-4/4.0">
-    <rdfs:label rdf:datatype="&xsd;string">ISO 15926 Part 4: Core reference data - Edition 4</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISO 15926 Part 4: Core reference data - Edition 4</rdfs:label>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/fPVN/assignments/0.1.0/ont/core">
-    <ns53:rights rdf:datatype="&xsd;string" xmlns:ns53="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns53:rights>
+    <ns53:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns53="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns53:rights>
     <ns54:contributor rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns54="http://purl.org/dc/terms/" />
-    <ns55:created rdf:datatype="&xsd;date" xmlns:ns55="http://purl.org/dc/terms/">2026-05-06</ns55:created>
-    <ns56:creator rdf:datatype="&xsd;string" xmlns:ns56="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns56:creator>
-    <ns57:modified rdf:datatype="&xsd;date" xmlns:ns57="http://purl.org/dc/terms/">2026-06-06</ns57:modified>
-    <ns58:title rdf:datatype="&xsd;string" xmlns:ns58="http://purl.org/dc/terms/">Assignments fPVN Project</ns58:title>
-    <ns59:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns59="http://purl.org/vocab/vann/">ass</ns59:preferredNamespacePrefix>
+    <ns55:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns55="http://purl.org/dc/terms/">2026-05-06</ns55:created>
+    <ns56:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns56="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns56:creator>
+    <ns57:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns57="http://purl.org/dc/terms/">2026-06-06</ns57:modified>
+    <ns58:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns58="http://purl.org/dc/terms/">Assignments fPVN Project</ns58:title>
+    <ns59:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns59="http://purl.org/vocab/vann/">ass</ns59:preferredNamespacePrefix>
     <ns60:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/fPVN/assignments/0.1.0/rdl/" xmlns:ns60="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Assignments fPVN Project</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assignments fPVN Project</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/15926-4/4.0" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/fPVN/physicalEquipment/0.1.0/ont/core" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/fPVN/process/0.1.0/ont/core" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/fPVN/specifiedPlant/0.1.0/ont/core" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/fPVN/assignments/0.1.0/ont/core" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns61:definition rdf:datatype="&xsd;string" xmlns:ns61="http://www.w3.org/2004/02/skos/core#">Ontology for assigning properties of the fPVN project for DEXPI Pump life cycle story.</ns61:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns61:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns61="http://www.w3.org/2004/02/skos/core#">Ontology for assigning properties of the fPVN project for DEXPI Pump life cycle story.</ns61:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/fPVN/physicalEquipment/0.1.0/ont/core">
-    <ns62:rights rdf:datatype="&xsd;string" xmlns:ns62="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns62:rights>
+    <ns62:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns62="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns62:rights>
     <ns63:contributor rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns63="http://purl.org/dc/terms/" />
-    <ns64:created rdf:datatype="&xsd;date" xmlns:ns64="http://purl.org/dc/terms/">2026-05-08</ns64:created>
-    <ns65:creator rdf:datatype="&xsd;string" xmlns:ns65="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns65:creator>
-    <ns66:modified rdf:datatype="&xsd;date" xmlns:ns66="http://purl.org/dc/terms/">2026-06-05</ns66:modified>
-    <ns67:title rdf:datatype="&xsd;string" xmlns:ns67="http://purl.org/dc/terms/">Physical Equipment Classes fPVN Project</ns67:title>
-    <ns68:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns68="http://purl.org/vocab/vann/">pequi</ns68:preferredNamespacePrefix>
+    <ns64:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns64="http://purl.org/dc/terms/">2026-05-08</ns64:created>
+    <ns65:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns65="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns65:creator>
+    <ns66:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns66="http://purl.org/dc/terms/">2026-06-05</ns66:modified>
+    <ns67:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns67="http://purl.org/dc/terms/">Physical Equipment Classes fPVN Project</ns67:title>
+    <ns68:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns68="http://purl.org/vocab/vann/">pequi</ns68:preferredNamespacePrefix>
     <ns69:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/fPVN/physicalEquipment/0.1.0/rdl/" xmlns:ns69="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Physical Equipment Classes fPVN Project</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Physical Equipment Classes fPVN Project</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/15926-4/4.0" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/fPVN/properties/0.1.0/ont/core" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/fPVN/physicalEquipment/0.1.0/ont/core" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns70:definition rdf:datatype="&xsd;string" xmlns:ns70="http://www.w3.org/2004/02/skos/core#">Ontology for physical equipment classes of the fPVN project for DEXPI Pump life cycle story.</ns70:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns70:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns70="http://www.w3.org/2004/02/skos/core#">Ontology for physical equipment classes of the fPVN project for DEXPI Pump life cycle story.</ns70:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/fPVN/process/0.1.0/ont/core">
-    <ns71:rights rdf:datatype="&xsd;string" xmlns:ns71="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns71:rights>
+    <ns71:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns71="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns71:rights>
     <ns72:contributor rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns72="http://purl.org/dc/terms/" />
-    <ns73:created rdf:datatype="&xsd;date" xmlns:ns73="http://purl.org/dc/terms/">2026-05-05</ns73:created>
-    <ns74:creator rdf:datatype="&xsd;string" xmlns:ns74="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns74:creator>
-    <ns75:modified rdf:datatype="&xsd;date" xmlns:ns75="http://purl.org/dc/terms/">2026-06-05</ns75:modified>
-    <ns76:title rdf:datatype="&xsd;string" xmlns:ns76="http://purl.org/dc/terms/">Process Classes fPVN Project</ns76:title>
-    <ns77:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns77="http://purl.org/vocab/vann/">proc</ns77:preferredNamespacePrefix>
+    <ns73:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns73="http://purl.org/dc/terms/">2026-05-05</ns73:created>
+    <ns74:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns74="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns74:creator>
+    <ns75:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns75="http://purl.org/dc/terms/">2026-06-05</ns75:modified>
+    <ns76:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns76="http://purl.org/dc/terms/">Process Classes fPVN Project</ns76:title>
+    <ns77:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns77="http://purl.org/vocab/vann/">proc</ns77:preferredNamespacePrefix>
     <ns78:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/fPVN/process/0.1.0/rdl/" xmlns:ns78="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Process Classes fPVN Project</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Process Classes fPVN Project</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/15926-4/4.0" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/IDO/ontology-for-process-description/0.2.0/ont/ext" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/fPVN/process/0.1.0/ont/core" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns79:definition rdf:datatype="&xsd;string" xmlns:ns79="http://www.w3.org/2004/02/skos/core#">Ontology for process classes of the fPVN project for DEXPI Pump life cycle story.</ns79:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns79:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns79="http://www.w3.org/2004/02/skos/core#">Ontology for process classes of the fPVN project for DEXPI Pump life cycle story.</ns79:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/fPVN/properties/0.1.0/ont/core">
-    <ns80:rights rdf:datatype="&xsd;string" xmlns:ns80="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns80:rights>
+    <ns80:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns80="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns80:rights>
     <ns81:contributor rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns81="http://purl.org/dc/terms/" />
-    <ns82:created rdf:datatype="&xsd;date" xmlns:ns82="http://purl.org/dc/terms/">2026-05-06</ns82:created>
-    <ns83:creator rdf:datatype="&xsd;string" xmlns:ns83="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns83:creator>
-    <ns84:modified rdf:datatype="&xsd;date" xmlns:ns84="http://purl.org/dc/terms/">2026-06-06</ns84:modified>
-    <ns85:title rdf:datatype="&xsd;string" xmlns:ns85="http://purl.org/dc/terms/">Properties fPVN project</ns85:title>
-    <ns86:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns86="http://purl.org/vocab/vann/">fpvn-prop</ns86:preferredNamespacePrefix>
+    <ns82:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns82="http://purl.org/dc/terms/">2026-05-06</ns82:created>
+    <ns83:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns83="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns83:creator>
+    <ns84:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns84="http://purl.org/dc/terms/">2026-06-06</ns84:modified>
+    <ns85:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns85="http://purl.org/dc/terms/">Properties fPVN project</ns85:title>
+    <ns86:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns86="http://purl.org/vocab/vann/">fpvn-prop</ns86:preferredNamespacePrefix>
     <ns87:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/fPVN/properties/0.1.0/rdl/" xmlns:ns87="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Properties fPVN project</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Properties fPVN project</rdfs:label>
     <ns0:imports rdf:resource="http://qudt.org/3.1.5/schema/qudt" />
     <ns0:imports rdf:resource="http://qudt.org/3.1.5/vocab/dimensionvector" />
     <ns0:imports rdf:resource="http://qudt.org/3.1.5/vocab/quantitykind" />
@@ -859,19 +854,19 @@
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/qudt-qk-extension/0.1.0/ont/ext" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/qudt-unit-extension/0.1.0/ont/ext" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/fPVN/properties/0.1.0/ont/core" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns88:definition rdf:datatype="&xsd;string" xmlns:ns88="http://www.w3.org/2004/02/skos/core#">Ontology for Properties of the fPVN project for DEXPI Pump life cycle story</ns88:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns88:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns88="http://www.w3.org/2004/02/skos/core#">Ontology for Properties of the fPVN project for DEXPI Pump life cycle story</ns88:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/fPVN/pump-life-cycle/0.1.0/ont/inst">
-    <ns89:rights rdf:datatype="&xsd;string" xmlns:ns89="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns89:rights>
+    <ns89:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns89="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns89:rights>
     <ns90:contributor rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns90="http://purl.org/dc/terms/" />
-    <ns91:created rdf:datatype="&xsd;date" xmlns:ns91="http://purl.org/dc/terms/">2026-05-08</ns91:created>
-    <ns92:creator rdf:datatype="&xsd;string" xmlns:ns92="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns92:creator>
-    <ns93:modified rdf:datatype="&xsd;date" xmlns:ns93="http://purl.org/dc/terms/">2026-06-06</ns93:modified>
-    <ns94:title rdf:datatype="&xsd;string" xmlns:ns94="http://purl.org/dc/terms/">Pump Life Cycle Instances</ns94:title>
-    <ns95:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns95="http://purl.org/vocab/vann/">dexpifi</ns95:preferredNamespacePrefix>
+    <ns91:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns91="http://purl.org/dc/terms/">2026-05-08</ns91:created>
+    <ns92:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns92="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns92:creator>
+    <ns93:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns93="http://purl.org/dc/terms/">2026-06-06</ns93:modified>
+    <ns94:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns94="http://purl.org/dc/terms/">Pump Life Cycle Instances</ns94:title>
+    <ns95:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns95="http://purl.org/vocab/vann/">dexpifi</ns95:preferredNamespacePrefix>
     <ns96:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/fPVN/pump-life-cycle/0.1.0/rdl/" xmlns:ns96="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Pump Life Cycle Instances</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pump Life Cycle Instances</rdfs:label>
     <ns0:imports rdf:resource="http://qudt.org/3.1.5/vocab/quantitykind" />
     <ns0:imports rdf:resource="http://qudt.org/3.1.5/vocab/unit" />
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
@@ -889,61 +884,61 @@
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/qudt-qk-extension/0.1.0/ont/ext" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/qudt-unit-extension/0.1.0/ont/ext" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/fPVN/pump-life-cycle/0.1.0/ont/inst" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns97:definition rdf:datatype="&xsd;string" xmlns:ns97="http://www.w3.org/2004/02/skos/core#">Ontology for instances of the fPVN project for DEXPI Pump life cycle story.</ns97:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns97:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns97="http://www.w3.org/2004/02/skos/core#">Ontology for instances of the fPVN project for DEXPI Pump life cycle story.</ns97:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/fPVN/specifiedPlant/0.1.0/ont/core">
-    <ns98:rights rdf:datatype="&xsd;string" xmlns:ns98="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns98:rights>
+    <ns98:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns98="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns98:rights>
     <ns99:contributor rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns99="http://purl.org/dc/terms/" />
-    <ns100:created rdf:datatype="&xsd;date" xmlns:ns100="http://purl.org/dc/terms/">2025-05-18</ns100:created>
-    <ns101:creator rdf:datatype="&xsd;string" xmlns:ns101="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns101:creator>
-    <ns102:modified rdf:datatype="&xsd;date" xmlns:ns102="http://purl.org/dc/terms/">2026-06-06</ns102:modified>
-    <ns103:title rdf:datatype="&xsd;string" xmlns:ns103="http://purl.org/dc/terms/">Specified Plant Classes fPVN Project</ns103:title>
-    <ns104:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns104="http://purl.org/vocab/vann/">spla</ns104:preferredNamespacePrefix>
+    <ns100:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns100="http://purl.org/dc/terms/">2025-05-18</ns100:created>
+    <ns101:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns101="http://purl.org/dc/terms/">Heiner Temmen, DEXPI e.V.</ns101:creator>
+    <ns102:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns102="http://purl.org/dc/terms/">2026-06-06</ns102:modified>
+    <ns103:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns103="http://purl.org/dc/terms/">Specified Plant Classes fPVN Project</ns103:title>
+    <ns104:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns104="http://purl.org/vocab/vann/">spla</ns104:preferredNamespacePrefix>
     <ns105:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/fPVN/specifiedPlant/0.1.0/rdl/" xmlns:ns105="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Specified Plant Classes fPVN Project</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Specified Plant Classes fPVN Project</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/15926-4/4.0" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/IDO/ontology-for-process-description/0.2.0/ont/ext" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/fPVN/properties/0.1.0/ont/core" />
     <ns0:imports rdf:resource="https://posccaesar.org/ontology/physical-quantity-extension/0.1.0/ont/ext" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/fPVN/specifiedPlant/0.1.0/ont/core" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns106:definition rdf:datatype="&xsd;string" xmlns:ns106="http://www.w3.org/2004/02/skos/core#">Ontology for specified plant classes of the fPVN project for DEXPI Pump life cycle story.</ns106:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns106:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns106="http://www.w3.org/2004/02/skos/core#">Ontology for specified plant classes of the fPVN project for DEXPI Pump life cycle story.</ns106:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/physical-quantity-extension/0.1.0/ont/ext">
-    <ns107:rights rdf:datatype="&xsd;string" xmlns:ns107="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns107:rights>
-    <ns108:created rdf:datatype="&xsd;date" xmlns:ns108="http://purl.org/dc/terms/">2026-05-10</ns108:created>
+    <ns107:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns107="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns107:rights>
+    <ns108:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns108="http://purl.org/dc/terms/">2026-05-10</ns108:created>
     <ns109:creator rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns109="http://purl.org/dc/terms/" />
     <ns110:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns110="http://purl.org/dc/terms/" />
-    <ns111:modified rdf:datatype="&xsd;string" xmlns:ns111="http://purl.org/dc/terms/">2026-06-01</ns111:modified>
+    <ns111:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns111="http://purl.org/dc/terms/">2026-06-01</ns111:modified>
     <ns112:publisher rdf:resource="https://www.posccaesar.org/" xmlns:ns112="http://purl.org/dc/terms/" />
-    <ns113:title rdf:datatype="&xsd;string" xmlns:ns113="http://purl.org/dc/terms/">Physical Quantity Extension Ontology</ns113:title>
-    <ns114:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns114="http://purl.org/vocab/vann/">lis-ext-pq</ns114:preferredNamespacePrefix>
+    <ns113:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns113="http://purl.org/dc/terms/">Physical Quantity Extension Ontology</ns113:title>
+    <ns114:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns114="http://purl.org/vocab/vann/">lis-ext-pq</ns114:preferredNamespacePrefix>
     <ns115:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/physical-quantity-extension/0.1.0/rdl/" xmlns:ns115="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Physical Quantity Extension Ontology</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Physical Quantity Extension Ontology</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/physical-quantity-extension/0.1.0/ont/ext" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns116:definition rdf:datatype="&xsd;string" xmlns:ns116="http://www.w3.org/2004/02/skos/core#">Defines properties for assigning physical quantities to Systems.</ns116:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns116:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns116="http://www.w3.org/2004/02/skos/core#">Defines properties for assigning physical quantities to Systems.</ns116:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/quality-aspect/0.1.0/ont/core-owl">
-    <ns117:rights rdf:datatype="&xsd;string" xmlns:ns117="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns117:rights>
-    <ns118:created rdf:datatype="&xsd;string" xmlns:ns118="http://purl.org/dc/terms/">2026-05-09</ns118:created>
+    <ns117:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns117="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns117:rights>
+    <ns118:created rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns118="http://purl.org/dc/terms/">2026-05-09</ns118:created>
     <ns119:creator rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns119="http://purl.org/dc/terms/" />
     <ns120:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns120="http://purl.org/dc/terms/" />
-    <ns121:modified rdf:datatype="&xsd;string" xmlns:ns121="http://purl.org/dc/terms/">2026-06-01</ns121:modified>
+    <ns121:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns121="http://purl.org/dc/terms/">2026-06-01</ns121:modified>
     <ns122:publisher rdf:resource="https://www.posccaesar.org/" xmlns:ns122="http://purl.org/dc/terms/" />
-    <ns123:title rdf:datatype="&xsd;string" xmlns:ns123="http://purl.org/dc/terms/">Quality Property Aspect Extension Ontology OWL</ns123:title>
-    <ns124:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns124="http://purl.org/vocab/vann/">lis-ext-qual-owl</ns124:preferredNamespacePrefix>
+    <ns123:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns123="http://purl.org/dc/terms/">Quality Property Aspect Extension Ontology OWL</ns123:title>
+    <ns124:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns124="http://purl.org/vocab/vann/">lis-ext-qual-owl</ns124:preferredNamespacePrefix>
     <ns125:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/quality-aspect/0.1.0/rdl/" xmlns:ns125="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">Quality Property Aspect Extension Ontology OWL</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quality Property Aspect Extension Ontology OWL</rdfs:label>
     <rdfs:seeAlso rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/core" />
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:imports rdf:resource="https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/quality-aspect/0.1.0/ont/core-owl" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns126:definition rdf:datatype="&xsd;string" xmlns:ns126="http://www.w3.org/2004/02/skos/core#">Defines property aspects of lis:Quality as OWL ontology
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns126:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns126="http://www.w3.org/2004/02/skos/core#">Defines property aspects of lis:Quality as OWL ontology
 Background:
 The Industrial Data Ontology (IDO) already establishes a clear distinction between properties (lis:Quality) and values (lis:QualityDatum).
 Building on this foundation, this ontology introduces aspects to further refine the semantics of properties (lis:Quality).
@@ -954,22 +949,22 @@ independent of its specific values.
 This ontology is inspired by and extends the plm ontology from POSC Caesar Association (PCA).</ns126:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/quality-datum-aspect/0.1.0/ont/core-owl">
-    <ns127:rights rdf:datatype="&xsd;string" xmlns:ns127="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns127:rights>
-    <ns128:created rdf:datatype="&xsd;string" xmlns:ns128="http://purl.org/dc/terms/">2026-05-07</ns128:created>
+    <ns127:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns127="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns127:rights>
+    <ns128:created rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns128="http://purl.org/dc/terms/">2026-05-07</ns128:created>
     <ns129:creator rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns129="http://purl.org/dc/terms/" />
     <ns130:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns130="http://purl.org/dc/terms/" />
-    <ns131:modified rdf:datatype="&xsd;string" xmlns:ns131="http://purl.org/dc/terms/">2026-06-01</ns131:modified>
+    <ns131:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns131="http://purl.org/dc/terms/">2026-06-01</ns131:modified>
     <ns132:publisher rdf:resource="https://www.posccaesar.org/" xmlns:ns132="http://purl.org/dc/terms/" />
-    <ns133:title rdf:datatype="&xsd;string" xmlns:ns133="http://purl.org/dc/terms/">QualityDatum Value Aspect Extension Ontology OWL</ns133:title>
-    <ns134:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns134="http://purl.org/vocab/vann/">lis-ext-qd-asp-owl</ns134:preferredNamespacePrefix>
+    <ns133:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns133="http://purl.org/dc/terms/">QualityDatum Value Aspect Extension Ontology OWL</ns133:title>
+    <ns134:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns134="http://purl.org/vocab/vann/">lis-ext-qd-asp-owl</ns134:preferredNamespacePrefix>
     <ns135:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/quality-datum-aspect/0.1.0/rdl/" xmlns:ns135="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">QualityDatum Value Aspect Extension Ontology OWL</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">QualityDatum Value Aspect Extension Ontology OWL</rdfs:label>
     <rdfs:seeAlso rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/core" />
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:imports rdf:resource="https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/quality-datum-aspect/0.1.0/ont/core-owl" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns136:definition rdf:datatype="&xsd;string" xmlns:ns136="http://www.w3.org/2004/02/skos/core#">Defines value aspects of lis:QualityDatum as OWL ontology
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns136:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns136="http://www.w3.org/2004/02/skos/core#">Defines value aspects of lis:QualityDatum as OWL ontology
 Background:
 The Industrial Data Ontology (IDO) already establishes a clear distinction between properties (lis:Quality) and values (lis:QualityDatum).
 Building on this foundation, this ontology introduces aspects to further refine the semantics of values (lis:QualityDatum).
@@ -984,22 +979,22 @@ supporting all four values to enable precise semantic composition of value aspec
 This ontology is inspired by and extends the plm ontology from POSC Caesar Association (PCA).</ns136:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/quality-datum-data-type/0.1.0/ont/core-owl">
-    <ns137:rights rdf:datatype="&xsd;string" xmlns:ns137="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns137:rights>
+    <ns137:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns137="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns137:rights>
     <ns138:contributor rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns138="http://purl.org/dc/terms/" />
-    <ns139:created rdf:datatype="&xsd;string" xmlns:ns139="http://purl.org/dc/terms/">2021-02-15</ns139:created>
+    <ns139:created rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns139="http://purl.org/dc/terms/">2021-02-15</ns139:created>
     <ns140:creator rdf:resource="https://orcid.org/0009-0005-9639-4327" xmlns:ns140="http://purl.org/dc/terms/" />
     <ns141:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns141="http://purl.org/dc/terms/" />
-    <ns142:modified rdf:datatype="&xsd;string" xmlns:ns142="http://purl.org/dc/terms/">2026-06-01</ns142:modified>
+    <ns142:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns142="http://purl.org/dc/terms/">2026-06-01</ns142:modified>
     <ns143:publisher rdf:resource="https://www.posccaesar.org/" xmlns:ns143="http://purl.org/dc/terms/" />
-    <ns144:title rdf:datatype="&xsd;string" xmlns:ns144="http://purl.org/dc/terms/">QualityDatum Data Type Extension Ontology OWL</ns144:title>
-    <ns145:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns145="http://purl.org/vocab/vann/">lis-ext-qd-dt-owl</ns145:preferredNamespacePrefix>
+    <ns144:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns144="http://purl.org/dc/terms/">QualityDatum Data Type Extension Ontology OWL</ns144:title>
+    <ns145:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns145="http://purl.org/vocab/vann/">lis-ext-qd-dt-owl</ns145:preferredNamespacePrefix>
     <ns146:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/quality-datum-data-type/0.1.0/rdl/" xmlns:ns146="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">QualityDatum Data Type Extension Ontology OWL</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">QualityDatum Data Type Extension Ontology OWL</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:imports rdf:resource="https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/quality-datum-data-type/0.1.0/ont/core-owl" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns147:definition rdf:datatype="&xsd;string" xmlns:ns147="http://www.w3.org/2004/02/skos/core#">Defines basic data types of lis:QualityDatum in accordance with IEC61360-1 as OWL ontology
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns147:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns147="http://www.w3.org/2004/02/skos/core#">Defines basic data types of lis:QualityDatum in accordance with IEC61360-1 as OWL ontology
 Background:
 The Industrial Data Ontology (IDO) already establishes a clear distinction between properties (lis:Quality) and values (lis:QualityDatum).
 This ontology extends the data type modeling for lis:QualityDatum by defining specific data types in accordance with IEC 61360-1.
@@ -1007,27 +1002,27 @@ The class names and labels are oriented towards the corresponding XSD data types
 This ontology aligns with the data type definitions in IEC 61360-1. </ns147:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/qudt-ido-alignment/0.1.0/ont/align">
-    <ns148:rights rdf:datatype="&xsd;string" xmlns:ns148="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns148:rights>
-    <ns149:created rdf:datatype="&xsd;date" xmlns:ns149="http://purl.org/dc/terms/">2026-05-09</ns149:created>
+    <ns148:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns148="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns148:rights>
+    <ns149:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns149="http://purl.org/dc/terms/">2026-05-09</ns149:created>
     <ns150:creator rdf:resource="https://orcid.org/0009-0003-7263-9946" xmlns:ns150="http://purl.org/dc/terms/" />
     <ns151:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns151="http://purl.org/dc/terms/" />
-    <ns152:modified rdf:datatype="&xsd;date" xmlns:ns152="http://purl.org/dc/terms/">2026-06-06</ns152:modified>
+    <ns152:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns152="http://purl.org/dc/terms/">2026-06-06</ns152:modified>
     <ns153:publisher rdf:resource="https://www.posccaesar.org/" xmlns:ns153="http://purl.org/dc/terms/" />
-    <ns154:title rdf:datatype="&xsd;string" xmlns:ns154="http://purl.org/dc/terms/">QUDT-IDO Alignment Ontology</ns154:title>
-    <ns155:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns155="http://purl.org/vocab/vann/">lis-qudt-align</ns155:preferredNamespacePrefix>
+    <ns154:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns154="http://purl.org/dc/terms/">QUDT-IDO Alignment Ontology</ns154:title>
+    <ns155:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns155="http://purl.org/vocab/vann/">lis-qudt-align</ns155:preferredNamespacePrefix>
     <ns156:preferredNamespaceUri rdf:resource="https://posccaesar.org/ontology/qudt-ido-alignment/0.1.0/rdl/" xmlns:ns156="http://purl.org/vocab/vann/" />
-    <rdfs:label rdf:datatype="&xsd;string">QUDT-IDO Alignment Ontology</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">QUDT-IDO Alignment Ontology</rdfs:label>
     <ns0:imports rdf:resource="http://qudt.org/3.1.5/schema/qudt" />
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core" />
     <ns0:versionIRI rdf:resource="https://posccaesar.org/ontology/qudt-ido-alignment/0.1.0/ont/align" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1.0</ns0:versionInfo>
-    <ns157:definition rdf:datatype="&xsd;string" xmlns:ns157="http://www.w3.org/2004/02/skos/core#">Alignment ontology between QUDT and IDO for physical quantities and units.</ns157:definition>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.0</ns0:versionInfo>
+    <ns157:definition rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns157="http://www.w3.org/2004/02/skos/core#">Alignment ontology between QUDT and IDO for physical quantities and units.</ns157:definition>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/qudt-qk-extension/0.1.0/ont/ext">
-    <rdfs:label rdf:datatype="&xsd;string">QUDT Quantity Kind Extension Ontology</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">QUDT Quantity Kind Extension Ontology</rdfs:label>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="https://posccaesar.org/ontology/qudt-unit-extension/0.1.0/ont/ext">
-    <rdfs:label rdf:datatype="&xsd;string">QUDT Unit Extension Ontology</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">QUDT Unit Extension Ontology</rdfs:label>
   </ns0:Ontology>
   <ns2:LogEntry rdf:about="https://posccaesar.org/provisioning/logentry/966360d2-f255-4400-b1bd-8dbe8768916c">
     <rdf:type rdf:resource="https://posccaesar.org/metadata/log/UploadLogEntry" />

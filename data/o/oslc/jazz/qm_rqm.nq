@@ -6,6 +6,16 @@
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstatus.error> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a build status of error."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstatus.error> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstatus.error> <http://www.w3.org/2000/01/rdf-schema#label> "Error"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#testPolicy> <http://www.w3.org/2000/01/rdf-schema#comment> "View the available test policies in the Test Plan."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestPlan> .
+<http://jazz.net/ns/qm/rqm#testPolicy> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#testPolicy> <http://www.w3.org/2000/01/rdf-schema#label> "testPolicy"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicy> <http://www.w3.org/2000/01/rdf-schema#range> <http://jazz.net/ns/qm/rqm#TestPolicy> .
+<http://jazz.net/ns/qm/rqm#TestPhase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://jazz.net/ns/qm/rqm#TestPhase> <http://www.w3.org/2000/01/rdf-schema#comment> "A test phase associated with a test artifact."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#TestPhase> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#TestPhase> <http://www.w3.org/2000/01/rdf-schema#label> "TestPhase"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#lowAmount> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#lowAmount> <http://www.w3.org/2000/01/rdf-schema#comment> "The number of team members who have rated the risk as low."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#lowAmount> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -274,6 +284,12 @@
 <http://jazz.net/ns/qm/rqm#formalReview> <http://www.w3.org/2000/01/rdf-schema#comment> "The formal review records of the resource."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#formalReview> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#formalReview> <http://www.w3.org/2000/01/rdf-schema#label> "formalReview"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#custom1> <http://www.w3.org/2000/01/rdf-schema#comment> "The string value for TestPhase Custom1."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom1> <http://www.w3.org/2000/01/rdf-schema#domain> <http://jazz.net/ns/qm/rqm#TestPhase> .
+<http://jazz.net/ns/qm/rqm#custom1> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#custom1> <http://www.w3.org/2000/01/rdf-schema#label> "custom1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom1> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.execution.common.elementtype.keyword> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Resource> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.execution.common.elementtype.keyword> <http://www.w3.org/2000/01/rdf-schema#comment> "Keyword step."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.execution.common.elementtype.keyword> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -336,6 +352,11 @@
 <http://jazz.net/ns/qm/rqm#cumulativeState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#cumulativeState> <http://www.w3.org/2000/01/rdf-schema#label> "cumulativeState"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#cumulativeState> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#isApprovalGroupArchived> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#isApprovalGroupArchived> <http://www.w3.org/2000/01/rdf-schema#comment> "A boolean flag to indicate whether the Approval group is archived."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#isApprovalGroupArchived> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#isApprovalGroupArchived> <http://www.w3.org/2000/01/rdf-schema#label> "isArchived"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#isApprovalGroupArchived> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
 <http://jazz.net/ns/qm/rqm#testExecutionSuiteElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#testExecutionSuiteElement> <http://www.w3.org/2000/01/rdf-schema#comment> "The results individual tests executed by the Test Suite."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#testExecutionSuiteElement> <http://www.w3.org/2000/01/rdf-schema#domain> <http://jazz.net/ns/qm/rqm#TestSuiteResult> .
@@ -478,6 +499,12 @@
 <http://jazz.net/ns/qm/rqm#startDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#startDate> <http://www.w3.org/2000/01/rdf-schema#label> "startDate"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#startDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://jazz.net/ns/qm/rqm#suspectContributor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#suspectContributor> <http://www.w3.org/2000/01/rdf-schema#comment> "Linked requirement that is validated by the Test Case and identified as contributor to a suspect status for the Test Case. It is likely that the target resource will be an oslc_rm:Requirement but that is not necessarily the case."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#suspectContributor> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestCase> .
+<http://jazz.net/ns/qm/rqm#suspectContributor> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#suspectContributor> <http://www.w3.org/2000/01/rdf-schema#label> "suspectContributor"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#suspectContributor> <http://www.w3.org/2000/01/rdf-schema#range> <http://open-services.net/ns/rm#Requirement> .
 <http://jazz.net/ns/qm/rqm#isCurrentForBuild> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#isCurrentForBuild> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates if result is the current result for the associated test case execution record and build combination."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#isCurrentForBuild> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -527,6 +554,11 @@
 <http://jazz.net/ns/qm/rqm#executedOnDeployment> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestResult> .
 <http://jazz.net/ns/qm/rqm#executedOnDeployment> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#executedOnDeployment> <http://www.w3.org/2000/01/rdf-schema#label> "executedOnDeployment"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicyId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#testPolicyId> <http://www.w3.org/2000/01/rdf-schema#comment> "The ID of the Test Policy."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicyId> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#testPolicyId> <http://www.w3.org/2000/01/rdf-schema#label> "testPolicyId"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicyId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#isSuspectResult> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#isSuspectResult> <http://www.w3.org/2000/01/rdf-schema#comment> "A boolean flag to indicate whether the Test Execution Record last result is suspect."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#isSuspectResult> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -591,6 +623,11 @@
 <http://jazz.net/ns/qm/rqm#testExecutionSuiteScriptElement> <http://www.w3.org/2000/01/rdf-schema#comment> "Defines Test Script that is associated with a Test Suite Result when the Test Script is run in Test Script mode."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#testExecutionSuiteScriptElement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#testExecutionSuiteScriptElement> <http://www.w3.org/2000/01/rdf-schema#label> "testExecutionSuiteScriptElement"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicyDescription> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#testPolicyDescription> <http://www.w3.org/2000/01/rdf-schema#comment> "The description of the Test Policy."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicyDescription> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#testPolicyDescription> <http://www.w3.org/2000/01/rdf-schema#label> "testPolicyDescription"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testPolicyDescription> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#buildStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#buildStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "The status of the build record represented as a URI. The status displayed in the user interface is resolved from this property."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#buildStatus> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -636,6 +673,12 @@
 <http://jazz.net/ns/qm/rqm#isLocked> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#isLocked> <http://www.w3.org/2000/01/rdf-schema#label> "isLocked"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#isLocked> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://jazz.net/ns/qm/rqm#testTeam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#testTeam> <http://www.w3.org/2000/01/rdf-schema#comment> "Specify the test team that will execute on this test plan."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testTeam> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestPlan> .
+<http://jazz.net/ns/qm/rqm#testTeam> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#testTeam> <http://www.w3.org/2000/01/rdf-schema#label> "testTeam"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#testTeam> <http://www.w3.org/2000/01/rdf-schema#range> <http://jazz.net/ns/process#TeamArea> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.executionframework.common.scripttype.rst> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Resource> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.executionframework.common.scripttype.rst> <http://www.w3.org/2000/01/rdf-schema#comment> "Test script that runs in Rational Service Tester."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.executionframework.common.scripttype.rst> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -677,6 +720,12 @@
 <http://jazz.net/ns/qm/rqm#planningEffort> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#planningEffort> <http://www.w3.org/2000/01/rdf-schema#label> "planningEffort"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#planningEffort> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .
+<http://jazz.net/ns/qm/rqm#custom2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#custom2> <http://www.w3.org/2000/01/rdf-schema#comment> "The string value for TestPhase Custom2."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom2> <http://www.w3.org/2000/01/rdf-schema#domain> <http://jazz.net/ns/qm/rqm#TestPhase> .
+<http://jazz.net/ns/qm/rqm#custom2> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#custom2> <http://www.w3.org/2000/01/rdf-schema#label> "custom2"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom2> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#currentTestResult> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#currentTestResult> <http://www.w3.org/2000/01/rdf-schema#comment> "Current Execution Result for the Test Execution Record. It is likely that the target resource will be an oslc_qm:TestResult but that is not necessarily the case."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#currentTestResult> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestExecutionRecord> .
@@ -799,6 +848,12 @@
 <http://jazz.net/ns/qm/rqm#lastRollupResult> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#lastRollupResult> <http://www.w3.org/2000/01/rdf-schema#label> "lastRollupResult"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#lastRollupResult> <http://www.w3.org/2000/01/rdf-schema#range> <http://open-services.net/ns/qm#TestResult> .
+<http://jazz.net/ns/qm/rqm#blockingStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#blockingStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Determines whether the test case execution record is blocked due to any blocking defects."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#blockingStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestExecutionRecord> .
+<http://jazz.net/ns/qm/rqm#blockingStatus> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#blockingStatus> <http://www.w3.org/2000/01/rdf-schema#label> "blockingStatus"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#blockingStatus> <http://www.w3.org/2000/01/rdf-schema#range> <http://jazz.net/ns/qm/rqm#BlockingStatus> .
 <http://jazz.net/ns/qm/rqm#pointsCompleted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#pointsCompleted> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of points that were completed."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#pointsCompleted> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -873,6 +928,12 @@
 <http://jazz.net/ns/qm/rqm#scriptStepCountPassed> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#scriptStepCountPassed> <http://www.w3.org/2000/01/rdf-schema#label> "scriptStepCountPassed"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#scriptStepCountPassed> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://jazz.net/ns/qm/rqm#resultModifiedTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#resultModifiedTime> <http://www.w3.org/2000/01/rdf-schema#comment> "The time when the actual result of the test script step was modified."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#resultModifiedTime> <http://www.w3.org/2000/01/rdf-schema#domain> <http://jazz.net/ns/qm/rqm#TestScriptStepResult> .
+<http://jazz.net/ns/qm/rqm#resultModifiedTime> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#resultModifiedTime> <http://www.w3.org/2000/01/rdf-schema#label> "resultModifiedTime"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#resultModifiedTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <http://jazz.net/ns/qm/rqm#totalPoints> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#totalPoints> <http://www.w3.org/2000/01/rdf-schema#comment> "The expected number of total points during the test phase."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#totalPoints> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -910,6 +971,11 @@
 <http://jazz.net/ns/qm/rqm#numberOfPassedTestCases> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#numberOfPassedTestCases> <http://www.w3.org/2000/01/rdf-schema#label> "numberOfPassedTestCases"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#numberOfPassedTestCases> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://jazz.net/ns/qm/rqm#readAccessControl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#readAccessControl> <http://www.w3.org/2000/01/rdf-schema#comment> "The team area read access context for the test artifact. When omitted, the test artifact has a project area read access context, by default."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#readAccessControl> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#readAccessControl> <http://www.w3.org/2000/01/rdf-schema#label> "readAccessControl"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#readAccessControl> <http://www.w3.org/2000/01/rdf-schema#range> <http://jazz.net/ns/process#TeamArea> .
 <http://jazz.net/ns/qm/rqm#pointsAttempted> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#pointsAttempted> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of points that were attempted."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#pointsAttempted> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -951,6 +1017,11 @@
 <http://jazz.net/ns/qm/rqm#MODIFIED> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates if a new step result is added or an existing one is deleted or its description, expected result has changed."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#MODIFIED> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#MODIFIED> <http://www.w3.org/2000/01/rdf-schema#label> "MODIFIED"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#name> <http://www.w3.org/2000/01/rdf-schema#comment> "The name of the Test Policy."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#name> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#name> <http://www.w3.org/2000/01/rdf-schema#label> "name"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#startTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#startTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Time when the execution was started."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#startTime> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -1031,6 +1102,12 @@
 <http://jazz.net/ns/qm/rqm#producesTestSuiteResult> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#producesTestSuiteResult> <http://www.w3.org/2000/01/rdf-schema#label> "producesTestSuiteResult"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#producesTestSuiteResult> <http://www.w3.org/2000/01/rdf-schema#range> <http://jazz.net/ns/qm/rqm#TestSuiteResult> .
+<http://jazz.net/ns/qm/rqm#applicationSecurity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#applicationSecurity> <http://www.w3.org/2000/01/rdf-schema#comment> "View the available Rational AppScan Tester Edition test policies in the Test Plan."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#applicationSecurity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestPlan> .
+<http://jazz.net/ns/qm/rqm#applicationSecurity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#applicationSecurity> <http://www.w3.org/2000/01/rdf-schema#label> "applicationSecurity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#applicationSecurity> <http://www.w3.org/2000/01/rdf-schema#range> <http://jazz.net/ns/qm/rqm#ApplicationSecurity> .
 <http://jazz.net/ns/qm/rqm#isManagedByAdapter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#isManagedByAdapter> <http://www.w3.org/2000/01/rdf-schema#comment> "A boolean flag indicating whether the Test Script is managed by the adapter and it is only for remote test script."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#isManagedByAdapter> <http://www.w3.org/2000/01/rdf-schema#domain> <http://open-services.net/ns/qm#TestScript> .
@@ -1059,6 +1136,12 @@
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstate.running> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a build  state that is running."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstate.running> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstate.running> <http://www.w3.org/2000/01/rdf-schema#label> "Running"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#targetTestPlan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#targetTestPlan> <http://www.w3.org/2000/01/rdf-schema#comment> "Test Plan for which Test Phase is created."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#targetTestPlan> <http://www.w3.org/2000/01/rdf-schema#domain> <http://jazz.net/ns/qm/rqm#TestPhase> .
+<http://jazz.net/ns/qm/rqm#targetTestPlan> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#targetTestPlan> <http://www.w3.org/2000/01/rdf-schema#label> "targetTestPlan"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#targetTestPlan> <http://www.w3.org/2000/01/rdf-schema#range> <http://open-services.net/ns/qm#TestPlan> .
 <http://jazz.net/ns/qm/rqm#neutralAmount> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#neutralAmount> <http://www.w3.org/2000/01/rdf-schema#comment> "The number of team members who have rated the risk as neutral."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#neutralAmount> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -1159,6 +1242,12 @@
 <http://jazz.net/ns/qm/rqm#attachment> <http://www.w3.org/2000/01/rdf-schema#comment> "The file that has been attached to the test artifact."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#attachment> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
 <http://jazz.net/ns/qm/rqm#attachment> <http://www.w3.org/2000/01/rdf-schema#label> "attachment"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#custom3> <http://www.w3.org/2000/01/rdf-schema#comment> "The string value for TestPhase Custom3."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom3> <http://www.w3.org/2000/01/rdf-schema#domain> <http://jazz.net/ns/qm/rqm#TestPhase> .
+<http://jazz.net/ns/qm/rqm#custom3> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#custom3> <http://www.w3.org/2000/01/rdf-schema#label> "custom3"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#custom3> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstatus.ok> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Resource> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstatus.ok> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a build status of ok."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#com.ibm.rqm.buildintegration.buildstatus.ok> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
@@ -1172,11 +1261,17 @@
 <http://jazz.net/ns/qm/rqm#> <http://www.w3.org/2000/01/rdf-schema#label> "IBM Engineering Test Management"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://jazz.net/projects/rational-quality-manager/> .
 <http://jazz.net/ns/qm/rqm#> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://jazz.net/> .
-<http://jazz.net/ns/qm/rqm#> <http://purl.org/dc/terms/dateCopyrighted> "2020"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#> <http://purl.org/dc/terms/dateCopyrighted> "2023"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#> <http://purl.org/dc/terms/description> "All vocabulary URIs defined in the IBM Engineering Test Management (ETM) namespace."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#> <http://purl.org/dc/terms/license> "https://jazz.net/ns/license.html"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#> <http://purl.org/dc/terms/source> <https://jazz.net/wiki/pub/LinkedData/RqmResourceVocabulary/rqm.ttl> .
 <http://jazz.net/ns/qm/rqm#> <http://purl.org/dc/terms/title> "The IBM Engineering Test Management (ETM) Vocabulary"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#resultModifiedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://jazz.net/ns/qm/rqm#resultModifiedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "The person who has modified the actual result of the test script step."^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#resultModifiedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://jazz.net/ns/qm/rqm#TestScriptStepResult> .
+<http://jazz.net/ns/qm/rqm#resultModifiedBy> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .
+<http://jazz.net/ns/qm/rqm#resultModifiedBy> <http://www.w3.org/2000/01/rdf-schema#label> "resultModifiedBy"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://jazz.net/ns/qm/rqm#resultModifiedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://xmlns.com/foaf/0.1/Person> .
 <http://jazz.net/ns/qm/rqm#scriptStepCountInconclusive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://jazz.net/ns/qm/rqm#scriptStepCountInconclusive> <http://www.w3.org/2000/01/rdf-schema#comment> "The number of inconclusive steps within the Test Script."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://jazz.net/ns/qm/rqm#scriptStepCountInconclusive> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://jazz.net/ns/qm/rqm#> .

@@ -1,183 +1,178 @@
-<?xml version="1.0" encoding="utf-16"?>
-<!DOCTYPE rdf:RDF [
-	<!ENTITY rdf 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
-	<!ENTITY rdfs 'http://www.w3.org/2000/01/rdf-schema#'>
-	<!ENTITY xsd 'http://www.w3.org/2001/XMLSchema#'>
-]>
+<?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:ns0="http://www.w3.org/2002/07/owl#" xmlns:ns1="https://posccaesar.org/metadata/" xmlns:ns2="https://posccaesar.org/metadata/log/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/rights">
-    <rdfs:label rdf:datatype="&xsd;string">rights</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rights</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator">
-    <rdfs:label rdf:datatype="&xsd;string">creator</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">creator</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
-    <rdfs:label rdf:datatype="&xsd;string">description</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">description</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued">
-    <rdfs:label rdf:datatype="&xsd;string">issued</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">issued</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
-    <rdfs:label rdf:datatype="&xsd;string">license</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">license</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified">
-    <rdfs:label rdf:datatype="&xsd;string">modified</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">modified</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher">
-    <rdfs:label rdf:datatype="&xsd;string">publisher</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">publisher</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/title">
-    <rdfs:label rdf:datatype="&xsd;string">title</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">title</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/lastUpdateOn">
-    <rdfs:label rdf:datatype="&xsd;string">lastUpdateOn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lastUpdateOn</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/plm/ont/datasheet">
-    <ns3:rights rdf:datatype="&xsd;string" xmlns:ns3="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns3:rights>
+    <ns3:rights rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns3="http://purl.org/dc/elements/1.1/">Copyright POSC Caesar Association</ns3:rights>
     <ns4:creator rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns4="http://purl.org/dc/terms/" />
-    <ns5:description rdf:datatype="&xsd;string" xmlns:ns5="http://purl.org/dc/terms/">The Datasheet Ontology is a vocabulary for a "proto-semantic" representation of datasheet contents, intended as a part of the POSC Caesar RDL. The ontology was developed by the DISC collaboration on digitalisation, Q3 2023. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns5:description>
-    <ns6:issued rdf:datatype="&xsd;date" xmlns:ns6="http://purl.org/dc/terms/">2023-09-15</ns6:issued>
+    <ns5:description rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns5="http://purl.org/dc/terms/">The Datasheet Ontology is a vocabulary for a "proto-semantic" representation of datasheet contents, intended as a part of the POSC Caesar RDL. The ontology was developed by the DISC collaboration on digitalisation, Q3 2023. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns5:description>
+    <ns6:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns6="http://purl.org/dc/terms/">2023-09-15</ns6:issued>
     <ns7:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns7="http://purl.org/dc/terms/" />
-    <ns8:modified rdf:datatype="&xsd;date" xmlns:ns8="http://purl.org/dc/terms/">2023-09-15</ns8:modified>
+    <ns8:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns8="http://purl.org/dc/terms/">2023-09-15</ns8:modified>
     <ns9:publisher rdf:resource="http://www.posccaesar.org/" xmlns:ns9="http://purl.org/dc/terms/" />
-    <ns10:title rdf:datatype="&xsd;string" xmlns:ns10="http://purl.org/dc/terms/">Datasheet Ontology</ns10:title>
-    <ns11:lastUpdateOn rdf:datatype="&xsd;dateTime" xmlns:ns11="http://purl.org/pav/">2023-09-15T10:49:05Z</ns11:lastUpdateOn>
-    <rdfs:comment rdf:datatype="&xsd;string">The Datasheet Ontology is a vocabulary for a "proto-semantic" representation of datasheet contents. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
-    <rdfs:label rdf:datatype="&xsd;string">Datasheet Ontology</rdfs:label>
+    <ns10:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns10="http://purl.org/dc/terms/">Datasheet Ontology</ns10:title>
+    <ns11:lastUpdateOn rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime" xmlns:ns11="http://purl.org/pav/">2023-09-15T10:49:05Z</ns11:lastUpdateOn>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Datasheet Ontology is a vocabulary for a "proto-semantic" representation of datasheet contents. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Datasheet Ontology</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/document" />
     <ns0:versionIRI rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet/0.1" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.1 2023-09-15</ns0:versionInfo>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1 2023-09-15</ns0:versionInfo>
   </ns0:Ontology>
   <ns1:Provenance rdf:about="http://rds.posccaesar.org/ontology/plm/ont/datasheet-provenance">
     <ns1:hasLogEntry rdf:resource="https://posccaesar.org/provisioning/logentry/95658aa0-d69a-4c27-8983-ad83fda0d8f3" />
     <ns1:referent rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
   </ns1:Provenance>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/plm/ont/document">
-    <rdfs:label rdf:datatype="&xsd;string">document</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">document</rdfs:label>
   </ns0:Ontology>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
   </ns0:ObjectProperty>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004908">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Document</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Document</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029504">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Datasheet</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Datasheet</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Datasheet Datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Datasheet Datum</rdfs:label>
   </ns0:Class>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029506">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">contains datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contains datum</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029507">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum on document</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum on document</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029508">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Attribute Datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Attribute Datum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029509">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Relationship Datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Relationship Datum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029510">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Classification Datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification Datum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029511">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Datasheet Quantity Datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Datasheet Quantity Datum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029512">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Case Datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Case Datum</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029513">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Section Datum</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Section Datum</rdfs:label>
   </ns0:Class>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum related to</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum related to</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029515">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum last revised in</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum last revised in</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029516">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum subject</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum subject</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029517">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum object</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum object</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029518">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum classifier</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum classifier</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029519">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum attribute</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum attribute</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029520">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum of case</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum of case</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029521">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum label</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum label</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029522">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum value</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum value</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:FunctionalProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029523">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty" />
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datasheet revision number</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datasheet revision number</rdfs:label>
   </ns0:FunctionalProperty>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029524">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">Case</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Case</rdfs:label>
   </ns0:Class>
   <ns0:ObjectProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029525">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum in section</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum in section</rdfs:label>
   </ns0:ObjectProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029532">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum source row</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum source row</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029533">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum source column</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum source column</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029534">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum source filename</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum source filename</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029535">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/datasheet" />
-    <rdfs:label rdf:datatype="&xsd;string">datum source sort index</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">datum source sort index</rdfs:label>
   </ns0:AnnotationProperty>
-  <ns0:AnnotationProperty rdf:about="&rdfs;comment">
-    <rdfs:label rdf:datatype="&xsd;string">comment</rdfs:label>
+  <ns0:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#comment">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">comment</rdfs:label>
   </ns0:AnnotationProperty>
-  <ns0:AnnotationProperty rdf:about="&rdfs;label">
-    <rdfs:label rdf:datatype="&xsd;string">label</rdfs:label>
+  <ns0:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">label</rdfs:label>
   </ns0:AnnotationProperty>
-  <rdfs:Datatype rdf:about="&xsd;date">
-    <rdf:type rdf:resource="&rdfs;Datatype" />
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype" />
   </rdfs:Datatype>
-  <rdfs:Datatype rdf:about="&xsd;dateTime">
-    <rdf:type rdf:resource="&rdfs;Datatype" />
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#dateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype" />
   </rdfs:Datatype>
   <ns0:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionInfo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />

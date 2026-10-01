@@ -1,51 +1,46 @@
-<?xml version="1.0" encoding="utf-16"?>
-<!DOCTYPE rdf:RDF [
-	<!ENTITY rdf 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
-	<!ENTITY rdfs 'http://www.w3.org/2000/01/rdf-schema#'>
-	<!ENTITY xsd 'http://www.w3.org/2001/XMLSchema#'>
-]>
+<?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:ns0="http://www.w3.org/2002/07/owl#" xmlns:ns1="https://posccaesar.org/metadata/" xmlns:ns2="https://posccaesar.org/metadata/log/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued">
-    <rdfs:label rdf:datatype="&xsd;string">issued</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">issued</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
-    <rdfs:label rdf:datatype="&xsd;string">license</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">license</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified">
-    <rdfs:label rdf:datatype="&xsd;string">modified</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">modified</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher">
-    <rdfs:label rdf:datatype="&xsd;string">publisher</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">publisher</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/contributedBy">
-    <rdfs:label rdf:datatype="&xsd;string">contributedBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contributedBy</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/createdBy">
-    <rdfs:label rdf:datatype="&xsd;string">Created by</rdfs:label>
-    <rdfs:label rdf:datatype="&xsd;string">createdBy</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Created by</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">createdBy</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/derivedFrom">
-    <rdfs:label rdf:datatype="&xsd;string">derivedFrom</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">derivedFrom</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:AnnotationProperty rdf:about="http://purl.org/pav/lastUpdateOn">
-    <rdfs:label rdf:datatype="&xsd;string">lastUpdateOn</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lastUpdateOn</rdfs:label>
   </ns0:AnnotationProperty>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/plm/ont/core">
-    <rdfs:label rdf:datatype="&xsd;string">core</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">core</rdfs:label>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/plm/ont/document">
-    <rdfs:label rdf:datatype="&xsd;string">document</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">document</rdfs:label>
   </ns0:Ontology>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/plm/ont/equipment">
     <ns3:status rdf:resource="http://ns.ottr.xyz/0.4/incomplete" xmlns:ns3="http://ns.ottr.xyz/0.4/" />
     <ns4:contributor rdf:resource="https://dblp.org/pid/227/6122.html" xmlns:ns4="http://purl.org/dc/elements/1.1/" />
     <ns5:contributor rdf:resource="https://orcid.org/0000-0002-1172-478X" xmlns:ns5="http://purl.org/dc/elements/1.1/" />
     <ns6:creator rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns6="http://purl.org/dc/elements/1.1/" />
-    <ns7:description rdf:datatype="&xsd;string" xmlns:ns7="http://purl.org/dc/elements/1.1/">Equipment ontology for PLM RDL. Demonstrates assignment of (only) function to generic equipment classes. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns7:description>
-    <ns8:title rdf:datatype="&xsd;string" xmlns:ns8="http://purl.org/dc/elements/1.1/">equipment</ns8:title>
-    <ns9:issued rdf:datatype="&xsd;date" xmlns:ns9="http://purl.org/dc/terms/">2021-08-27</ns9:issued>
+    <ns7:description rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns7="http://purl.org/dc/elements/1.1/">Equipment ontology for PLM RDL. Demonstrates assignment of (only) function to generic equipment classes. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns7:description>
+    <ns8:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns8="http://purl.org/dc/elements/1.1/">equipment</ns8:title>
+    <ns9:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns9="http://purl.org/dc/terms/">2021-08-27</ns9:issued>
     <ns10:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns10="http://purl.org/dc/terms/" />
-    <ns11:modified rdf:datatype="&xsd;date" xmlns:ns11="http://purl.org/dc/terms/">2022-09-26</ns11:modified>
+    <ns11:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns11="http://purl.org/dc/terms/">2022-09-26</ns11:modified>
     <ns12:publisher rdf:resource="http://www.posccaesar.org/" xmlns:ns12="http://purl.org/dc/terms/" />
     <ns13:subject rdf:resource="https://en.wikipedia.org/wiki/Chemical_plant" xmlns:ns13="http://purl.org/dc/terms/" />
     <ns14:contributedBy rdf:resource="https://dblp.org/pid/227/6122.html" xmlns:ns14="http://purl.org/pav/" />
@@ -53,8 +48,8 @@
     <ns16:createdBy rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns16="http://purl.org/pav/" />
     <ns17:derivedFrom rdf:resource="https://www.avt.rwth-aachen.de/cms/AVT/Wirtschaft/SoftwareSimulation/~ipts/OntoCape" xmlns:ns17="http://purl.org/pav/" />
     <ns18:hasPreviousVersion rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/equipment/0.9.0" xmlns:ns18="http://purl.org/pav/" />
-    <ns19:lastUpdateOn rdf:datatype="&xsd;dateTime" xmlns:ns19="http://purl.org/pav/">2022-09-26T23:40:00Z</ns19:lastUpdateOn>
-    <ns20:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns20="http://purl.org/vocab/vann/">rdl</ns20:preferredNamespacePrefix>
+    <ns19:lastUpdateOn rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime" xmlns:ns19="http://purl.org/pav/">2022-09-26T23:40:00Z</ns19:lastUpdateOn>
+    <ns20:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns20="http://purl.org/vocab/vann/">rdl</ns20:preferredNamespacePrefix>
     <ns21:preferredNamespaceUri rdf:resource="http://rds.posccaesar.org/ontology/plm/rdl/" xmlns:ns21="http://purl.org/vocab/vann/" />
     <ns22:exampleResource rdf:resource="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001006" xmlns:ns22="http://rdfs.org/ns/void#" />
     <ns23:feature rdf:resource="http://www.w3.org/ns/formats/JSON-LD" xmlns:ns23="http://rdfs.org/ns/void#" />
@@ -63,14 +58,14 @@
     <ns26:feature rdf:resource="http://www.w3.org/ns/formats/RDF_XML" xmlns:ns26="http://rdfs.org/ns/void#" />
     <ns27:feature rdf:resource="http://www.w3.org/ns/formats/Turtle" xmlns:ns27="http://rdfs.org/ns/void#" />
     <ns28:sparqlEndpoint rdf:resource="https://rds.posccaesar.org/ontology/sparql" xmlns:ns28="http://rdfs.org/ns/void#" />
-    <rdfs:comment rdf:datatype="&xsd;string">Equipment ontology for PLM RDL. Demonstrates assignment of (only) function to generic equipment classes. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
-    <rdfs:label rdf:datatype="&xsd;string">equipment</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Equipment ontology for PLM RDL. Demonstrates assignment of (only) function to generic equipment classes. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">equipment</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/document" />
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
     <ns0:versionIRI rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/equipment/0.9.1" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.9.1</ns0:versionInfo>
-    <ns29:changeNote rdf:datatype="&xsd;string" xmlns:ns29="http://www.w3.org/2004/02/skos/core#">2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values.</ns29:changeNote>
-    <ns30:changeNote rdf:datatype="&xsd;string" xmlns:ns30="http://www.w3.org/2004/02/skos/core#">Changed sparql endpoint.</ns30:changeNote>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.9.1</ns0:versionInfo>
+    <ns29:changeNote rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns29="http://www.w3.org/2004/02/skos/core#">2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values.</ns29:changeNote>
+    <ns30:changeNote rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns30="http://www.w3.org/2004/02/skos/core#">Changed sparql endpoint.</ns30:changeNote>
     <ns31:homepage rdf:resource="http://rds.posccaesar.org/ontology/plm/doc/equipment" xmlns:ns31="http://xmlns.com/foaf/0.1/" />
   </ns0:Ontology>
   <ns0:Ontology rdf:about="http://rds.posccaesar.org/ontology/plm/ont/process">
@@ -78,19 +73,19 @@
     <ns33:contributor rdf:resource="https://dblp.org/pid/227/6122.html" xmlns:ns33="http://purl.org/dc/elements/1.1/" />
     <ns34:contributor rdf:resource="https://orcid.org/0000-0002-1172-478X" xmlns:ns34="http://purl.org/dc/elements/1.1/" />
     <ns35:creator rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns35="http://purl.org/dc/elements/1.1/" />
-    <ns36:description rdf:datatype="&xsd;string" xmlns:ns36="http://purl.org/dc/elements/1.1/">Process ontology for PLM RDL. Includes unit operations, reaction, transport. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns36:description>
-    <ns37:title rdf:datatype="&xsd;string" xmlns:ns37="http://purl.org/dc/elements/1.1/">process</ns37:title>
-    <ns38:issued rdf:datatype="&xsd;date" xmlns:ns38="http://purl.org/dc/terms/">2021-08-30</ns38:issued>
+    <ns36:description rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns36="http://purl.org/dc/elements/1.1/">Process ontology for PLM RDL. Includes unit operations, reaction, transport. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.</ns36:description>
+    <ns37:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns37="http://purl.org/dc/elements/1.1/">process</ns37:title>
+    <ns38:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns38="http://purl.org/dc/terms/">2021-08-30</ns38:issued>
     <ns39:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/" xmlns:ns39="http://purl.org/dc/terms/" />
-    <ns40:modified rdf:datatype="&xsd;date" xmlns:ns40="http://purl.org/dc/terms/">2022-09-26</ns40:modified>
+    <ns40:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date" xmlns:ns40="http://purl.org/dc/terms/">2022-09-26</ns40:modified>
     <ns41:publisher rdf:resource="http://www.posccaesar.org/" xmlns:ns41="http://purl.org/dc/terms/" />
     <ns42:subject rdf:resource="https://en.wikipedia.org/wiki/Chemical_plant" xmlns:ns42="http://purl.org/dc/terms/" />
     <ns43:contributedBy rdf:resource="https://dblp.org/pid/227/6122.html" xmlns:ns43="http://purl.org/pav/" />
     <ns44:contributedBy rdf:resource="https://orcid.org/0000-0002-1172-478X" xmlns:ns44="http://purl.org/pav/" />
     <ns45:createdBy rdf:resource="https://orcid.org/0000-0002-7167-7321" xmlns:ns45="http://purl.org/pav/" />
     <ns46:hasPreviousVersion rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process/0.9.0" xmlns:ns46="http://purl.org/pav/" />
-    <ns47:lastUpdateOn rdf:datatype="&xsd;dateTime" xmlns:ns47="http://purl.org/pav/">2022-09-26T23:40:00Z</ns47:lastUpdateOn>
-    <ns48:preferredNamespacePrefix rdf:datatype="&xsd;string" xmlns:ns48="http://purl.org/vocab/vann/">rdl</ns48:preferredNamespacePrefix>
+    <ns47:lastUpdateOn rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime" xmlns:ns47="http://purl.org/pav/">2022-09-26T23:40:00Z</ns47:lastUpdateOn>
+    <ns48:preferredNamespacePrefix rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns48="http://purl.org/vocab/vann/">rdl</ns48:preferredNamespacePrefix>
     <ns49:preferredNamespaceUri rdf:resource="http://rds.posccaesar.org/ontology/plm/rdl/" xmlns:ns49="http://purl.org/vocab/vann/" />
     <ns50:exampleResource rdf:resource="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011" xmlns:ns50="http://rdfs.org/ns/void#" />
     <ns51:feature rdf:resource="http://www.w3.org/ns/formats/JSON-LD" xmlns:ns51="http://rdfs.org/ns/void#" />
@@ -99,13 +94,13 @@
     <ns54:feature rdf:resource="http://www.w3.org/ns/formats/RDF_XML" xmlns:ns54="http://rdfs.org/ns/void#" />
     <ns55:feature rdf:resource="http://www.w3.org/ns/formats/Turtle" xmlns:ns55="http://rdfs.org/ns/void#" />
     <ns56:sparqlEndpoint rdf:resource="https://rds.posccaesar.org/ontology/sparql" xmlns:ns56="http://rdfs.org/ns/void#" />
-    <rdfs:comment rdf:datatype="&xsd;string">Process ontology for PLM RDL. Includes unit operations, reaction, transport. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
-    <rdfs:label rdf:datatype="&xsd;string">process</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Process ontology for PLM RDL. Includes unit operations, reaction, transport. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version.</rdfs:comment>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">process</rdfs:label>
     <ns0:imports rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/core" />
     <ns0:versionIRI rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process/0.9.1" />
-    <ns0:versionInfo rdf:datatype="&xsd;string">0.9.1</ns0:versionInfo>
-    <ns57:changeNote rdf:datatype="&xsd;string" xmlns:ns57="http://www.w3.org/2004/02/skos/core#">2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values.</ns57:changeNote>
-    <ns58:changeNote rdf:datatype="&xsd;string" xmlns:ns58="http://www.w3.org/2004/02/skos/core#">Changed sparql endpoint.</ns58:changeNote>
+    <ns0:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.9.1</ns0:versionInfo>
+    <ns57:changeNote rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns57="http://www.w3.org/2004/02/skos/core#">2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values.</ns57:changeNote>
+    <ns58:changeNote rdf:datatype="http://www.w3.org/2001/XMLSchema#string" xmlns:ns58="http://www.w3.org/2004/02/skos/core#">Changed sparql endpoint.</ns58:changeNote>
     <ns59:homepage rdf:resource="http://rds.posccaesar.org/ontology/plm/doc/process" xmlns:ns59="http://xmlns.com/foaf/0.1/" />
   </ns0:Ontology>
   <ns1:Provenance rdf:about="http://rds.posccaesar.org/ontology/plm/ont/process-provenance">
@@ -117,186 +112,186 @@
   </ns0:ObjectProperty>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Plant Process</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Plant Process</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Process Step</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Process Step</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Unit Operation</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unit Operation</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Entropy Change</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Entropy Change</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Enthalpy Change</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Enthalpy Change</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Reaction</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reaction</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Separating</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Separating</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Containing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Containing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Transporting</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transporting</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Compression</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Compression</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Pumping</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pumping</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Heating</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Heating</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Cooling</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cooling</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Absorbing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Absorbing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Desorbing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Desorbing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Gas Liquid Separation</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gas Liquid Separation</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Three Phase Separation</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Three Phase Separation</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Tank Storage</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tank Storage</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001006">
-    <rdfs:label rdf:datatype="&xsd;string">Heat Exchanger</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Heat Exchanger</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Sensing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sensing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Weighing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Weighing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Measuring</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Measuring</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Connecting</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Connecting</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Bifurcating</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bifurcating</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Reducing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reducing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Expanding</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expanding</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Controlling</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Controlling</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Closing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Closing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004142">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Opening</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Opening</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Transmitting</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transmitting</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004144">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Transmitting Optical</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transmitting Optical</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004145">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Transmitting Radio Frequency</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transmitting Radio Frequency</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004146">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Transmitting Analog Signal</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transmitting Analog Signal</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004147">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Transmitting Digital Signal</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transmitting Digital Signal</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Fixing</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fixing</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Guiding</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guiding</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Sending</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sending</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Injecting</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Injecting</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Displaying</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Displaying</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Barring</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barring</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Receiving</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Receiving</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Conducting</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Conducting</rdfs:label>
   </ns0:Class>
   <ns0:Class rdf:about="http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156">
     <rdfs:isDefinedBy rdf:resource="http://rds.posccaesar.org/ontology/plm/ont/process" />
-    <rdfs:label rdf:datatype="&xsd;string">Deflecting</rdfs:label>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deflecting</rdfs:label>
   </ns0:Class>
-  <ns0:AnnotationProperty rdf:about="&rdfs;comment">
-    <rdfs:label rdf:datatype="&xsd;string">comment</rdfs:label>
+  <ns0:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#comment">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">comment</rdfs:label>
   </ns0:AnnotationProperty>
-  <ns0:AnnotationProperty rdf:about="&rdfs;label">
-    <rdfs:label rdf:datatype="&xsd;string">label</rdfs:label>
+  <ns0:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">label</rdfs:label>
   </ns0:AnnotationProperty>
-  <rdfs:Datatype rdf:about="&xsd;date">
-    <rdf:type rdf:resource="&rdfs;Datatype" />
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype" />
   </rdfs:Datatype>
-  <rdfs:Datatype rdf:about="&xsd;dateTime">
-    <rdf:type rdf:resource="&rdfs;Datatype" />
+  <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#dateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype" />
   </rdfs:Datatype>
   <ns0:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionInfo">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />

@@ -6,7 +6,7 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#>.
 @prefix oslc: <http://open-services.net/ns/core#>.
 
-<http://jazz.net/ns/qm/rqm#> dcterms:dateCopyrighted "2020";
+<http://jazz.net/ns/qm/rqm#> dcterms:dateCopyrighted "2023";
                              dcterms:description "All vocabulary URIs defined in the IBM Engineering Test Management (ETM) namespace.";
                              dcterms:license "https://jazz.net/ns/license.html";
                              dcterms:source <https://jazz.net/wiki/pub/LinkedData/RqmResourceVocabulary/rqm.ttl>;
@@ -47,6 +47,10 @@
                                             rdfs:comment "A set of lab resource attributes that can be reused in tasks such as requesting lab resources and searching for lab resources.";
                                             rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                             rdfs:label "TestEnvironment".
+<http://jazz.net/ns/qm/rqm#TestPhase> a rdfs:Class;
+                                      rdfs:comment "A test phase associated with a test artifact.";
+                                      rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                      rdfs:label "TestPhase".
 <http://jazz.net/ns/qm/rqm#TestScriptStep> a rdfs:Class;
                                            rdfs:comment "Defines a step of Test Script.";
                                            rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -94,6 +98,12 @@
                                         rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                         rdfs:label "actualValue";
                                         rdfs:range xsd:string.
+<http://jazz.net/ns/qm/rqm#applicationSecurity> a rdf:Property;
+                                                rdfs:comment "View the available Rational AppScan Tester Edition test policies in the Test Plan.";
+                                                rdfs:domain <http://open-services.net/ns/qm#TestPlan>;
+                                                rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                                rdfs:label "applicationSecurity";
+                                                rdfs:range <http://jazz.net/ns/qm/rqm#ApplicationSecurity>.
 <http://jazz.net/ns/qm/rqm#approval> a rdf:Property;
                                      rdfs:comment "Details of the approval.";
                                      rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -124,6 +134,12 @@
                                        rdfs:comment "The file that has been attached to the test artifact.";
                                        rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                        rdfs:label "attachment".
+<http://jazz.net/ns/qm/rqm#blockingStatus> a rdf:Property;
+                                           rdfs:comment "Determines whether the test case execution record is blocked due to any blocking defects.";
+                                           rdfs:domain <http://open-services.net/ns/qm#TestExecutionRecord>;
+                                           rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                           rdfs:label "blockingStatus";
+                                           rdfs:range <http://jazz.net/ns/qm/rqm#BlockingStatus>.
 <http://jazz.net/ns/qm/rqm#buildProviderTypeId> a rdf:Property;
                                                 rdfs:comment "Represents the id of the build provider associated with the current build.";
                                                 rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -419,6 +435,24 @@
                                                    rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                                    rdfs:label "currentTestSuiteResult";
                                                    rdfs:range <http://jazz.net/ns/qm/rqm#TestSuiteResult>.
+<http://jazz.net/ns/qm/rqm#custom1> a rdf:Property;
+                                    rdfs:comment "The string value for TestPhase Custom1.";
+                                    rdfs:domain <http://jazz.net/ns/qm/rqm#TestPhase>;
+                                    rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                    rdfs:label "custom1";
+                                    rdfs:range xsd:string.
+<http://jazz.net/ns/qm/rqm#custom2> a rdf:Property;
+                                    rdfs:comment "The string value for TestPhase Custom2.";
+                                    rdfs:domain <http://jazz.net/ns/qm/rqm#TestPhase>;
+                                    rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                    rdfs:label "custom2";
+                                    rdfs:range xsd:string.
+<http://jazz.net/ns/qm/rqm#custom3> a rdf:Property;
+                                    rdfs:comment "The string value for TestPhase Custom3.";
+                                    rdfs:domain <http://jazz.net/ns/qm/rqm#TestPhase>;
+                                    rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                    rdfs:label "custom3";
+                                    rdfs:range xsd:string.
 <http://jazz.net/ns/qm/rqm#defaultTestScript> a rdf:Property;
                                               rdfs:comment "Default Test Script in the channel script associated with the keyword. It is likely that the target resource will be an oslc_qm:TestScript but that is not necessarily the case.";
                                               rdfs:domain <http://jazz.net/ns/qm/rqm#Keyword>;
@@ -577,6 +611,11 @@
                                   rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                   rdfs:label "index";
                                   rdfs:range xsd:integer.
+<http://jazz.net/ns/qm/rqm#isApprovalGroupArchived> a rdf:Property;
+                                                    rdfs:comment "A boolean flag to indicate whether the Approval group is archived.";
+                                                    rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                                    rdfs:label "isArchived";
+                                                    rdfs:range xsd:boolean.
 <http://jazz.net/ns/qm/rqm#isBlocked> oslc:hidden true;
                                       a rdf:Property;
                                       rdfs:comment "A boolean flag to indicate whether the Test Execution Record is blocked.";
@@ -716,6 +755,11 @@
                                              rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                              rdfs:label "mitigationAction";
                                              rdfs:range xsd:string.
+<http://jazz.net/ns/qm/rqm#name> a rdf:Property;
+                                 rdfs:comment "The name of the Test Policy.";
+                                 rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                 rdfs:label "name";
+                                 rdfs:range xsd:string.
 <http://jazz.net/ns/qm/rqm#neutralAmount> a rdf:Property;
                                           rdfs:comment "The number of team members who have rated the risk as neutral.";
                                           rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -914,6 +958,11 @@
                                                     rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                                     rdfs:label "producesTestSuiteResult";
                                                     rdfs:range <http://jazz.net/ns/qm/rqm#TestSuiteResult>.
+<http://jazz.net/ns/qm/rqm#readAccessControl> a rdf:Property;
+                                              rdfs:comment "The team area read access context for the test artifact. When omitted, the test artifact has a project area read access context, by default.";
+                                              rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                              rdfs:label "readAccessControl";
+                                              rdfs:range <http://jazz.net/ns/process#TeamArea>.
 <http://jazz.net/ns/qm/rqm#reason> a rdf:Property;
                                    rdfs:comment "Reason for signing the artifact.";
                                    rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -935,6 +984,18 @@
                                                rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                                rdfs:label "reportsOnTestSuite";
                                                rdfs:range <http://jazz.net/ns/qm/rqm#TestSuite>.
+<http://jazz.net/ns/qm/rqm#resultModifiedBy> a rdf:Property;
+                                             rdfs:comment "The person who has modified the actual result of the test script step.";
+                                             rdfs:domain <http://jazz.net/ns/qm/rqm#TestScriptStepResult>;
+                                             rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                             rdfs:label "resultModifiedBy";
+                                             rdfs:range <http://xmlns.com/foaf/0.1/Person>.
+<http://jazz.net/ns/qm/rqm#resultModifiedTime> a rdf:Property;
+                                               rdfs:comment "The time when the actual result of the test script step was modified.";
+                                               rdfs:domain <http://jazz.net/ns/qm/rqm#TestScriptStepResult>;
+                                               rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                               rdfs:label "resultModifiedTime";
+                                               rdfs:range xsd:dateTime.
 <http://jazz.net/ns/qm/rqm#revision> a rdf:Property;
                                      rdfs:comment "Revision number of snapshot.";
                                      rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -1077,6 +1138,18 @@
                                                     rdfs:comment "Indicates if a new step result is added or an existing one is deleted or its description, expected result has changed.";
                                                     rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                                     rdfs:label "stepResultsUpdateStatus".
+<http://jazz.net/ns/qm/rqm#suspectContributor> a rdf:Property;
+                                               rdfs:comment "Linked requirement that is validated by the Test Case and identified as contributor to a suspect status for the Test Case. It is likely that the target resource will be an oslc_rm:Requirement but that is not necessarily the case.";
+                                               rdfs:domain <http://open-services.net/ns/qm#TestCase>;
+                                               rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                               rdfs:label "suspectContributor";
+                                               rdfs:range <http://open-services.net/ns/rm#Requirement>.
+<http://jazz.net/ns/qm/rqm#targetTestPlan> a rdf:Property;
+                                           rdfs:comment "Test Plan for which Test Phase is created.";
+                                           rdfs:domain <http://jazz.net/ns/qm/rqm#TestPhase>;
+                                           rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                           rdfs:label "targetTestPlan";
+                                           rdfs:range <http://open-services.net/ns/qm#TestPlan>.
 <http://jazz.net/ns/qm/rqm#targetValue> a rdf:Property;
                                         rdfs:comment "The integer value for the objective.";
                                         rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -1112,6 +1185,22 @@
                                                             rdfs:comment "Defines Test Script that is associated with a Test Suite Result when the Test Script is run in Test Script mode.";
                                                             rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                                             rdfs:label "testExecutionSuiteScriptElement".
+<http://jazz.net/ns/qm/rqm#testPolicy> a rdf:Property;
+                                       rdfs:comment "View the available test policies in the Test Plan.";
+                                       rdfs:domain <http://open-services.net/ns/qm#TestPlan>;
+                                       rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                       rdfs:label "testPolicy";
+                                       rdfs:range <http://jazz.net/ns/qm/rqm#TestPolicy>.
+<http://jazz.net/ns/qm/rqm#testPolicyDescription> a rdf:Property;
+                                                  rdfs:comment "The description of the Test Policy.";
+                                                  rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                                  rdfs:label "testPolicyDescription";
+                                                  rdfs:range xsd:string.
+<http://jazz.net/ns/qm/rqm#testPolicyId> a rdf:Property;
+                                         rdfs:comment "The ID of the Test Policy.";
+                                         rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                         rdfs:label "testPolicyId";
+                                         rdfs:range xsd:string.
 <http://jazz.net/ns/qm/rqm#testSchedule> a rdf:Property;
                                          rdfs:comment "The test schedule of the test artifact.";
                                          rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
@@ -1121,6 +1210,12 @@
                                              rdfs:domain <http://jazz.net/ns/qm/rqm#TestSuite>;
                                              rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
                                              rdfs:label "testSuiteElement".
+<http://jazz.net/ns/qm/rqm#testTeam> a rdf:Property;
+                                     rdfs:comment "Specify the test team that will execute on this test plan.";
+                                     rdfs:domain <http://open-services.net/ns/qm#TestPlan>;
+                                     rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
+                                     rdfs:label "testTeam";
+                                     rdfs:range <http://jazz.net/ns/process#TeamArea>.
 <http://jazz.net/ns/qm/rqm#testedBy> a rdf:Property;
                                      rdfs:comment "Contributors involved in executing this test.";
                                      rdfs:isDefinedBy <http://jazz.net/ns/qm/rqm#>;
