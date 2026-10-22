@@ -50,7 +50,7 @@
   <owl:Ontology rdf:about="http://qudt.org/schema/qudt">
     <vaem:hasGraphMetadata rdf:resource="&vaem;GMD_QUDT-SCHEMA" />
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
-    <rdfs:label rdf:datatype="&xsd;string">QUDT Schema - Version 3.5.2</rdfs:label>
+    <rdfs:label rdf:datatype="&xsd;string">QUDT Schema - Version 3.5.3</rdfs:label>
     <owl:imports rdf:resource="http://qudt.org/schema/coordinateSystems" />
     <owl:imports rdf:resource="http://qudt.org/schema/datatype" />
     <owl:imports rdf:resource="http://www.linkedmodel.org/schema/dtype" />
@@ -480,7 +480,6 @@
     <rdfs:subClassOf rdf:nodeID="autos390" />
     <rdfs:subClassOf rdf:nodeID="autos391" />
     <rdfs:subClassOf rdf:nodeID="autos392" />
-    <rdfs:subClassOf rdf:nodeID="autos393" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;PlaneAngleUnit">
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
@@ -492,12 +491,12 @@
     <rdfs:label rdf:datatype="&xsd;string">Prefix</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
+    <rdfs:subClassOf rdf:nodeID="autos393" />
     <rdfs:subClassOf rdf:nodeID="autos394" />
     <rdfs:subClassOf rdf:nodeID="autos395" />
     <rdfs:subClassOf rdf:nodeID="autos396" />
     <rdfs:subClassOf rdf:nodeID="autos397" />
     <rdfs:subClassOf rdf:nodeID="autos398" />
-    <rdfs:subClassOf rdf:nodeID="autos399" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;Quantifiable">
     <dcterms:description rdf:datatype="&rdf;HTML">
@@ -507,6 +506,7 @@
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
     <rdfs:label rdf:datatype="&xsd;string">Quantifiable</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Aspect" />
+    <rdfs:subClassOf rdf:nodeID="autos399" />
     <rdfs:subClassOf rdf:nodeID="autos400" />
     <rdfs:subClassOf rdf:nodeID="autos401" />
     <rdfs:subClassOf rdf:nodeID="autos402" />
@@ -515,7 +515,6 @@
     <rdfs:subClassOf rdf:nodeID="autos405" />
     <rdfs:subClassOf rdf:nodeID="autos406" />
     <rdfs:subClassOf rdf:nodeID="autos407" />
-    <rdfs:subClassOf rdf:nodeID="autos408" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;Quantity">
     <dcterms:description rdf:datatype="&rdf;HTML">
@@ -539,10 +538,10 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
     <rdfs:subClassOf rdf:resource="&qudt;Quantifiable" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
+    <rdfs:subClassOf rdf:nodeID="autos408" />
     <rdfs:subClassOf rdf:nodeID="autos409" />
     <rdfs:subClassOf rdf:nodeID="autos410" />
     <rdfs:subClassOf rdf:nodeID="autos411" />
-    <rdfs:subClassOf rdf:nodeID="autos412" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;QuantityKind">
     <dcterms:description rdf:datatype="&rdf;HTML">
@@ -555,6 +554,7 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:label rdf:datatype="&xsd;string">Quantity Kind</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;AbstractQuantityKind" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
+    <rdfs:subClassOf rdf:nodeID="autos412" />
     <rdfs:subClassOf rdf:nodeID="autos413" />
     <rdfs:subClassOf rdf:nodeID="autos414" />
     <rdfs:subClassOf rdf:nodeID="autos415" />
@@ -587,7 +587,6 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:subClassOf rdf:nodeID="autos442" />
     <rdfs:subClassOf rdf:nodeID="autos443" />
     <rdfs:subClassOf rdf:nodeID="autos444" />
-    <rdfs:subClassOf rdf:nodeID="autos445" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;QuantityKindDimensionVector">
     <dcterms:description rdf:datatype="&qudt;LatexString">
@@ -608,13 +607,13 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
     <rdfs:label rdf:datatype="&xsd;string">Quantity Kind Dimension Vector</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
+    <rdfs:subClassOf rdf:nodeID="autos445" />
     <rdfs:subClassOf rdf:nodeID="autos446" />
     <rdfs:subClassOf rdf:nodeID="autos447" />
     <rdfs:subClassOf rdf:nodeID="autos448" />
     <rdfs:subClassOf rdf:nodeID="autos449" />
     <rdfs:subClassOf rdf:nodeID="autos450" />
     <rdfs:subClassOf rdf:nodeID="autos451" />
-    <rdfs:subClassOf rdf:nodeID="autos452" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;QuantityKindDimensionVector_CGS">
     <dcterms:description rdf:datatype="&rdf;HTML">A &lt;em&gt;CGS Dimension Vector&lt;/em&gt; is used to specify the dimensions for a C.G.S. quantity kind.</dcterms:description>
@@ -669,7 +668,7 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
     <rdfs:label rdf:datatype="&xsd;string">Quantity type</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;EnumeratedValue" />
-    <rdfs:subClassOf rdf:nodeID="autos453" />
+    <rdfs:subClassOf rdf:nodeID="autos452" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;QuantityValue">
     <dcterms:description rdf:datatype="&rdf;HTML">
@@ -705,9 +704,9 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:label rdf:datatype="&xsd;string">Rule</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
-    <rdfs:subClassOf rdf:nodeID="autos454" />
     <rdfs:subClassOf rdf:nodeID="autos455" />
     <rdfs:subClassOf rdf:nodeID="autos456" />
+    <rdfs:subClassOf rdf:nodeID="autos457" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;RuleType">
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
@@ -721,8 +720,8 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
     <rdfs:label rdf:datatype="&xsd;string">Scalar Data Item</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
-    <rdfs:subClassOf rdf:nodeID="autos457" />
     <rdfs:subClassOf rdf:nodeID="autos458" />
+    <rdfs:subClassOf rdf:nodeID="autos459" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;ScalarDatatype">
     <dcterms:description rdf:datatype="&xsd;string">
@@ -742,12 +741,12 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:label rdf:datatype="&xsd;string">Scale</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
-    <rdfs:subClassOf rdf:nodeID="autos459" />
     <rdfs:subClassOf rdf:nodeID="autos460" />
     <rdfs:subClassOf rdf:nodeID="autos461" />
     <rdfs:subClassOf rdf:nodeID="autos462" />
     <rdfs:subClassOf rdf:nodeID="autos463" />
     <rdfs:subClassOf rdf:nodeID="autos464" />
+    <rdfs:subClassOf rdf:nodeID="autos465" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;ScaleType">
     <qudt:plainTextDescription rdf:datatype="&xsd;string">
@@ -758,10 +757,10 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
     <rdfs:label rdf:datatype="&xsd;string">Scale type</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;EnumeratedValue" />
-    <rdfs:subClassOf rdf:nodeID="autos465" />
     <rdfs:subClassOf rdf:nodeID="autos466" />
     <rdfs:subClassOf rdf:nodeID="autos467" />
     <rdfs:subClassOf rdf:nodeID="autos468" />
+    <rdfs:subClassOf rdf:nodeID="autos469" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;SolidAngleUnit">
     <dcterms:description rdf:datatype="&xsd;string">
@@ -803,16 +802,16 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:label rdf:datatype="&xsd;string">System of Quantity Kinds</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
-    <rdfs:subClassOf rdf:nodeID="autos469" />
     <rdfs:subClassOf rdf:nodeID="autos470" />
-    <rdfs:subClassOf rdf:nodeID="autos471" />
     <rdfs:subClassOf rdf:nodeID="autos472" />
-    <rdfs:subClassOf rdf:nodeID="autos473" />
     <rdfs:subClassOf rdf:nodeID="autos474" />
-    <rdfs:subClassOf rdf:nodeID="autos475" />
-    <rdfs:subClassOf rdf:nodeID="autos476" />
-    <rdfs:subClassOf rdf:nodeID="autos477" />
     <rdfs:subClassOf rdf:nodeID="autos478" />
+    <rdfs:subClassOf rdf:nodeID="autos479" />
+    <rdfs:subClassOf rdf:nodeID="autos480" />
+    <rdfs:subClassOf rdf:nodeID="autos481" />
+    <rdfs:subClassOf rdf:nodeID="autos482" />
+    <rdfs:subClassOf rdf:nodeID="autos483" />
+    <rdfs:subClassOf rdf:nodeID="autos484" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;SystemOfUnits">
     <dcterms:description rdf:datatype="&rdf;HTML">
@@ -826,15 +825,15 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:label rdf:datatype="&xsd;string">System of Units</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
-    <rdfs:subClassOf rdf:nodeID="autos479" />
-    <rdfs:subClassOf rdf:nodeID="autos480" />
-    <rdfs:subClassOf rdf:nodeID="autos481" />
-    <rdfs:subClassOf rdf:nodeID="autos482" />
-    <rdfs:subClassOf rdf:nodeID="autos483" />
-    <rdfs:subClassOf rdf:nodeID="autos484" />
     <rdfs:subClassOf rdf:nodeID="autos485" />
     <rdfs:subClassOf rdf:nodeID="autos486" />
     <rdfs:subClassOf rdf:nodeID="autos487" />
+    <rdfs:subClassOf rdf:nodeID="autos488" />
+    <rdfs:subClassOf rdf:nodeID="autos489" />
+    <rdfs:subClassOf rdf:nodeID="autos490" />
+    <rdfs:subClassOf rdf:nodeID="autos491" />
+    <rdfs:subClassOf rdf:nodeID="autos492" />
+    <rdfs:subClassOf rdf:nodeID="autos493" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;TransformType">
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
@@ -864,12 +863,6 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:label rdf:datatype="&xsd;string">Unit</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;Concept" />
     <rdfs:subClassOf rdf:resource="&qudt;Verifiable" />
-    <rdfs:subClassOf rdf:nodeID="autos488" />
-    <rdfs:subClassOf rdf:nodeID="autos489" />
-    <rdfs:subClassOf rdf:nodeID="autos490" />
-    <rdfs:subClassOf rdf:nodeID="autos491" />
-    <rdfs:subClassOf rdf:nodeID="autos492" />
-    <rdfs:subClassOf rdf:nodeID="autos493" />
     <rdfs:subClassOf rdf:nodeID="autos494" />
     <rdfs:subClassOf rdf:nodeID="autos495" />
     <rdfs:subClassOf rdf:nodeID="autos496" />
@@ -885,12 +878,7 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:subClassOf rdf:nodeID="autos506" />
     <rdfs:subClassOf rdf:nodeID="autos507" />
     <rdfs:subClassOf rdf:nodeID="autos508" />
-    <rdfs:subClassOf rdf:nodeID="autos509" />
     <rdfs:subClassOf rdf:nodeID="autos510" />
-    <rdfs:subClassOf rdf:nodeID="autos511" />
-    <rdfs:subClassOf rdf:nodeID="autos512" />
-    <rdfs:subClassOf rdf:nodeID="autos513" />
-    <rdfs:subClassOf rdf:nodeID="autos514" />
     <rdfs:subClassOf rdf:nodeID="autos515" />
     <rdfs:subClassOf rdf:nodeID="autos516" />
     <rdfs:subClassOf rdf:nodeID="autos517" />
@@ -907,15 +895,26 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:subClassOf rdf:nodeID="autos528" />
     <rdfs:subClassOf rdf:nodeID="autos529" />
     <rdfs:subClassOf rdf:nodeID="autos530" />
+    <rdfs:subClassOf rdf:nodeID="autos531" />
+    <rdfs:subClassOf rdf:nodeID="autos532" />
+    <rdfs:subClassOf rdf:nodeID="autos533" />
+    <rdfs:subClassOf rdf:nodeID="autos534" />
+    <rdfs:subClassOf rdf:nodeID="autos535" />
+    <rdfs:subClassOf rdf:nodeID="autos536" />
+    <rdfs:subClassOf rdf:nodeID="autos537" />
+    <rdfs:subClassOf rdf:nodeID="autos538" />
+    <rdfs:subClassOf rdf:nodeID="autos539" />
+    <rdfs:subClassOf rdf:nodeID="autos540" />
+    <rdfs:subClassOf rdf:nodeID="autos541" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;UserQuantityKind">
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
     <rdfs:label rdf:datatype="&xsd;string">User Quantity Kind</rdfs:label>
     <rdfs:subClassOf rdf:resource="&qudt;AbstractQuantityKind" />
-    <rdfs:subClassOf rdf:nodeID="autos531" />
-    <rdfs:subClassOf rdf:nodeID="autos532" />
-    <rdfs:subClassOf rdf:nodeID="autos533" />
-    <rdfs:subClassOf rdf:nodeID="autos534" />
+    <rdfs:subClassOf rdf:nodeID="autos542" />
+    <rdfs:subClassOf rdf:nodeID="autos543" />
+    <rdfs:subClassOf rdf:nodeID="autos544" />
+    <rdfs:subClassOf rdf:nodeID="autos545" />
   </owl:Class>
   <owl:Class rdf:about="&qudt;Verifiable">
     <dcterms:description rdf:datatype="&xsd;string">
@@ -1443,6 +1442,7 @@ as "fundamental" in this sense.&lt;/p&gt;
     <rdfs:label rdf:datatype="&xsd;string">dimension expression</rdfs:label>
   </owl:AnnotationProperty>
   <owl:ObjectProperty rdf:about="&qudt;hasDimensionVector">
+    <rdf:type rdf:resource="&owl;FunctionalProperty" />
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
     <rdfs:label rdf:datatype="&xsd;string">has dimension vector</rdfs:label>
     <rdfs:range rdf:resource="&qudt;QuantityKindDimensionVector" />
@@ -1945,7 +1945,7 @@ as "fundamental" in this sense.&lt;/p&gt;
     <dcterms:contributor rdf:datatype="&xsd;string">Steve Ray</dcterms:contributor>
     <dcterms:created rdf:datatype="&xsd;date">2011-04-20</dcterms:created>
     <dcterms:description rdf:datatype="&rdf;HTML">&lt;p&gt;This OWL schema is derived from the SHACL schema found at http://qudt.org/schema/shacl/qudt. &lt;/p&gt;</dcterms:description>
-    <dcterms:modified rdf:datatype="&xsd;dateTime">2026-09-22T13:10:01Z</dcterms:modified>
+    <dcterms:modified rdf:datatype="&xsd;dateTime">2026-10-20T17:35:34Z</dcterms:modified>
     <dcterms:rights rdf:datatype="&xsd;string">
   This product includes all or a portion of the UCUM table, UCUM codes, and UCUM definitions or is derived from it, subject to a license from Regenstrief Institute, Inc. and The UCUM Organization. Your use of the UCUM table, UCUM codes, UCUM definitions also is subject to this license, a copy of which is available at ​http://unitsofmeasure.org. The current complete UCUM table, UCUM Specification are available for download at ​http://unitsofmeasure.org. The UCUM table and UCUM codes are copyright © 1995-2009, Regenstrief Institute, Inc. and the Unified Codes for Units of Measures (UCUM) Organization. All rights reserved.
 
@@ -1953,25 +1953,25 @@ THE UCUM TABLE (IN ALL FORMATS), UCUM DEFINITIONS, AND SPECIFICATION ARE PROVIDE
   </dcterms:rights>
     <dcterms:rights rdf:datatype="&xsd;string">The QUDT Ontologies are issued under a Creative Commons Attribution 4.0 International License (CC BY 4.0), available at https://creativecommons.org/licenses/by/4.0/. Attribution should be made to QUDT.org</dcterms:rights>
     <dcterms:subject rdf:datatype="&xsd;string">QUDT</dcterms:subject>
-    <dcterms:title rdf:datatype="&xsd;string">QUDT Schema - Version 3.5.2</dcterms:title>
+    <dcterms:title rdf:datatype="&xsd;string">QUDT Schema - Version 3.5.3</dcterms:title>
     <qudt:informativeReference rdf:datatype="&xsd;anyURI">http://unitsofmeasure.org/trac</qudt:informativeReference>
     <qudt:informativeReference rdf:datatype="&xsd;anyURI">http://www.bipm.org/en/publications/si-brochure</qudt:informativeReference>
     <qudt:informativeReference rdf:datatype="&xsd;anyURI">http://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2008.pdf</qudt:informativeReference>
     <qudt:informativeReference rdf:datatype="&xsd;anyURI">https://books.google.com/books?id=pIlCAAAAIAAJ&amp;dq=dimensional+analysis&amp;hl=en</qudt:informativeReference>
     <qudt:informativeReference rdf:datatype="&xsd;anyURI">https://www.nist.gov/physical-measurement-laboratory/special-publication-811</qudt:informativeReference>
     <vaem:graphName rdf:datatype="&xsd;string">qudt</vaem:graphName>
-    <vaem:graphTitle rdf:datatype="&xsd;string">Quantities, Units, Dimensions and Types (QUDT) Schema - Version 3.5.2</vaem:graphTitle>
+    <vaem:graphTitle rdf:datatype="&xsd;string">Quantities, Units, Dimensions and Types (QUDT) Schema - Version 3.5.3</vaem:graphTitle>
     <vaem:hasGraphRole rdf:resource="&vaem;SchemaGraph" />
     <vaem:hasOwner rdf:resource="&vaem;QUDT" />
     <vaem:hasSteward rdf:resource="&vaem;QUDT" />
     <vaem:intent rdf:datatype="&xsd;string">Specifies the schema for quantities, units and dimensions. Types are defined in other schemas.</vaem:intent>
     <vaem:isMetadataFor rdf:resource="http://qudt.org/schema/qudt" />
-    <vaem:latestPublishedVersion rdf:datatype="&xsd;anyURI">https://qudt.org/doc/2026/09/DOC_SCHEMA-QUDT.html</vaem:latestPublishedVersion>
+    <vaem:latestPublishedVersion rdf:datatype="&xsd;anyURI">https://qudt.org/doc/2026/10/DOC_SCHEMA-QUDT.html</vaem:latestPublishedVersion>
     <vaem:logo rdf:datatype="&xsd;anyURI">https://qudt.org/linkedmodels.org/assets/lib/lm/images/logos/qudt_logo-300x110.png</vaem:logo>
     <vaem:namespace rdf:datatype="&xsd;anyURI">http://qudt.org/schema/qudt/</vaem:namespace>
     <vaem:namespacePrefix rdf:datatype="&xsd;string">qudt</vaem:namespacePrefix>
     <vaem:owner rdf:datatype="&xsd;string">qudt.org</vaem:owner>
-    <vaem:previousPublishedVersion rdf:datatype="&xsd;anyURI">https://qudt.org/doc/2026/08/DOC_SCHEMA-QUDT.html</vaem:previousPublishedVersion>
+    <vaem:previousPublishedVersion rdf:datatype="&xsd;anyURI">https://qudt.org/doc/2026/09/DOC_SCHEMA-QUDT.html</vaem:previousPublishedVersion>
     <vaem:turtleFileURL rdf:datatype="&xsd;anyURI">http://qudt.org/schema/qudt</vaem:turtleFileURL>
     <vaem:usesNonImportedResource rdf:resource="&dcterms;abstract" />
     <vaem:usesNonImportedResource rdf:resource="&dcterms;contributor" />
@@ -1986,7 +1986,7 @@ THE UCUM TABLE (IN ALL FORMATS), UCUM DEFINITIONS, AND SPECIFICATION ARE PROVIDE
     <vaem:usesNonImportedResource rdf:resource="&voag;QUDT-Attribution" />
     <vaem:withAttributionTo rdf:resource="&voag;QUDT-Attribution" />
     <rdfs:isDefinedBy rdf:resource="http://qudt.org/schema/qudt" />
-    <rdfs:label rdf:datatype="&xsd;string">QUDT Schema Metadata Version 3.5.2</rdfs:label>
+    <rdfs:label rdf:datatype="&xsd;string">QUDT Schema Metadata Version 3.5.3</rdfs:label>
     <owl:versionIRI rdf:resource="http://qudt.org/schema/qudt" />
     <prov:derivedFrom rdf:resource="http://qudt.org/schema/shacl/qudt" />
   </vaem:GraphMetaData>
@@ -2337,630 +2337,626 @@ THE UCUM TABLE (IN ALL FORMATS), UCUM DEFINITIONS, AND SPECIFICATION ARE PROVIDE
     <owl:onProperty rdf:resource="&qudt;url" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos378">
-    <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
-    <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos379">
     <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
     <owl:onProperty rdf:resource="&qudt;applicableSystem" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos380">
+  <owl:Restriction rdf:nodeID="autos379">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
     <owl:onProperty rdf:resource="&qudt;applicableUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos380">
+    <owl:allValuesFrom rdf:resource="&xsd;anyURI" />
+    <owl:onProperty rdf:resource="&qudt;dbpediaMatch" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos381">
     <owl:allValuesFrom rdf:resource="&xsd;anyURI" />
-    <owl:onProperty rdf:resource="&qudt;dbpediaMatch" />
+    <owl:onProperty rdf:resource="&qudt;isoNormativeReference" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos382">
     <owl:allValuesFrom rdf:resource="&xsd;anyURI" />
-    <owl:onProperty rdf:resource="&qudt;isoNormativeReference" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos383">
-    <owl:allValuesFrom rdf:resource="&xsd;anyURI" />
     <owl:onProperty rdf:resource="&qudt;normativeReference" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos384">
+  <owl:Restriction rdf:nodeID="autos383">
     <owl:allValuesFrom rdf:resource="&xsd;boolean" />
     <owl:onProperty rdf:resource="&qudt;exactConstant" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos385">
+  <owl:Restriction rdf:nodeID="autos384">
     <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;eclassCode" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos385">
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&qudt;iec61360Code" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos386">
     <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;iec61360Code" />
+    <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos387">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;latexDefinition" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos388">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;latexDefinition" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos389">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos390">
+  <owl:Restriction rdf:nodeID="autos389">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;dbpediaMatch" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos391">
+  <owl:Restriction rdf:nodeID="autos390">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;eclassCode" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos391">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;iec61360Code" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos392">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
-    <owl:onProperty rdf:resource="&qudt;iec61360Code" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos393">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;latexSymbol" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos394">
+  <owl:Restriction rdf:nodeID="autos393">
     <owl:allValuesFrom rdf:resource="&xsd;decimal" />
     <owl:onProperty rdf:resource="&qudt;prefixMultiplier" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos395">
+  <owl:Restriction rdf:nodeID="autos394">
     <owl:allValuesFrom rdf:resource="&xsd;double" />
     <owl:onProperty rdf:resource="&qudt;prefixMultiplierSN" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos396">
+  <owl:Restriction rdf:nodeID="autos395">
     <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;ucumCode" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos397">
+  <owl:Restriction rdf:nodeID="autos396">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;prefixMultiplier" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos398">
+  <owl:Restriction rdf:nodeID="autos397">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;prefixMultiplierSN" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos399">
+  <owl:Restriction rdf:nodeID="autos398">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;latexSymbol" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos400">
+  <owl:Restriction rdf:nodeID="autos399">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
     <owl:onProperty rdf:resource="&qudt;hasUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos401">
+  <owl:Restriction rdf:nodeID="autos400">
     <owl:allValuesFrom rdf:resource="&xsd;decimal" />
     <owl:onProperty rdf:resource="&qudt;standardUncertainty" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos402">
+  <owl:Restriction rdf:nodeID="autos401">
     <owl:allValuesFrom rdf:resource="&xsd;double" />
     <owl:onProperty rdf:resource="&qudt;relativeStandardUncertainty" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos403">
+  <owl:Restriction rdf:nodeID="autos402">
     <owl:allValuesFrom rdf:resource="&xsd;double" />
     <owl:onProperty rdf:resource="&qudt;standardUncertaintySN" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos404">
+  <owl:Restriction rdf:nodeID="autos403">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;datatype" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos405">
+  <owl:Restriction rdf:nodeID="autos404">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;hasUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos406">
+  <owl:Restriction rdf:nodeID="autos405">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;relativeStandardUncertainty" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos407">
+  <owl:Restriction rdf:nodeID="autos406">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;standardUncertainty" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos408">
+  <owl:Restriction rdf:nodeID="autos407">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;standardUncertaintySN" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos409">
+  <owl:Restriction rdf:nodeID="autos408">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos410">
+  <owl:Restriction rdf:nodeID="autos409">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityValue" />
     <owl:onProperty rdf:resource="&qudt;quantityValue" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos411">
+  <owl:Restriction rdf:nodeID="autos410">
     <owl:allValuesFrom rdf:resource="&xsd;boolean" />
     <owl:onProperty rdf:resource="&qudt;isDeltaQuantity" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos412">
+  <owl:Restriction rdf:nodeID="autos411">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos413">
+  <owl:Restriction rdf:nodeID="autos412">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
     <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos413">
+    <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
+    <owl:onProperty rdf:resource="&qudt;qkdvDenominator" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos414">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
-    <owl:onProperty rdf:resource="&qudt;qkdvDenominator" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos415">
-    <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
     <owl:onProperty rdf:resource="&qudt;qkdvNumerator" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos416">
+  <owl:Restriction rdf:nodeID="autos415">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector_SI" />
     <owl:onProperty rdf:resource="&qudt;dimensionVectorForSI" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos417">
+  <owl:Restriction rdf:nodeID="autos416">
     <owl:allValuesFrom rdf:resource="&qudt;SystemOfQuantityKinds" />
     <owl:onProperty rdf:resource="&qudt;belongsToSystemOfQuantities" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos418">
+  <owl:Restriction rdf:nodeID="autos417">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
     <owl:onProperty rdf:resource="&qudt;applicableCGSUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos418">
+    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
+    <owl:onProperty rdf:resource="&qudt;applicableISOUnit" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos419">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;applicableISOUnit" />
+    <owl:onProperty rdf:resource="&qudt;applicableImperialUnit" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos420">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;applicableImperialUnit" />
+    <owl:onProperty rdf:resource="&qudt;applicableSIUnit" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos421">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;applicableSIUnit" />
+    <owl:onProperty rdf:resource="&qudt;applicableUSCustomaryUnit" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos422">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;applicableUSCustomaryUnit" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos423">
-    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
     <owl:onProperty rdf:resource="&qudt;applicableUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos424">
+  <owl:Restriction rdf:nodeID="autos423">
     <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;eclassCode" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos425">
+  <owl:Restriction rdf:nodeID="autos424">
     <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;iec61360Code" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos426">
+  <owl:Restriction rdf:nodeID="autos425">
     <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos427">
+  <owl:Restriction rdf:nodeID="autos426">
     <owl:cardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:cardinality>
     <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos428">
+  <owl:Restriction rdf:nodeID="autos427">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;baseCGSUnitDimensions" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos429">
+  <owl:Restriction rdf:nodeID="autos428">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;baseISOUnitDimensions" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos430">
+  <owl:Restriction rdf:nodeID="autos429">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;baseImperialUnitDimensions" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos431">
+  <owl:Restriction rdf:nodeID="autos430">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;baseSIUnitDimensions" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos432">
+  <owl:Restriction rdf:nodeID="autos431">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;baseUSCustomaryUnitDimensions" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos433">
+  <owl:Restriction rdf:nodeID="autos432">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;dimensionVectorForSI" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos434">
+  <owl:Restriction rdf:nodeID="autos433">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos435">
+  <owl:Restriction rdf:nodeID="autos434">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;latexDefinition" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos436">
+  <owl:Restriction rdf:nodeID="autos435">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos437">
+  <owl:Restriction rdf:nodeID="autos436">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;qkdvDenominator" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos438">
+  <owl:Restriction rdf:nodeID="autos437">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;qkdvNumerator" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos439">
+  <owl:Restriction rdf:nodeID="autos438">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;applicableCGSUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos440">
+  <owl:Restriction rdf:nodeID="autos439">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;applicableISOUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos441">
+  <owl:Restriction rdf:nodeID="autos440">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;applicableImperialUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos442">
+  <owl:Restriction rdf:nodeID="autos441">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;applicableSIUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos443">
+  <owl:Restriction rdf:nodeID="autos442">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;applicableUSCustomaryUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos444">
+  <owl:Restriction rdf:nodeID="autos443">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;applicableUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos445">
+  <owl:Restriction rdf:nodeID="autos444">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos446">
+  <owl:Restriction rdf:nodeID="autos445">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&qudt;hasReferenceQuantityKind" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos447">
+  <owl:Restriction rdf:nodeID="autos446">
     <owl:allValuesFrom rdf:resource="&xsd;integer" />
     <owl:onProperty rdf:resource="&qudt;dimensionExponentForElectricCurrent" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos448">
+  <owl:Restriction rdf:nodeID="autos447">
     <owl:cardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="&qudt;dimensionExponentForElectricCurrent" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos448">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;dimensionExponentForElectricCurrent" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos449">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;dimensionExponentForElectricCurrent" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos450">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;latexDefinition" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos451">
+  <owl:Restriction rdf:nodeID="autos450">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;latexSymbol" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos452">
+  <owl:Restriction rdf:nodeID="autos451">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;dimensionExponentForElectricCurrent" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos453">
+  <owl:Restriction rdf:nodeID="autos452">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&dtype;value" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos454">
+  <owl:Restriction rdf:nodeID="autos455">
     <owl:allValuesFrom rdf:resource="&qudt;RuleType" />
     <owl:onProperty rdf:resource="&qudt;ruleType" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos455">
+  <owl:Restriction rdf:nodeID="autos456">
     <owl:allValuesFrom rdf:resource="&rdf;HTML" />
     <owl:onProperty rdf:resource="&qudt;rationale" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos456">
+  <owl:Restriction rdf:nodeID="autos457">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;rationale" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos457">
+  <owl:Restriction rdf:nodeID="autos458">
     <owl:allValuesFrom rdf:resource="&qudt;ScalarDatatype" />
     <owl:onProperty rdf:resource="&qudt;datatype" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos458">
+  <owl:Restriction rdf:nodeID="autos459">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
     <owl:onProperty rdf:resource="&qudt;datatype" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos459">
+  <owl:Restriction rdf:nodeID="autos460">
     <owl:allValuesFrom rdf:resource="&qudt;MathsFunctionType" />
     <owl:onProperty rdf:resource="&qudt;permissibleMaths" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos460">
+  <owl:Restriction rdf:nodeID="autos461">
     <owl:allValuesFrom rdf:resource="&qudt;ScaleType" />
     <owl:onProperty rdf:resource="&qudt;scaleType" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos461">
+  <owl:Restriction rdf:nodeID="autos462">
     <owl:allValuesFrom rdf:resource="&qudt;TransformType" />
     <owl:onProperty rdf:resource="&qudt;permissibleTransformation" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos462">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;dataStructure" />
-  </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos463">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;dataStructure" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos464">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;scaleType" />
+    <owl:onProperty rdf:resource="&qudt;dataStructure" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos465">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;scaleType" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos466">
     <owl:allValuesFrom rdf:resource="&qudt;MathsFunctionType" />
     <owl:onProperty rdf:resource="&qudt;permissibleMaths" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos466">
+  <owl:Restriction rdf:nodeID="autos467">
     <owl:allValuesFrom rdf:resource="&qudt;TransformType" />
     <owl:onProperty rdf:resource="&qudt;permissibleTransformation" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos467">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;dataStructure" />
-  </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos468">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;dataStructure" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos469">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;dataStructure" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos470">
     <owl:allValuesFrom rdf:resource="&qudt;Enumeration" />
     <owl:onProperty rdf:resource="&qudt;baseDimensionEnumeration" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos470">
-    <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
-    <owl:onProperty rdf:resource="&qudt;hasBaseQuantityKind" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos471">
-    <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
-    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
-  </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos472">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
-    <owl:onProperty rdf:resource="&qudt;systemDerivedQuantityKind" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos473">
-    <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
-    <owl:onProperty rdf:resource="&qudt;hasUnitSystem" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos474">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;baseDimensionEnumeration" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos475">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;hasUnitSystem" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos476">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;hasBaseQuantityKind" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos477">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+  <owl:Restriction rdf:nodeID="autos474">
+    <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos478">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&qudt;systemDerivedQuantityKind" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos479">
+    <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
+    <owl:onProperty rdf:resource="&qudt;hasUnitSystem" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos480">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;baseDimensionEnumeration" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos481">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;hasUnitSystem" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos482">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;hasBaseQuantityKind" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos483">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos484">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;systemDerivedQuantityKind" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos485">
     <owl:allValuesFrom rdf:resource="&qudt;PhysicalConstant" />
     <owl:onProperty rdf:resource="&qudt;applicablePhysicalConstant" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos480">
+  <owl:Restriction rdf:nodeID="autos486">
     <owl:allValuesFrom rdf:resource="&qudt;Prefix" />
     <owl:onProperty rdf:resource="&qudt;prefix" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos481">
-    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;hasAllowedUnit" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos482">
-    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;hasBaseUnit" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos483">
-    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;hasCoherentUnit" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos484">
-    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;hasDefinedUnit" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos485">
-    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;hasDerivedCoherentUnit" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos486">
-    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;hasDerivedUnit" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos487">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
-    <owl:onProperty rdf:resource="&qudt;hasUnit" />
+    <owl:onProperty rdf:resource="&qudt;hasAllowedUnit" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos488">
+    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
+    <owl:onProperty rdf:resource="&qudt;hasBaseUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos489">
+    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
+    <owl:onProperty rdf:resource="&qudt;hasCoherentUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos490">
+    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
+    <owl:onProperty rdf:resource="&qudt;hasDefinedUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos491">
+    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
+    <owl:onProperty rdf:resource="&qudt;hasDerivedCoherentUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos492">
+    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
+    <owl:onProperty rdf:resource="&qudt;hasDerivedUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos493">
+    <owl:allValuesFrom rdf:resource="&qudt;Unit" />
+    <owl:onProperty rdf:resource="&qudt;hasUnit" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos494">
     <owl:allValuesFrom rdf:resource="&qudt;Prefix" />
     <owl:onProperty rdf:resource="&qudt;prefix" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos489">
+  <owl:Restriction rdf:nodeID="autos495">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&qudt;categorizedByQuantityKind" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos490">
+  <owl:Restriction rdf:nodeID="autos496">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos491">
+  <owl:Restriction rdf:nodeID="autos497">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
     <owl:onProperty rdf:resource="&qudt;unitForQuantityKind" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos492">
+  <owl:Restriction rdf:nodeID="autos498">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
     <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos493">
+  <owl:Restriction rdf:nodeID="autos499">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
     <owl:onProperty rdf:resource="&qudt;qkdvDenominator" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos494">
+  <owl:Restriction rdf:nodeID="autos500">
     <owl:allValuesFrom rdf:resource="&qudt;QuantityKindDimensionVector" />
     <owl:onProperty rdf:resource="&qudt;qkdvNumerator" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos495">
+  <owl:Restriction rdf:nodeID="autos501">
     <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
     <owl:onProperty rdf:resource="&qudt;applicableSystem" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos496">
+  <owl:Restriction rdf:nodeID="autos502">
     <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
     <owl:onProperty rdf:resource="&qudt;definedUnitOfSystem" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos497">
+  <owl:Restriction rdf:nodeID="autos503">
     <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
     <owl:onProperty rdf:resource="&qudt;derivedCoherentUnitOfSystem" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos498">
+  <owl:Restriction rdf:nodeID="autos504">
     <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
     <owl:onProperty rdf:resource="&qudt;derivedUnitOfSystem" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos499">
+  <owl:Restriction rdf:nodeID="autos505">
     <owl:allValuesFrom rdf:resource="&qudt;SystemOfUnits" />
     <owl:onProperty rdf:resource="&qudt;isUnitOfSystem" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos500">
+  <owl:Restriction rdf:nodeID="autos506">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
     <owl:onProperty rdf:resource="&qudt;hasReciprocalUnit" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos501">
+  <owl:Restriction rdf:nodeID="autos507">
     <owl:allValuesFrom rdf:resource="&qudt;Unit" />
     <owl:onProperty rdf:resource="&qudt;scalingOf" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos502">
+  <owl:Restriction rdf:nodeID="autos508">
     <owl:allValuesFrom rdf:resource="&xsd;decimal" />
     <owl:onProperty rdf:resource="&qudt;conversionMultiplier" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos503">
+  <owl:Restriction rdf:nodeID="autos510">
     <owl:allValuesFrom rdf:resource="&xsd;decimal" />
     <owl:onProperty rdf:resource="&qudt;conversionOffset" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos504">
+  <owl:Restriction rdf:nodeID="autos515">
     <owl:allValuesFrom rdf:resource="&xsd;decimal" />
     <owl:onProperty rdf:resource="&qudt;factorUnitScalar" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos505">
-    <owl:allValuesFrom rdf:resource="&xsd;double" />
-    <owl:onProperty rdf:resource="&qudt;conversionMultiplierSN" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos506">
-    <owl:allValuesFrom rdf:resource="&xsd;double" />
-    <owl:onProperty rdf:resource="&qudt;conversionOffsetSN" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos507">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;eclassCode" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos508">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;iec61360Code" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos509">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos510">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;siUnitsExpression" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos511">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;udunitsCode" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos512">
-    <owl:allValuesFrom rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&qudt;uneceCommonCode" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos513">
-    <owl:cardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:cardinality>
-    <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos514">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;conversionMultiplier" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos515">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;conversionMultiplierSN" />
-  </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos516">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;conversionOffset" />
+    <owl:allValuesFrom rdf:resource="&xsd;double" />
+    <owl:onProperty rdf:resource="&qudt;conversionMultiplierSN" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos517">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:allValuesFrom rdf:resource="&xsd;double" />
     <owl:onProperty rdf:resource="&qudt;conversionOffsetSN" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos518">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;factorUnitScalar" />
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&qudt;eclassCode" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos519">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&qudt;iec61360Code" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos520">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos521">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;prefix" />
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&qudt;siUnitsExpression" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos522">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;qkdvDenominator" />
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&qudt;udunitsCode" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos523">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;qkdvNumerator" />
+    <owl:allValuesFrom rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&qudt;uneceCommonCode" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos524">
-    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;scalingOf" />
+    <owl:cardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos525">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;ucumCode" />
+    <owl:onProperty rdf:resource="&qudt;conversionMultiplier" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos526">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
-    <owl:onProperty rdf:resource="&qudt;latexDefinition" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;conversionMultiplierSN" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos527">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
-    <owl:onProperty rdf:resource="&qudt;latexSymbol" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;conversionOffset" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos528">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
-    <owl:onProperty rdf:resource="&qudt;siUnitsExpression" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;conversionOffsetSN" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos529">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;factorUnitScalar" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos530">
-    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:minCardinality>
-    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos531">
-    <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
-    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;mathMLdefinition" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos532">
-    <owl:cardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:cardinality>
-    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;prefix" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos533">
     <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
-    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+    <owl:onProperty rdf:resource="&qudt;qkdvDenominator" />
   </owl:Restriction>
   <owl:Restriction rdf:nodeID="autos534">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;qkdvNumerator" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos535">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;scalingOf" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos536">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;ucumCode" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos537">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;latexDefinition" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos538">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;latexSymbol" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos539">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;siUnitsExpression" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos540">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;hasDimensionVector" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos541">
+    <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos542">
+    <owl:allValuesFrom rdf:resource="&qudt;QuantityKind" />
+    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos543">
+    <owl:cardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:cardinality>
+    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos544">
+    <owl:maxCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos545">
     <owl:minCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:minCardinality>
     <owl:onProperty rdf:resource="&qudt;hasQuantityKind" />
   </owl:Restriction>
