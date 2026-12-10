@@ -2,19 +2,6 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
 
-<http://purl.org/dc/terms/issued> a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-                                  rdfs:label "issued".
-<http://purl.org/dc/terms/license> a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-                                   rdfs:label "license".
-<http://purl.org/dc/terms/modified> a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-                                    rdfs:label "modified".
-<http://purl.org/dc/terms/publisher> a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-                                     rdfs:label "publisher".
-<http://purl.org/pav/createdBy> a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-                                rdfs:label "Created by",
-                                           "createdBy".
-<http://purl.org/pav/lastUpdateOn> a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-                                   rdfs:label "lastUpdateOn".
 <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> <http://ns.ottr.xyz/0.4/status> <http://ns.ottr.xyz/0.4/incomplete>;
                                                          <http://purl.org/dc/elements/1.1/creator> <https://orcid.org/0000-0001-8076-7460>;
                                                          <http://purl.org/dc/elements/1.1/description> "ChEBI entities ontology for PLM RDL. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied.";
@@ -43,48 +30,72 @@
                                                          <http://www.w3.org/2004/02/skos/core#changeNote> "Added chebi entities.",
                                                                                                           "2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values.";
                                                          <http://xmlns.com/foaf/0.1/homepage> <http://rds.posccaesar.org/ontology/plm/doc/chebi-adapt>.
-<http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt-provenance> a <https://posccaesar.org/metadata/Provenance>;
-                                                                    <https://posccaesar.org/metadata/hasLogEntry> <https://posccaesar.org/provisioning/logentry/5234ce74-c013-4f0b-ad20-14267bccf951>;
-                                                                    <https://posccaesar.org/metadata/referent> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>.
-<http://rds.posccaesar.org/ontology/plm/ont/core> a <http://www.w3.org/2002/07/owl#Ontology>;
-                                                  rdfs:label "core".
-<http://rds.posccaesar.org/ontology/plm/rdl/> a <http://www.w3.org/2002/07/owl#ObjectProperty>.
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> a <http://www.w3.org/2002/07/owl#ObjectProperty>;
+                                                           rdfs:comment "The ChEBI entity defining the substance this chemical component consist of";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "chemical substance".
+                                                           rdfs:label "chemical substance";
+                                                           rdfs:range <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004935>;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "The ChEBI entity defining the substance this chemical component consist of".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> a <http://www.w3.org/2002/07/owl#DatatypeProperty>;
+                                                           rdfs:comment "Number of hydrogen atoms in the referenced ChEBI entity";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "hasHydrogenAtoms".
+                                                           rdfs:label "hasHydrogenAtoms";
+                                                           rdfs:range xsd:nonNegativeInteger;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "Number of hydrogen atoms in the referenced ChEBI entity".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> a <http://www.w3.org/2002/07/owl#DatatypeProperty>;
+                                                           rdfs:comment "Number of nitrogen atoms in the referenced ChEBI entity";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "hasNitrogenAtoms".
+                                                           rdfs:label "hasNitrogenAtoms";
+                                                           rdfs:range xsd:nonNegativeInteger;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "Number of nitrogen atoms in the referenced ChEBI entity".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> a <http://www.w3.org/2002/07/owl#DatatypeProperty>;
+                                                           rdfs:comment "Number of oxygen atoms in the referenced ChEBI entity";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "hasOxygenAtoms".
+                                                           rdfs:label "hasOxygenAtoms";
+                                                           rdfs:range xsd:nonNegativeInteger;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "Number of oxygen atoms in the referenced ChEBI entity".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> a <http://www.w3.org/2002/07/owl#DatatypeProperty>;
+                                                           rdfs:comment "Number of carbon atoms in the referenced ChEBI entity";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "hasCarbonAtoms".
+                                                           rdfs:label "hasCarbonAtoms";
+                                                           rdfs:range xsd:nonNegativeInteger;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "Number of carbon atoms in the referenced ChEBI entity".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> a <http://www.w3.org/2002/07/owl#DatatypeProperty>;
+                                                           rdfs:comment "Number of sulfur atoms in the referenced ChEBI entity";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "hasSulfurAtoms".
+                                                           rdfs:label "hasSulfurAtoms";
+                                                           rdfs:range xsd:nonNegativeInteger;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "Number of sulfur atoms in the referenced ChEBI entity".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939> a <http://www.w3.org/2002/07/owl#Class>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "Chemical".
+                                                           rdfs:label "Chemical";
+                                                           rdfs:subClassOf <http://rds.posccaesar.org/ontology/lis14/rdl/Compound>.
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> a <http://www.w3.org/2002/07/owl#Class>;
+                                                           rdfs:comment "A chemical component of a stream";
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "Chemical component of stream".
+                                                           rdfs:label "Chemical component of stream";
+                                                           rdfs:subClassOf [<http://www.w3.org/2002/07/owl#someValuesFrom> <http://rds.posccaesar.org/ontology/lis14/rdl/Stream> ; 
+                                                                            <http://www.w3.org/2002/07/owl#onProperty> <http://rds.posccaesar.org/ontology/lis14/rdl/partOf> ; 
+                                                                            a <http://www.w3.org/2002/07/owl#Restriction>],
+                                                                           <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939>;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "A chemical component of a stream".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> a <http://www.w3.org/2002/07/owl#ObjectProperty>;
+                                                           rdfs:comment "The datum determining this material composition quality";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005604>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "chemically determined as".
+                                                           rdfs:label "chemically determined as";
+                                                           rdfs:range <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005606>;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "The datum determining this material composition quality".
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> a <http://www.w3.org/2002/07/owl#ObjectProperty>;
+                                                           rdfs:comment "The ChEBI concept describing the chemical referred to by a chemical composition datum";
+                                                           rdfs:domain <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005606>;
                                                            rdfs:isDefinedBy <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt>;
-                                                           rdfs:label "chemical".
-rdfs:comment a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-             rdfs:label "comment".
-rdfs:label a <http://www.w3.org/2002/07/owl#AnnotationProperty>;
-           rdfs:label "label".
-xsd:date a rdfs:Datatype.
-xsd:dateTime a rdfs:Datatype.
-<http://www.w3.org/2002/07/owl#versionInfo> a <http://www.w3.org/2002/07/owl#AnnotationProperty>.
-<https://posccaesar.org/provisioning/logentry/5234ce74-c013-4f0b-ad20-14267bccf951> a <https://posccaesar.org/metadata/log/LogEntry>,
-                                                                                      <https://posccaesar.org/metadata/log/UploadLogEntry>.
+                                                           rdfs:label "chemical";
+                                                           rdfs:range <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004935>;
+                                                           <http://www.w3.org/2004/02/skos/core#definition> "The ChEBI concept describing the chemical referred to by a chemical composition datum".

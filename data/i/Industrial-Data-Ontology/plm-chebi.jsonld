@@ -1,25 +1,38 @@
 [
   {
-    "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt-provenance",
-    "https://posccaesar.org/metadata/hasLogEntry": [
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
-        "@id": "https://posccaesar.org/provisioning/logentry/5234ce74-c013-4f0b-ad20-14267bccf951"
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005606"
       }
     ],
-    "https://posccaesar.org/metadata/referent": [
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004935"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The ChEBI concept describing the chemical referred to by a chemical composition datum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
       }
     ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The ChEBI concept describing the chemical referred to by a chemical composition datum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "chemical"
+      }
+    ],
     "@type": [
-      "https://posccaesar.org/metadata/Provenance"
-    ]
-  },
-  {
-    "@id": "https://posccaesar.org/provisioning/logentry/5234ce74-c013-4f0b-ad20-14267bccf951",
-    "@type": [
-      "https://posccaesar.org/metadata/log/LogEntry",
-      "https://posccaesar.org/metadata/log/UploadLogEntry"
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
     ]
   },
   {
@@ -157,261 +170,32 @@
     ]
   },
   {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/ont/core",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "core"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Ontology"
-    ]
-  },
-  {
-    "@id": "http://purl.org/pav/createdBy",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Created by"
-      },
-      {
-        "@value": "createdBy"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2000/01/rdf-schema#label",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "label"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2000/01/rdf-schema#comment",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "comment"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/issued",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "issued"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2001/XMLSchema#date",
-    "@type": [
-      "http://www.w3.org/2000/01/rdf-schema#Datatype"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/modified",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "modified"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2002/07/owl#versionInfo",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/license",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "license"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/publisher",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "publisher"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/pav/lastUpdateOn",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "lastUpdateOn"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2001/XMLSchema#dateTime",
-    "@type": [
-      "http://www.w3.org/2000/01/rdf-schema#Datatype"
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "hasNitrogenAtoms"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "chemical substance"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "hasCarbonAtoms"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "hasOxygenAtoms"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "hasSulfurAtoms"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "chemically determined as"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Chemical"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "chemical"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
-      }
-    ]
-  },
-  {
     "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Number of hydrogen atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of hydrogen atoms in the referenced ChEBI entity"
+      }
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@value": "hasHydrogenAtoms"
@@ -419,15 +203,33 @@
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000",
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:Ba967550e1324c6757f49f52abfe414e3"
+      },
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "A chemical component of a stream"
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
       }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000",
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A chemical component of a stream"
+      }
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@value": "Chemical component of stream"
@@ -435,11 +237,259 @@
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "_:Ba967550e1324c6757f49f52abfe414e3",
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/Stream"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939",
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/Compound"
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
       }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Chemical"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Number of nitrogen atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of nitrogen atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasNitrogenAtoms"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Number of carbon atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of carbon atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasCarbonAtoms"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Number of oxygen atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of oxygen atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasOxygenAtoms"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004935"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The ChEBI entity defining the substance this chemical component consist of"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The ChEBI entity defining the substance this chemical component consist of"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "chemical substance"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005604"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005606"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The datum determining this material composition quality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "The datum determining this material composition quality"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "chemically determined as"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Number of sulfur atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "Number of sulfur atoms in the referenced ChEBI entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "hasSulfurAtoms"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
     ]
   }
 ]

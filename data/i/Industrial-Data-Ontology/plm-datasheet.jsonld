@@ -1,5 +1,87 @@
 [
   {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029510",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "A 'classification datum' is a reified classification, with a subject classified by a punned class."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029509"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The 'datum attribute' relationship on a 'classification datum' serves as an informal record of the significance of the (reified) classification. I.e., while any individual will be a member of several classes, the 'datum attribute' should point to a (shortcut) property that indicates the significance of the classification in question; this metadata is in general significant. For example, the 'datum attribute' can indicate that the classification establishes EX class, or the line size, of the subject."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Classification Datum"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029509",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "A 'relationship datum' is a reified relationship, with a subject related by an attribute to an individual."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029508"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "For the special case of relata that are classes, use 'classification datum'."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Relationship Datum"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
     "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet",
     "http://purl.org/dc/elements/1.1/rights": [
       {
@@ -79,308 +161,115 @@
     ]
   },
   {
-    "@id": "http://rds.posccaesar.org/ontology/plm/ont/document",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029532",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
-        "@value": "document"
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
       }
     ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Ontology"
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet-provenance",
-    "https://posccaesar.org/metadata/hasLogEntry": [
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
       {
-        "@id": "https://posccaesar.org/provisioning/logentry/95658aa0-d69a-4c27-8983-ad83fda0d8f3"
+        "@value": "If x has 'datum source row' y, then y is the row in which x appears on the source datasheet."
       }
     ],
-    "https://posccaesar.org/metadata/referent": [
+    "http://www.w3.org/2004/02/skos/core#example": [
       {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+        "@value": ""
       }
     ],
-    "@type": [
-      "https://posccaesar.org/metadata/Provenance"
-    ]
-  },
-  {
-    "@id": "https://posccaesar.org/provisioning/logentry/95658aa0-d69a-4c27-8983-ad83fda0d8f3",
-    "@type": [
-      "https://posccaesar.org/metadata/log/LogEntry",
-      "https://posccaesar.org/metadata/log/UploadLogEntry"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/elements/1.1/rights",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
       {
-        "@value": "rights"
+        "@value": ""
       }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/description",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "description"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/pav/lastUpdateOn",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "lastUpdateOn"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2001/XMLSchema#dateTime",
-    "@type": [
-      "http://www.w3.org/2000/01/rdf-schema#Datatype"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/publisher",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "publisher"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/license",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "license"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2002/07/owl#versionInfo",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/title",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "title"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/modified",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "modified"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2001/XMLSchema#date",
-    "@type": [
-      "http://www.w3.org/2000/01/rdf-schema#Datatype"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/issued",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "issued"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2000/01/rdf-schema#comment",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "comment"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/creator",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "creator"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://www.w3.org/2000/01/rdf-schema#label",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "label"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029506",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "contains datum"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
     "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
       }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029534",
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "datum source filename"
+        "@value": "datum source row"
       }
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "A 'datasheet datum' is an entry on a 'datasheet' that is suitable for making an elementary assertion."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": "A composite field with label \"weight\", a subfield for unit of measure, and a subfield for a numeric value for recording the mass of the datasheet subject; a field labelled \"coating\" with a subfield for recording the coating type of the datasheet subject; an unlabelled field that provides the title of the datasheet; a field labelled \"operating conditions\" to indicate the start of a topical datasheet section."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The use of \"elementary\" in the definition of 'datasheet datum' means that any part of a datasheet datum fails to express a full a assertion. Thus, if a datum reads \"Linesize out 0.5 inch\", neither of \"Linesize out\", \"0.5\", and \"inch\" expresses a statement on its own."
+      },
+      {
+        "@value": "A datasheet datum will often be used to represent a semantic relationship in reified form. We use the term \"proto-semantic\" to informally describe the purpose of this kind of representation: a typical datasheet datum of interest contains information that motivates the introduction of semantic axioms."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
       }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029504",
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "Datasheet"
+        "@value": "Datasheet Datum"
       }
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029518",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum classifier"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029524",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Case"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029508",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Attribute Datum"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004908",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Document"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029513",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Section Datum"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
     ]
   },
   {
     "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029511",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029508"
+      },
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/QualityDatum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@value": "Datasheet Quantity Datum"
@@ -388,15 +277,800 @@
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029508",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "An 'attribute datum' is a reified relationship with subject and attribute. To obtain a full relationship, use subclasses 'relationship datum' or 'quantity datum'."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "The class 'attribute datum' is intended as an abstract class, with subclasses 'relationship datum' and 'quantity datum'."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
       }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Attribute Datum"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029533",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum source column' y, then y is the column in which x appears on the source datasheet."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum source column"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "This is an \"abstract\" superproperty for the object properties that characterize datasheet datums."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum related to"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029515",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x is a 'datum last revised in' y, then x is a 'datasheet datum' on a datasheet z, y is the current or an earlier version of z, and y is the earliest version since which the value that x has on z has remained the same."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029504"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "A simpler version of the definition: This property points to the last datasheet revision that changed the value of the datum. (This is informal, a datum is identified relatively to the datasheet it appears on; it doesn't actually \"change value\", but is related to earlier iterations that appear in the same place, as part a series.)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum last revised in"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029504",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "A datasheet is a document with labelled entries for describing the characteristics of an entity."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": "A process datasheet, an instrument datasheet."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004908"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": "https://en.wikipedia.org/wiki/Datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Datasheet"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029512",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "A 'case datum' represents a simulated or hypothetical case."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Datasheet datums that belong to a case need to be related to the relevant case. Point to the 'case' using the relation 'datum of case'."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Case Datum"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029534",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum source filename' y, then y is the filename of the source datasheet in which x appears (without directory path)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum source filename"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029513",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "A 'section datum' represents a section of a datasheet, and generally provides a title for the section."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": "\"General\", \"Equipment Conditions\", \"Special Conditions\""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Section Datum"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029535",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum source sort index' y, then y is the number of the row describing x in the OTTR mapping worksheet. This provides a sort order for queries."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum source sort index"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029518",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029510"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum classifier' y, then x is a 'classification datum' that relates its 'datum subject' to a punned class y of which x is a member, i.e., x is a reified classification."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#Concept"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Reified classes should be typed with a \"classifier\" subclass of skos:Concept."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029517"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum classifier"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029517",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029509"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum object' y, then x is a 'relationship datum' that relates its 'datum subject' to the individual y, i.e., x is a reified relationship."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum object"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029519",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029508"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum attribute' y, then x is an 'attribute datum' that relates x to an object or quantity datum by the relation y, i.e., x is a reified relationship."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum attribute"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029516",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029508"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum subject' y, then x is an 'attribute datum' that characterises y."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "In line with the reified approach of the datasheet datum approach, the subject of a datum will generally appear on the left side of the datum attribute, after lifting to an OWL axiom."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514"
+      },
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/isAbout"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum subject"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004908",
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "A document."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      },
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/core"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@value": "A document."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Document"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029521",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum label' y, then y is the descriptive label of the datasheet datum entry x."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum label"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029522",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datum value' y, then y is the literal string value of the datasheet datum entry x."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum value"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029520",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x is a 'datum of case' y, then (1) x is an 'attribute datum' valid only in the alternative case/scenario/possible world represented by 'case' y, or (2) x is a 'case datum' that serves to record the case on the datasheet."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029524"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Consider whether to let an attribute datum point to the 'case datum' instead of the 'case', as this may simplify processing."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum of case"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029524",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "A case is a scenario, a possible world, within which certain attribute values are valid."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": "A scenario simulated as operations over 15 years; the state of affairs on given that a design alternative is selected."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/InformationObject"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "A case is typically established as a simulation, but may also represent an alternative configuration, etc."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Case"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029525",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x is a 'datum in section' y, then x is a 'datasheet datum', y is a 'section datum', and x appears in the datasheet section represented by y."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029513"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "datum in section"
+      }
+    ],
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
     ]
   },
   {
     "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029523",
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029504"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x has 'datasheet revision number' y, then x is a 'datasheet' and y is a string value that represents the unique revision of x."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "This relation may not need to be a data property. Consider whether typing as annotation property is sufficient."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@value": "datasheet revision number"
@@ -405,47 +1079,43 @@
     "@type": [
       "http://www.w3.org/2002/07/owl#FunctionalProperty",
       "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029533",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum source column"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029521",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum label"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
     ]
   },
   {
     "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029507",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/isPrimitive": [
+      {
+        "@value": "false"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029506"
+      }
+    ],
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/usageNote": [
+      {
+        "@value": "For annotations, see the inverse relation 'contains datum'."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://example.org/rdl/PCA_100029506"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514"
+      },
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/partOf"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
+      }
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@value": "datum on document"
@@ -453,246 +1123,63 @@
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ]
+  },
+  {
+    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029506",
+    "https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/naturalLanguageDefinition": [
+      {
+        "@value": "If x 'contains datum' y, then x is a 'document', y is a 'datasheet datum', and y appears as an entry on x."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@value": "Spreadsheet C143-1 contains the 'relationship datum' \"Location code: AP100\"; the 'section datum' \"Equipment Conditions\"; the 'quantity datum' \"Line wall thickness 2.77 mm\"."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@value": ""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/lis14/rdl/hasPart"
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
       }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029517",
+    ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "datum object"
+        "@value": "contains datum"
       }
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Datasheet Datum"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029515",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum last revised in"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029535",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum source sort index"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029509",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Relationship Datum"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029519",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum attribute"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029525",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum in section"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
     ]
   },
   {
     "@id": "http://rds.posccaesar.org/ontology/plm/rdl/",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004908"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029505"
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
       {
         "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029512",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Case Datum"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029532",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum source row"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029510",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Classification Datum"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029516",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum subject"
       }
     ],
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029522",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum value"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029514",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum related to"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
-    ]
-  },
-  {
-    "@id": "http://rds.posccaesar.org/ontology/plm/rdl/PCA_100029520",
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "datum of case"
-      }
-    ],
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
-      {
-        "@id": "http://rds.posccaesar.org/ontology/plm/ont/datasheet"
-      }
     ]
   }
 ]

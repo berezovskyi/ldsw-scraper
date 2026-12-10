@@ -1,16 +1,3 @@
-<http://purl.org/dc/terms/issued> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/issued> <http://www.w3.org/2000/01/rdf-schema#label> "issued"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/license> <http://www.w3.org/2000/01/rdf-schema#label> "license"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/dc/terms/modified> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/modified> <http://www.w3.org/2000/01/rdf-schema#label> "modified"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/publisher> <http://www.w3.org/2000/01/rdf-schema#label> "publisher"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/createdBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/pav/createdBy> <http://www.w3.org/2000/01/rdf-schema#label> "Created by"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/createdBy> <http://www.w3.org/2000/01/rdf-schema#label> "createdBy"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/lastUpdateOn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/pav/lastUpdateOn> <http://www.w3.org/2000/01/rdf-schema#label> "lastUpdateOn"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> <http://ns.ottr.xyz/0.4/status> <http://ns.ottr.xyz/0.4/incomplete> .
 <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> <http://purl.org/dc/elements/1.1/creator> <https://orcid.org/0000-0001-8076-7460> .
 <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> <http://purl.org/dc/elements/1.1/description> "ChEBI entities ontology for PLM RDL. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied."^^<http://www.w3.org/2001/XMLSchema#string> .
@@ -39,48 +26,73 @@
 <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> <http://www.w3.org/2004/02/skos/core#changeNote> "Added chebi entities."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> <http://www.w3.org/2004/02/skos/core#changeNote> "2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> <http://xmlns.com/foaf/0.1/homepage> <http://rds.posccaesar.org/ontology/plm/doc/chebi-adapt> .
-<http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt-provenance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://posccaesar.org/metadata/Provenance> .
-<http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt-provenance> <https://posccaesar.org/metadata/hasLogEntry> <https://posccaesar.org/provisioning/logentry/5234ce74-c013-4f0b-ad20-14267bccf951> .
-<http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt-provenance> <https://posccaesar.org/metadata/referent> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
-<http://rds.posccaesar.org/ontology/plm/ont/core> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<http://rds.posccaesar.org/ontology/plm/ont/core> <http://www.w3.org/2000/01/rdf-schema#label> "core"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/rdl/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> <http://www.w3.org/2000/01/rdf-schema#comment> "The ChEBI entity defining the substance this chemical component consist of"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> <http://www.w3.org/2000/01/rdf-schema#label> "chemical substance"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> <http://www.w3.org/2000/01/rdf-schema#range> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004935> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004912> <http://www.w3.org/2004/02/skos/core#definition> "The ChEBI entity defining the substance this chemical component consist of"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of hydrogen atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> <http://www.w3.org/2000/01/rdf-schema#label> "hasHydrogenAtoms"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004929> <http://www.w3.org/2004/02/skos/core#definition> "Number of hydrogen atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of nitrogen atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> <http://www.w3.org/2000/01/rdf-schema#label> "hasNitrogenAtoms"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004930> <http://www.w3.org/2004/02/skos/core#definition> "Number of nitrogen atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of oxygen atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> <http://www.w3.org/2000/01/rdf-schema#label> "hasOxygenAtoms"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004931> <http://www.w3.org/2004/02/skos/core#definition> "Number of oxygen atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of carbon atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> <http://www.w3.org/2000/01/rdf-schema#label> "hasCarbonAtoms"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004932> <http://www.w3.org/2004/02/skos/core#definition> "Number of carbon atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> <http://www.w3.org/2000/01/rdf-schema#comment> "Number of sulfur atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001503> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> <http://www.w3.org/2000/01/rdf-schema#label> "hasSulfurAtoms"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004933> <http://www.w3.org/2004/02/skos/core#definition> "Number of sulfur atoms in the referenced ChEBI entity"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939> <http://www.w3.org/2000/01/rdf-schema#label> "Chemical"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/lis14/rdl/Compound> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> <http://www.w3.org/2000/01/rdf-schema#comment> "A chemical component of a stream"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> <http://www.w3.org/2000/01/rdf-schema#label> "Chemical component of stream"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:autos3418 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://rds.posccaesar.org/ontology/lis14/rdl/Stream> .
+_:autos3418 <http://www.w3.org/2002/07/owl#onProperty> <http://rds.posccaesar.org/ontology/lis14/rdl/partOf> .
+_:autos3418 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:autos3418 .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004939> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005000> <http://www.w3.org/2004/02/skos/core#definition> "A chemical component of a stream"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> <http://www.w3.org/2000/01/rdf-schema#comment> "The datum determining this material composition quality"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005604> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> <http://www.w3.org/2000/01/rdf-schema#label> "chemically determined as"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> <http://www.w3.org/2000/01/rdf-schema#range> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005606> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005605> <http://www.w3.org/2004/02/skos/core#definition> "The datum determining this material composition quality"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> <http://www.w3.org/2000/01/rdf-schema#comment> "The ChEBI concept describing the chemical referred to by a chemical composition datum"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> <http://www.w3.org/2000/01/rdf-schema#domain> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005606> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/chebi-adapt> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> <http://www.w3.org/2000/01/rdf-schema#label> "chemical"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/2000/01/rdf-schema#label> "comment"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://www.w3.org/2000/01/rdf-schema#label> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://www.w3.org/2000/01/rdf-schema#label> <http://www.w3.org/2000/01/rdf-schema#label> "label"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
-<http://www.w3.org/2001/XMLSchema#dateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
-<http://www.w3.org/2002/07/owl#versionInfo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<https://posccaesar.org/provisioning/logentry/5234ce74-c013-4f0b-ad20-14267bccf951> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://posccaesar.org/metadata/log/LogEntry> .
-<https://posccaesar.org/provisioning/logentry/5234ce74-c013-4f0b-ad20-14267bccf951> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://posccaesar.org/metadata/log/UploadLogEntry> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> <http://www.w3.org/2000/01/rdf-schema#range> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004935> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100005607> <http://www.w3.org/2004/02/skos/core#definition> "The ChEBI concept describing the chemical referred to by a chemical composition datum"^^<http://www.w3.org/2001/XMLSchema#string> .

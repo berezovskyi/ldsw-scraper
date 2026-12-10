@@ -1,60 +1,259 @@
-<http://purl.org/dc/terms/issued> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/issued> <http://www.w3.org/2000/01/rdf-schema#label> "issued"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/license> <http://www.w3.org/2000/01/rdf-schema#label> "license"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/dc/terms/modified> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/modified> <http://www.w3.org/2000/01/rdf-schema#label> "modified"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/dc/terms/publisher> <http://www.w3.org/2000/01/rdf-schema#label> "publisher"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/contributedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/pav/contributedBy> <http://www.w3.org/2000/01/rdf-schema#label> "contributedBy"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/createdBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/pav/createdBy> <http://www.w3.org/2000/01/rdf-schema#label> "Created by"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/createdBy> <http://www.w3.org/2000/01/rdf-schema#label> "createdBy"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/derivedFrom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/pav/derivedFrom> <http://www.w3.org/2000/01/rdf-schema#label> "derivedFrom"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://purl.org/pav/lastUpdateOn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://purl.org/pav/lastUpdateOn> <http://www.w3.org/2000/01/rdf-schema#label> "lastUpdateOn"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/core> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<http://rds.posccaesar.org/ontology/plm/ont/core> <http://www.w3.org/2000/01/rdf-schema#label> "core"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/document> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<http://rds.posccaesar.org/ontology/plm/ont/document> <http://www.w3.org/2000/01/rdf-schema#label> "document"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://ns.ottr.xyz/0.4/status> <http://ns.ottr.xyz/0.4/incomplete> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/elements/1.1/contributor> <https://dblp.org/pid/227/6122.html> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/elements/1.1/contributor> <https://orcid.org/0000-0002-1172-478X> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/elements/1.1/creator> <https://orcid.org/0000-0002-7167-7321> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/elements/1.1/description> "Equipment ontology for PLM RDL. Demonstrates assignment of (only) function to generic equipment classes. Disclaimer: This ontology is based on an earlier, unspecified version of IDO and may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied."^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/elements/1.1/title> "equipment"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/terms/issued> "2021-08-27"^^<http://www.w3.org/2001/XMLSchema#date> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/terms/modified> "2022-09-26"^^<http://www.w3.org/2001/XMLSchema#date> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/terms/publisher> <http://www.posccaesar.org/> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/dc/terms/subject> <https://en.wikipedia.org/wiki/Chemical_plant> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/pav/contributedBy> <https://dblp.org/pid/227/6122.html> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/pav/contributedBy> <https://orcid.org/0000-0002-1172-478X> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/pav/derivedFrom> <https://www.avt.rwth-aachen.de/cms/AVT/Wirtschaft/SoftwareSimulation/~ipts/OntoCape> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/pav/hasPreviousVersion> <http://rds.posccaesar.org/ontology/plm/ont/equipment/0.9.0> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/pav/lastUpdateOn> "2022-09-26T23:40:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/vocab/vann/preferredNamespacePrefix> "rdl"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://purl.org/vocab/vann/preferredNamespaceUri> <http://rds.posccaesar.org/ontology/plm/rdl/> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://rdfs.org/ns/void#exampleResource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001006> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://rdfs.org/ns/void#feature> <http://www.w3.org/ns/formats/Turtle> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://rdfs.org/ns/void#feature> <http://www.w3.org/ns/formats/JSON-LD> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://rdfs.org/ns/void#feature> <http://www.w3.org/ns/formats/OWL_Manchester> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://rdfs.org/ns/void#feature> <http://www.w3.org/ns/formats/RDF_XML> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://rdfs.org/ns/void#feature> <http://www.w3.org/ns/formats/N-Triples> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://rdfs.org/ns/void#sparqlEndpoint> <https://rds.posccaesar.org/ontology/sparql> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2000/01/rdf-schema#comment> "Equipment ontology for PLM RDL. Demonstrates assignment of (only) function to generic equipment classes. Disclaimer: This ontology is based on an earlier, unspecified version of IDO. Since parts of IDO have been removed in later releases, this ontology may include references that are not valid in the latest IDO version. It is published here to give users a starting point and inspiration for how IDO can be applied. Your feedback will help us develop updated ontologies aligned with the latest IDO version."^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2000/01/rdf-schema#label> "equipment"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2002/07/owl#imports> <http://rds.posccaesar.org/ontology/plm/ont/process> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2002/07/owl#imports> <http://rds.posccaesar.org/ontology/plm/ont/document> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2002/07/owl#versionIRI> <http://rds.posccaesar.org/ontology/plm/ont/equipment/0.9.1> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2002/07/owl#versionInfo> "0.9.1"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2004/02/skos/core#changeNote> "Changed sparql endpoint."^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://www.w3.org/2004/02/skos/core#changeNote> "2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values."^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/ont/equipment> <http://xmlns.com/foaf/0.1/homepage> <http://rds.posccaesar.org/ontology/plm/doc/equipment> .
+_:B036f783f4d362c50d0e1703835789aa8 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B036f783f4d362c50d0e1703835789aa8 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B036f783f4d362c50d0e1703835789aa8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B036f783f4d362c50d0e1703835789aa8 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B036f783f4d362c50d0e1703835789aa8 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> .
+_:B036f783f4d362c50d0e1703835789aa8 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9685322> .
+_:B054eddbad3361c3ddfad4961dc88bbe1 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B054eddbad3361c3ddfad4961dc88bbe1 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B054eddbad3361c3ddfad4961dc88bbe1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B054eddbad3361c3ddfad4961dc88bbe1 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B054eddbad3361c3ddfad4961dc88bbe1 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> .
+_:B054eddbad3361c3ddfad4961dc88bbe1 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003005> .
+_:B08033bcb8cbbc3954a82b23b6ab46ae9 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B08033bcb8cbbc3954a82b23b6ab46ae9 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B08033bcb8cbbc3954a82b23b6ab46ae9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B08033bcb8cbbc3954a82b23b6ab46ae9 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B08033bcb8cbbc3954a82b23b6ab46ae9 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> .
+_:B08033bcb8cbbc3954a82b23b6ab46ae9 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9677312> .
+_:B0a6714bbc25c3e84b698c575dd283135 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B0a6714bbc25c3e84b698c575dd283135 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B0a6714bbc25c3e84b698c575dd283135 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B0a6714bbc25c3e84b698c575dd283135 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B0a6714bbc25c3e84b698c575dd283135 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> .
+_:B0a6714bbc25c3e84b698c575dd283135 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9679517> .
+_:B0ae573e4327af2ba409fd75f5a2b6f79 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B0ae573e4327af2ba409fd75f5a2b6f79 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B0ae573e4327af2ba409fd75f5a2b6f79 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B0ae573e4327af2ba409fd75f5a2b6f79 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B0ae573e4327af2ba409fd75f5a2b6f79 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> .
+_:B0ae573e4327af2ba409fd75f5a2b6f79 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9647297> .
+_:B1f0743774a6a6f6bd7781fb2ce7f2033 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B1f0743774a6a6f6bd7781fb2ce7f2033 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B1f0743774a6a6f6bd7781fb2ce7f2033 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B1f0743774a6a6f6bd7781fb2ce7f2033 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B1f0743774a6a6f6bd7781fb2ce7f2033 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> .
+_:B1f0743774a6a6f6bd7781fb2ce7f2033 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003002> .
+_:B27a165c688585272732eb8b3a7cbbfbb <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B27a165c688585272732eb8b3a7cbbfbb <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B27a165c688585272732eb8b3a7cbbfbb <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B27a165c688585272732eb8b3a7cbbfbb <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B27a165c688585272732eb8b3a7cbbfbb <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> .
+_:B27a165c688585272732eb8b3a7cbbfbb <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9663902> .
+_:B3ff48a38e0a1bcbca728232f7de2165d <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B3ff48a38e0a1bcbca728232f7de2165d <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B3ff48a38e0a1bcbca728232f7de2165d <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B3ff48a38e0a1bcbca728232f7de2165d <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B3ff48a38e0a1bcbca728232f7de2165d <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> .
+_:B3ff48a38e0a1bcbca728232f7de2165d <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9693827> .
+_:B4232f82f5b269b335a3d674659597cdb <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B4232f82f5b269b335a3d674659597cdb <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B4232f82f5b269b335a3d674659597cdb <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B4232f82f5b269b335a3d674659597cdb <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B4232f82f5b269b335a3d674659597cdb <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> .
+_:B4232f82f5b269b335a3d674659597cdb <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9693287> .
+_:B455a9d332455a2c063f7e4c22477d861 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B455a9d332455a2c063f7e4c22477d861 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B455a9d332455a2c063f7e4c22477d861 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B455a9d332455a2c063f7e4c22477d861 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B455a9d332455a2c063f7e4c22477d861 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> .
+_:B455a9d332455a2c063f7e4c22477d861 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003007> .
+_:B4cbcdef1aae8b4170dc9c4f187b77845 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B4cbcdef1aae8b4170dc9c4f187b77845 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B4cbcdef1aae8b4170dc9c4f187b77845 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B4cbcdef1aae8b4170dc9c4f187b77845 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B4cbcdef1aae8b4170dc9c4f187b77845 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> .
+_:B4cbcdef1aae8b4170dc9c4f187b77845 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS15936236> .
+_:B585417cfba4b7950e827e8a13c8f773d <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B585417cfba4b7950e827e8a13c8f773d <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B585417cfba4b7950e827e8a13c8f773d <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B585417cfba4b7950e827e8a13c8f773d <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B585417cfba4b7950e827e8a13c8f773d <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> .
+_:B585417cfba4b7950e827e8a13c8f773d <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9656792> .
+_:B5891ebd46734f700e303c6d8540d7ebf <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B5891ebd46734f700e303c6d8540d7ebf <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B5891ebd46734f700e303c6d8540d7ebf <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B5891ebd46734f700e303c6d8540d7ebf <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B5891ebd46734f700e303c6d8540d7ebf <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> .
+_:B5891ebd46734f700e303c6d8540d7ebf <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9666872> .
+_:B6c9fe67cb3903244c37be13c6b5f3214 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B6c9fe67cb3903244c37be13c6b5f3214 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B6c9fe67cb3903244c37be13c6b5f3214 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B6c9fe67cb3903244c37be13c6b5f3214 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B6c9fe67cb3903244c37be13c6b5f3214 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> .
+_:B6c9fe67cb3903244c37be13c6b5f3214 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS10802134> .
+_:B6fb505a6224b40caa590accdd8972d8c <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B6fb505a6224b40caa590accdd8972d8c <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B6fb505a6224b40caa590accdd8972d8c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B6fb505a6224b40caa590accdd8972d8c <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B6fb505a6224b40caa590accdd8972d8c <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> .
+_:B6fb505a6224b40caa590accdd8972d8c <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003009> .
+_:B7323a00cb82d48b156cf5485a23a65ab <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B7323a00cb82d48b156cf5485a23a65ab <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B7323a00cb82d48b156cf5485a23a65ab <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B7323a00cb82d48b156cf5485a23a65ab <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B7323a00cb82d48b156cf5485a23a65ab <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> .
+_:B7323a00cb82d48b156cf5485a23a65ab <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9652247> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#relatedMatch> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS359189> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://www.w3.org/2004/02/skos/core#note> "ENTHALPY in PCA RDL is a SinglePropertyDimension entity"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:B7d3f17f42eb26b07db38d4bb7e493a4c <http://www.w3.org/2004/02/skos/core#note> "not an Activity."^^<http://www.w3.org/2001/XMLSchema#string> .
+_:B7eaff8892ff76f96bd1fd8375ea94c80 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B7eaff8892ff76f96bd1fd8375ea94c80 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B7eaff8892ff76f96bd1fd8375ea94c80 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B7eaff8892ff76f96bd1fd8375ea94c80 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B7eaff8892ff76f96bd1fd8375ea94c80 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> .
+_:B7eaff8892ff76f96bd1fd8375ea94c80 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9684422> .
+_:B85b043e0110753c7c7db617f6be00f3e <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B85b043e0110753c7c7db617f6be00f3e <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B85b043e0110753c7c7db617f6be00f3e <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B85b043e0110753c7c7db617f6be00f3e <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B85b043e0110753c7c7db617f6be00f3e <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> .
+_:B85b043e0110753c7c7db617f6be00f3e <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9657917> .
+_:B87b6cd511a59373f337af21951aa9da5 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B87b6cd511a59373f337af21951aa9da5 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B87b6cd511a59373f337af21951aa9da5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B87b6cd511a59373f337af21951aa9da5 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B87b6cd511a59373f337af21951aa9da5 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> .
+_:B87b6cd511a59373f337af21951aa9da5 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9685862> .
+_:B8bc39aac2a791d4fe0f929cb04b22653 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B8bc39aac2a791d4fe0f929cb04b22653 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B8bc39aac2a791d4fe0f929cb04b22653 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B8bc39aac2a791d4fe0f929cb04b22653 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B8bc39aac2a791d4fe0f929cb04b22653 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> .
+_:B8bc39aac2a791d4fe0f929cb04b22653 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9673082> .
+_:B8e09b592fab44a740f902e531f24cdd4 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B8e09b592fab44a740f902e531f24cdd4 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B8e09b592fab44a740f902e531f24cdd4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B8e09b592fab44a740f902e531f24cdd4 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B8e09b592fab44a740f902e531f24cdd4 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> .
+_:B8e09b592fab44a740f902e531f24cdd4 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003004> .
+_:B91866eafdbb4dfad794a32834a14d6bd <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B91866eafdbb4dfad794a32834a14d6bd <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B91866eafdbb4dfad794a32834a14d6bd <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B91866eafdbb4dfad794a32834a14d6bd <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B91866eafdbb4dfad794a32834a14d6bd <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> .
+_:B91866eafdbb4dfad794a32834a14d6bd <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9661922> .
+_:B940f30d0a604b26e0327b26c3381eb4d <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:B940f30d0a604b26e0327b26c3381eb4d <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B940f30d0a604b26e0327b26c3381eb4d <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B940f30d0a604b26e0327b26c3381eb4d <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B940f30d0a604b26e0327b26c3381eb4d <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> .
+_:B940f30d0a604b26e0327b26c3381eb4d <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS10792819> .
+_:B999492df1303322c74514c57fe46f720 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B999492df1303322c74514c57fe46f720 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B999492df1303322c74514c57fe46f720 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B999492df1303322c74514c57fe46f720 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B999492df1303322c74514c57fe46f720 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> .
+_:B999492df1303322c74514c57fe46f720 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9654947> .
+_:B99ed76a23d332d277e4f160c3561238a <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B99ed76a23d332d277e4f160c3561238a <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B99ed76a23d332d277e4f160c3561238a <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B99ed76a23d332d277e4f160c3561238a <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B99ed76a23d332d277e4f160c3561238a <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> .
+_:B99ed76a23d332d277e4f160c3561238a <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9651302> .
+_:B9a2e3b96bf5dd9e638cc566e0d6b60f6 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:B9a2e3b96bf5dd9e638cc566e0d6b60f6 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:B9a2e3b96bf5dd9e638cc566e0d6b60f6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:B9a2e3b96bf5dd9e638cc566e0d6b60f6 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:B9a2e3b96bf5dd9e638cc566e0d6b60f6 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> .
+_:B9a2e3b96bf5dd9e638cc566e0d6b60f6 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9654902> .
+_:Ba326fd7110baf445762599f10f0976b1 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:Ba326fd7110baf445762599f10f0976b1 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Ba326fd7110baf445762599f10f0976b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Ba326fd7110baf445762599f10f0976b1 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Ba326fd7110baf445762599f10f0976b1 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> .
+_:Ba326fd7110baf445762599f10f0976b1 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9681902> .
+_:Ba9f7a2c415140f25c5fe142d630a22ca <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:Ba9f7a2c415140f25c5fe142d630a22ca <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Ba9f7a2c415140f25c5fe142d630a22ca <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Ba9f7a2c415140f25c5fe142d630a22ca <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Ba9f7a2c415140f25c5fe142d630a22ca <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> .
+_:Ba9f7a2c415140f25c5fe142d630a22ca <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9667367> .
+_:Bad0cf2877e182c415b490527401ed574 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bad0cf2877e182c415b490527401ed574 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bad0cf2877e182c415b490527401ed574 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bad0cf2877e182c415b490527401ed574 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bad0cf2877e182c415b490527401ed574 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+_:Bad0cf2877e182c415b490527401ed574 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS16015785> .
+_:Bc48fb9f9e57276b2da0b0fa788e9376e <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bc48fb9f9e57276b2da0b0fa788e9376e <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bc48fb9f9e57276b2da0b0fa788e9376e <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bc48fb9f9e57276b2da0b0fa788e9376e <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bc48fb9f9e57276b2da0b0fa788e9376e <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> .
+_:Bc48fb9f9e57276b2da0b0fa788e9376e <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003003> .
+_:Bcb2d909e5bc3304d9a0b7674ffdcc418 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bcb2d909e5bc3304d9a0b7674ffdcc418 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bcb2d909e5bc3304d9a0b7674ffdcc418 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bcb2d909e5bc3304d9a0b7674ffdcc418 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bcb2d909e5bc3304d9a0b7674ffdcc418 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> .
+_:Bcb2d909e5bc3304d9a0b7674ffdcc418 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003006> .
+_:Bce6bda32d0ccb59e31187ff7104a76d3 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bce6bda32d0ccb59e31187ff7104a76d3 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bce6bda32d0ccb59e31187ff7104a76d3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bce6bda32d0ccb59e31187ff7104a76d3 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bce6bda32d0ccb59e31187ff7104a76d3 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> .
+_:Bce6bda32d0ccb59e31187ff7104a76d3 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003001> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#relatedMatch> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS365579> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://www.w3.org/2004/02/skos/core#note> "not an Activity."^^<http://www.w3.org/2001/XMLSchema#string> .
+_:Bd17628d8e5325825efe8ccee0698946d <http://www.w3.org/2004/02/skos/core#note> "ENTROPY in PCA RDL is a SinglePropertyDimension entity"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:Bd45faecb968f21c6ec016989ab4179b8 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bd45faecb968f21c6ec016989ab4179b8 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bd45faecb968f21c6ec016989ab4179b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bd45faecb968f21c6ec016989ab4179b8 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bd45faecb968f21c6ec016989ab4179b8 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> .
+_:Bd45faecb968f21c6ec016989ab4179b8 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9711287> .
+_:Bdfcde56dfca683999f402a669b9157fe <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:Bdfcde56dfca683999f402a669b9157fe <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bdfcde56dfca683999f402a669b9157fe <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bdfcde56dfca683999f402a669b9157fe <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bdfcde56dfca683999f402a669b9157fe <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> .
+_:Bdfcde56dfca683999f402a669b9157fe <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9685097> .
+_:Bfa6bf5c397158372b18e5ea88751fb11 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bfa6bf5c397158372b18e5ea88751fb11 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bfa6bf5c397158372b18e5ea88751fb11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bfa6bf5c397158372b18e5ea88751fb11 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bfa6bf5c397158372b18e5ea88751fb11 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> .
+_:Bfa6bf5c397158372b18e5ea88751fb11 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9652292> .
+_:Bfb48c30d0e15ccac1e22e80e3a9fb7cc <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:Bfb48c30d0e15ccac1e22e80e3a9fb7cc <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bfb48c30d0e15ccac1e22e80e3a9fb7cc <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bfb48c30d0e15ccac1e22e80e3a9fb7cc <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bfb48c30d0e15ccac1e22e80e3a9fb7cc <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> .
+_:Bfb48c30d0e15ccac1e22e80e3a9fb7cc <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS327667805> .
+_:Bfb850948a240ebbff7e2b027624667c1 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bfb850948a240ebbff7e2b027624667c1 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bfb850948a240ebbff7e2b027624667c1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bfb850948a240ebbff7e2b027624667c1 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bfb850948a240ebbff7e2b027624667c1 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> .
+_:Bfb850948a240ebbff7e2b027624667c1 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9698327> .
+_:Bfc3a21d9711349ecccaf0b5edb8e2a25 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:Bfc3a21d9711349ecccaf0b5edb8e2a25 <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bfc3a21d9711349ecccaf0b5edb8e2a25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bfc3a21d9711349ecccaf0b5edb8e2a25 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bfc3a21d9711349ecccaf0b5edb8e2a25 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> .
+_:Bfc3a21d9711349ecccaf0b5edb8e2a25 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9671102> .
+_:Bfcbbcc885aea1d0ae3c87a4c5f273394 <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-7167-7321> .
+_:Bfcbbcc885aea1d0ae3c87a4c5f273394 <http://purl.org/pav/createdOn> "2021-08-31T09:00:22Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bfcbbcc885aea1d0ae3c87a4c5f273394 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bfcbbcc885aea1d0ae3c87a4c5f273394 <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bfcbbcc885aea1d0ae3c87a4c5f273394 <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> .
+_:Bfcbbcc885aea1d0ae3c87a4c5f273394 <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9653822> .
+_:Bfe06fbf3fbfe4f3c762336adceb363de <http://purl.org/pav/createdBy> <https://orcid.org/0000-0002-9888-0557> .
+_:Bfe06fbf3fbfe4f3c762336adceb363de <http://purl.org/pav/createdOn> "2022-02-22T09:43:38Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+_:Bfe06fbf3fbfe4f3c762336adceb363de <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
+_:Bfe06fbf3fbfe4f3c762336adceb363de <http://www.w3.org/2002/07/owl#annotatedProperty> <http://www.w3.org/2004/02/skos/core#closeMatch> .
+_:Bfe06fbf3fbfe4f3c762336adceb363de <http://www.w3.org/2002/07/owl#annotatedSource> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> .
+_:Bfe06fbf3fbfe4f3c762336adceb363de <http://www.w3.org/2002/07/owl#annotatedTarget> <http://data.posccaesar.org/rdl/RDS9657467> .
 <http://rds.posccaesar.org/ontology/plm/ont/process> <http://ns.ottr.xyz/0.4/status> <http://ns.ottr.xyz/0.4/incomplete> .
 <http://rds.posccaesar.org/ontology/plm/ont/process> <http://purl.org/dc/elements/1.1/contributor> <https://dblp.org/pid/227/6122.html> .
 <http://rds.posccaesar.org/ontology/plm/ont/process> <http://purl.org/dc/elements/1.1/contributor> <https://orcid.org/0000-0002-1172-478X> .
@@ -89,144 +288,312 @@
 <http://rds.posccaesar.org/ontology/plm/ont/process> <http://www.w3.org/2004/02/skos/core#changeNote> "Changed sparql endpoint."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/ont/process> <http://www.w3.org/2004/02/skos/core#changeNote> "2026-08-25: Added direct skos:definition annotations to PLM RDL resources without iof-av:naturalLanguageDefinition, using applicable rdfs:comment values."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/ont/process> <http://xmlns.com/foaf/0.1/homepage> <http://rds.posccaesar.org/ontology/plm/doc/process> .
-<http://rds.posccaesar.org/ontology/plm/ont/process-provenance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://posccaesar.org/metadata/Provenance> .
-<http://rds.posccaesar.org/ontology/plm/ont/process-provenance> <https://posccaesar.org/metadata/hasLogEntry> <https://posccaesar.org/provisioning/logentry/680810ff-0a23-4c57-a01e-e651c6dc47bb> .
-<http://rds.posccaesar.org/ontology/plm/ont/process-provenance> <https://posccaesar.org/metadata/referent> <http://rds.posccaesar.org/ontology/plm/ont/process> .
-<http://rds.posccaesar.org/ontology/plm/rdl/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> <http://www.w3.org/2000/01/rdf-schema#label> "Plant Process"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/lis14/rdl/Activity> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS16015785> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#ProcessStep'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> <http://www.w3.org/2000/01/rdf-schema#label> "Process Step"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#ProcessStep'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#UnitOperation'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/2000/01/rdf-schema#label> "Unit Operation"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:autos3463 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> .
+_:autos3463 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:autos3464 .
+_:autos3464 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> .
+_:autos3464 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:autos3465 .
+_:autos3465 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> .
+_:autos3465 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:autos3466 .
+_:autos3466 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> .
+_:autos3466 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:autos3467 .
+_:autos3467 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> .
+_:autos3467 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:autos3468 .
+_:autos3468 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> .
+_:autos3468 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:autos3462 <http://www.w3.org/2002/07/owl#unionOf> _:autos3463 .
+_:autos3462 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:autos3462 .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000002> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003002> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000003> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#UnitOperation'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> <http://www.w3.org/2000/01/rdf-schema#comment> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> <http://www.w3.org/2000/01/rdf-schema#label> "Entropy Change"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> <http://www.w3.org/2004/02/skos/core#definition> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://data.posccaesar.org/rdl/RDS365579> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#EnthalpyChange'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2000/01/rdf-schema#label> "Enthalpy Change"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003003> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#EnthalpyChange'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://data.posccaesar.org/rdl/RDS359189> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#Reaction'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2000/01/rdf-schema#label> "Reaction"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003004> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9711287> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000006> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#Reaction'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2000/01/rdf-schema#label> "Separating"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003005> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9647297> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> <http://www.w3.org/2000/01/rdf-schema#comment> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> <http://www.w3.org/2000/01/rdf-schema#label> "Containing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9653822> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> <http://www.w3.org/2004/02/skos/core#definition> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/2000/01/rdf-schema#comment> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/2000/01/rdf-schema#label> "Transporting"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9652292> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000009> <http://www.w3.org/2004/02/skos/core#definition> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#PressureChangeOfGas'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2000/01/rdf-schema#label> "Compression"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003006> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS10802134> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000010> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#PressureChangeOfGas'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#PressureChangeOfLiquid'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2000/01/rdf-schema#label> "Pumping"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000004> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003007> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9657917> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000011> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#PressureChangeOfLiquid'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#TemperatureChange'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/2000/01/rdf-schema#label> "Heating"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9666872> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000012> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#TemperatureChange'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#TemperatureChange'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2000/01/rdf-schema#label> "Cooling"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000005> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100003009> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9684422> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000013> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#TemperatureChange'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/2000/01/rdf-schema#label> "Absorbing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9698327> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000014> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/2000/01/rdf-schema#label> "Desorbing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9679517> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000017> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/2000/01/rdf-schema#label> "Gas Liquid Separation"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS10792819> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000018> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019> <http://www.w3.org/2000/01/rdf-schema#comment> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/equipment> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019> <http://www.w3.org/2000/01/rdf-schema#label> "Three Phase Separation"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000007> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000019> <http://www.w3.org/2004/02/skos/core#definition> "See OntoCAPE 'process.owl#Separation'"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> <http://www.w3.org/2000/01/rdf-schema#comment> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> <http://www.w3.org/2000/01/rdf-schema#label> "Tank Storage"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100001006> <http://www.w3.org/2000/01/rdf-schema#label> "Heat Exchanger"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000008> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS15936236> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000021> <http://www.w3.org/2004/02/skos/core#definition> "Not in OntoCAPE"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> <http://www.w3.org/2000/01/rdf-schema#comment> "Observing by touching with an object sensitive for an intended property"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> <http://www.w3.org/2000/01/rdf-schema#label> "Sensing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9654947> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004133> <http://www.w3.org/2004/02/skos/core#definition> "Observing by touching with an object sensitive for an intended property"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> <http://www.w3.org/2000/01/rdf-schema#comment> "Measuring a mass"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> <http://www.w3.org/2000/01/rdf-schema#label> "Weighing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9651302> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004134> <http://www.w3.org/2004/02/skos/core#definition> "Measuring a mass"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> <http://www.w3.org/2000/01/rdf-schema#comment> "Transforming an aspect of something in a value expressed in a unit of measure"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> <http://www.w3.org/2000/01/rdf-schema#label> "Measuring"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9661922> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004135> <http://www.w3.org/2004/02/skos/core#definition> "Transforming an aspect of something in a value expressed in a unit of measure"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> <http://www.w3.org/2000/01/rdf-schema#comment> "Joining or fastening, or linking together, often by means of something intervening."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> <http://www.w3.org/2000/01/rdf-schema#label> "Connecting"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9685322> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004136> <http://www.w3.org/2004/02/skos/core#definition> "Joining or fastening, or linking together, often by means of something intervening."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> <http://www.w3.org/2000/01/rdf-schema#comment> "Splitting by branching or separating in two parts"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> <http://www.w3.org/2000/01/rdf-schema#label> "Bifurcating"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9693287> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004137> <http://www.w3.org/2004/02/skos/core#definition> "Splitting by branching or separating in two parts"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> <http://www.w3.org/2000/01/rdf-schema#comment> "An activity that reduces size, amount, extent, or number"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> <http://www.w3.org/2000/01/rdf-schema#label> "Reducing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9656792> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004138> <http://www.w3.org/2004/02/skos/core#definition> "An activity that reduces size, amount, extent, or number"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> <http://www.w3.org/2000/01/rdf-schema#comment> "Increasing in extent, size, number, volume, or scope"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> <http://www.w3.org/2000/01/rdf-schema#label> "Expanding"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9673082> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004139> <http://www.w3.org/2004/02/skos/core#definition> "Increasing in extent, size, number, volume, or scope"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> <http://www.w3.org/2000/01/rdf-schema#comment> "Influencing by exercising restraining or directing guidance"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> <http://www.w3.org/2000/01/rdf-schema#label> "Controlling"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9685097> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004140> <http://www.w3.org/2004/02/skos/core#definition> "Influencing by exercising restraining or directing guidance"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> <http://www.w3.org/2000/01/rdf-schema#comment> "Acting by contracting, folding, swinging, or sliding so as to leave no opening."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> <http://www.w3.org/2000/01/rdf-schema#label> "Closing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS327667805> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004141> <http://www.w3.org/2004/02/skos/core#definition> "Acting by contracting, folding, swinging, or sliding so as to leave no opening."^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004142> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004142> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004142> <http://www.w3.org/2000/01/rdf-schema#label> "Opening"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004142> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> <http://www.w3.org/2000/01/rdf-schema#comment> "Sending out a signal through some carrier"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> <http://www.w3.org/2000/01/rdf-schema#label> "Transmitting"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9652247> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> <http://www.w3.org/2004/02/skos/core#definition> "Sending out a signal through some carrier"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004144> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004144> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004144> <http://www.w3.org/2000/01/rdf-schema#label> "Transmitting Optical"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004144> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004145> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004145> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004145> <http://www.w3.org/2000/01/rdf-schema#label> "Transmitting Radio Frequency"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004145> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004146> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004146> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004146> <http://www.w3.org/2000/01/rdf-schema#label> "Transmitting Analog Signal"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004146> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004147> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004147> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004147> <http://www.w3.org/2000/01/rdf-schema#label> "Transmitting Digital Signal"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004147> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004143> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> <http://www.w3.org/2000/01/rdf-schema#comment> "Acting by making firm, stable or stationary"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> <http://www.w3.org/2000/01/rdf-schema#label> "Fixing"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9671102> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004148> <http://www.w3.org/2004/02/skos/core#definition> "Acting by making firm, stable or stationary"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> <http://www.w3.org/2000/01/rdf-schema#comment> "Acting by directing, regulating, or managing toward some desirable end, course, way, or development"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> <http://www.w3.org/2000/01/rdf-schema#label> "Guiding"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9667367> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004149> <http://www.w3.org/2004/02/skos/core#definition> "Acting by directing, regulating, or managing toward some desirable end, course, way, or development"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> <http://www.w3.org/2000/01/rdf-schema#comment> "Acting by directing, ordering, or requesting to go"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> <http://www.w3.org/2000/01/rdf-schema#label> "Sending"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9654902> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004150> <http://www.w3.org/2004/02/skos/core#definition> "Acting by directing, ordering, or requesting to go"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> <http://www.w3.org/2000/01/rdf-schema#comment> "Inserting a substance into some material using some force"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> <http://www.w3.org/2000/01/rdf-schema#label> "Injecting"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9663902> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004151> <http://www.w3.org/2004/02/skos/core#definition> "Inserting a substance into some material using some force"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> <http://www.w3.org/2000/01/rdf-schema#comment> "Exhibiting to the sight or mind"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> <http://www.w3.org/2000/01/rdf-schema#label> "Displaying"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9677312> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004152> <http://www.w3.org/2004/02/skos/core#definition> "Exhibiting to the sight or mind"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> <http://www.w3.org/2000/01/rdf-schema#comment> "Blocking by obstructing, block up, or shut off by or as if by a barrier"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> <http://www.w3.org/2000/01/rdf-schema#label> "Barring"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9693827> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004153> <http://www.w3.org/2004/02/skos/core#definition> "Blocking by obstructing, block up, or shut off by or as if by a barrier"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> <http://www.w3.org/2000/01/rdf-schema#comment> "Acquiring in a passive way"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> <http://www.w3.org/2000/01/rdf-schema#label> "Receiving"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9657467> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004154> <http://www.w3.org/2004/02/skos/core#definition> "Acquiring in a passive way"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> <http://www.w3.org/2000/01/rdf-schema#comment> "Conveying energy or material"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> <http://www.w3.org/2000/01/rdf-schema#label> "Conducting"^^<http://www.w3.org/2001/XMLSchema#string> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9685862> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004155> <http://www.w3.org/2004/02/skos/core#definition> "Conveying energy or material"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> <http://www.w3.org/2000/01/rdf-schema#comment> "Turning away from a straight course of fixed direction"^^<http://www.w3.org/2001/XMLSchema#string> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://rds.posccaesar.org/ontology/plm/ont/process> .
 <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> <http://www.w3.org/2000/01/rdf-schema#label> "Deflecting"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://www.w3.org/2000/01/rdf-schema#comment> <http://www.w3.org/2000/01/rdf-schema#label> "comment"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://www.w3.org/2000/01/rdf-schema#label> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<http://www.w3.org/2000/01/rdf-schema#label> <http://www.w3.org/2000/01/rdf-schema#label> "label"^^<http://www.w3.org/2001/XMLSchema#string> .
-<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
-<http://www.w3.org/2001/XMLSchema#dateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
-<http://www.w3.org/2002/07/owl#versionInfo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<https://posccaesar.org/provisioning/logentry/680810ff-0a23-4c57-a01e-e651c6dc47bb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://posccaesar.org/metadata/log/LogEntry> .
-<https://posccaesar.org/provisioning/logentry/680810ff-0a23-4c57-a01e-e651c6dc47bb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://posccaesar.org/metadata/log/UploadLogEntry> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://rds.posccaesar.org/ontology/plm/rdl/PCA_100000001> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://data.posccaesar.org/rdl/RDS9681902> .
+<http://rds.posccaesar.org/ontology/plm/rdl/PCA_100004156> <http://www.w3.org/2004/02/skos/core#definition> "Turning away from a straight course of fixed direction"^^<http://www.w3.org/2001/XMLSchema#string> .
