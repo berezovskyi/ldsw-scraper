@@ -21,7 +21,7 @@
      xmlns:dcterms="http://purl.org/dc/terms/"
      xmlns:lis-ont="http://rds.posccaesar.org/ontology/lis14/ont/">
     <owl:Ontology rdf:about="http://rds.posccaesar.org/ontology/lis14/ont/core">
-        <owl:versionIRI rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.2"/>
+        <owl:versionIRI rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.3"/>
         <dc:rights>Copyright POSC Caesar Association</dc:rights>
         <dcterms:contributor rdf:resource="https://orcid.org/0000-0001-8076-7460"/>
         <dcterms:contributor rdf:resource="https://orcid.org/0000-0002-4174-4634"/>
@@ -39,7 +39,7 @@
         <dcterms:creator rdf:resource="https://orcid.org/0000-0002-7167-7321"/>
         <dcterms:description>The Industrial Data Ontology (IDO) is a Web Ontology Language (OWL) ontology. IDO is intended for building vocabularies and managing models which employ reference data libraries and exploit OWL DL. IDO is intended for use in all life cycle phases of industrial assets and processes.</dcterms:description>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-10</dcterms:modified>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dcterms:modified>
         <dcterms:publisher rdf:resource="https://www.posccaesar.org"/>
         <dcterms:title>Industrial Data Ontology</dcterms:title>
         <pav:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/1.0"/>
@@ -47,10 +47,11 @@
         <pav:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/3.0"/>
         <pav:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.0"/>
         <pav:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.1"/>
-        <pav:lastUpdateOn rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-04-10T16:00:00Z</pav:lastUpdateOn>
-        <pav:previousVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.1"/>
+        <pav:hasEarlierVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.2"/>
+        <pav:lastUpdateOn rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-10T16:00:00Z</pav:lastUpdateOn>
+        <pav:previousVersion rdf:resource="http://rds.posccaesar.org/ontology/lis14/ont/core/4.2"/>
         <rdfs:label>Industrial Data Ontology</rdfs:label>
-        <owl:versionInfo>4.2 FDIS proposal submitted April 2026</owl:versionInfo>
+        <owl:versionInfo>4.3 International Standard, Edition 1</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -791,7 +792,7 @@
         <rdfs:seeAlso>ISO 15926-2:2003 &apos;containment_of_individual&apos;</rdfs:seeAlso>
         <skos:example>An instrument is contained in an enclosure, a pump contains an impeller, a device is contained by a volume of inert gas, a pipeline contains a pipeline inspection gauge (pig), a tank contains fluid, a building contains rooms.</skos:example>
         <iof-av:naturalLanguageDefinition>If x &apos;contains&apos; y, then x and y are both &apos;physical object&apos; or &apos;location&apos;, and y is located entirely within x.</iof-av:naturalLanguageDefinition>
-        <iof-av:usageNote>This relation is intended to be used where an object x is located inside another object y, without implying that x is a part of y.</iof-av:usageNote>
+        <iof-av:usageNote>This relation is intended to be used where an object y is located inside another object x, without implying that y is a part of x.</iof-av:usageNote>
         <iof-av:usageNote>While a &apos;location&apos; cannot be a part of a &apos;physical object&apos; or vice versa, they may be contained by each other.</iof-av:usageNote>
     </owl:ObjectProperty>
     <owl:Axiom>
@@ -1737,12 +1738,12 @@
         <rdfs:seeAlso rdf:resource="http://rds.posccaesar.org/ontology/lis14/rdl/implementedBy"/>
         <skos:example>In a design study, candidate compressor models from different vendors are each asserted to implement the specified compressor C-201, to evaluate which candidates satisfy the design requirements.</skos:example>
         <skos:example>The ASME pumps with serial numbers 457636 and 457711 implement (have been installed as) the P-101 pump described in the specification.</skos:example>
-        <skos:scopeNote>The &apos;implements&apos; relation is central to the intended use of IDO. It allows for a record of concrete individuals corresponding to specified individuals — whether through physical installation over time, or through analytical association in a design case. Typically, a serial-numbered physical artefact is installed as the counterpart of a &quot;specification&quot; individual (a &quot;tag&quot;) at one time, and later replaced with another serial-numbered physical artefact; alternatively, candidate objects may be associated with specifications for the purpose of simulation or case evaluation. The &apos;implements&apos; relation carries semantic restrictions only to ensure no object is both Actual and Specified. No further constraints are given, to allow &apos;implements&apos; relationships even where restrictions on the specification object are inconsistent with those on the implementing object.</skos:scopeNote>
-        <iof-av:explanatoryNote>The domain and range restrictions to disjunct classes &apos;actual&apos; and &apos;specified&apos; prevent chains of &apos;implements&apos; relationships.</iof-av:explanatoryNote>
+        <skos:scopeNote>The &apos;implements&apos; relation is central to the intended use of IDO. It allows for a record of concrete individuals corresponding to specified individuals -- whether through physical installation over time, or through analytical association in a design case. Typically, a serial-numbered physical artefact is installed as the counterpart of a &quot;specification&quot; individual (a &quot;tag&quot;) at one time, and later replaced with another serial-numbered physical artefact; alternatively, candidate objects may be associated with specifications for the purpose of simulation or case evaluation. The &apos;implements&apos; relation carries semantic restrictions only to ensure no object is both Actual and Specified. No further constraints are given, to allow &apos;implements&apos; relationships even where restrictions on the specification object are inconsistent with those on the implementing object.</skos:scopeNote>
+        <iof-av:explanatoryNote>The domain and range restrictions to disjoint classes &apos;actual&apos; and &apos;specified&apos; prevent chains of &apos;implements&apos; relationships.</iof-av:explanatoryNote>
         <iof-av:naturalLanguageDefinition>If x &apos;implements&apos; y, then x is an &apos;actual&apos; entity, y is a &apos;specified&apos; entity, and x is asserted to correspond to y as its concrete realization for a given period of time or in a given analytical context.</iof-av:naturalLanguageDefinition>
-        <iof-av:usageNote>&apos;implements&apos; records that a concrete individual (classified as &apos;actual&apos;) corresponds to an individual in the asset specification (classified as &apos;specified&apos;). This correspondence may be physical — as when a serial-numbered artefact is installed at a tag position — or analytical, as when a candidate object is evaluated against a specification in a design simulation. Because OWL DL lacks temporal indexing, the relation is defined atemporally: it does not encode when or whether a physical installation occurred.</iof-av:usageNote>
+        <iof-av:usageNote>&apos;implements&apos; records that a concrete individual (classified as &apos;actual&apos;) corresponds to an individual in the asset specification (classified as &apos;specified&apos;). This correspondence may be physical -- as when a serial-numbered artefact is installed at a tag position -- or analytical, as when a candidate object is evaluated against a specification in a design simulation. Because OWL DL lacks temporal indexing, the relation is defined atemporally: it does not encode when or whether a physical installation occurred.</iof-av:usageNote>
         <iof-av:usageNote>An asset model with &apos;implements&apos; relationships supports compatibility checks for implementing objects, to uncover possible violations of requirements. This requires a transformation of the asset model, as follows: replace each &apos;implements&apos;/&apos;implementedBy&apos; relationship with identity (owl:sameAs) and replace classifications as &apos;specified&apos; or &apos;actual&apos; with just &apos;object&apos; for the participant individuals. Any semantic inconsistency between the specified object and the implementing object may then be discovered by OWL reasoning.</iof-av:usageNote>
-        <iof-av:usageNote>In process design, &apos;implements&apos; may be used to associate a candidate object with a specification for the purpose of case analysis (e.g., simulating six design cases). In this use, the relation expresses analytical correspondence — the candidate is evaluated as-if it were the installed counterpart — without implying that physical deployment has occurred.</iof-av:usageNote>
+        <iof-av:usageNote>In process design, &apos;implements&apos; may be used to associate a candidate object with a specification for the purpose of case analysis (e.g., simulating six design cases). In this use, the relation expresses analytical correspondence -- the candidate is evaluated as-if it were the installed counterpart -- without implying that physical deployment has occurred.</iof-av:usageNote>
         <iof-av:usageNote>The mechanism for checking requirement consistency on &apos;implements&apos; relationships must be implemented as a transformation that is external to the OWL ontology.</iof-av:usageNote>
         <iof-av:usageNote>When &apos;implements&apos; is used to record physical installation, the period of correspondence should be recorded using OWL annotations on the relation instance, or through a detailed representation using &apos;role&apos;. This enables prescriptive objects to be matched with installed objects for selected points or periods in time.</iof-av:usageNote>
     </owl:ObjectProperty>
@@ -1797,7 +1798,7 @@
         <rdfs:seeAlso rdf:resource="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#generic-location"/>
         <rdfs:seeAlso>ISO 15926-2:2003 &apos;relative_location&apos;</rdfs:seeAlso>
         <skos:example>An outlet is below an inlet, a door is inside an opening, a motor is inside an enclosure.</skos:example>
-        <iof-av:naturalLanguageDefinition>If x is &apos;located relative to&apos; y, then x and y are &apos;object&apos;s with location in space.</iof-av:naturalLanguageDefinition>
+        <iof-av:naturalLanguageDefinition>If x is &apos;located relative to&apos; y, then x and y are &apos;objects&apos;,and x has a location in space relative to y.</iof-av:naturalLanguageDefinition>
         <iof-av:usageNote>This relation is &quot;abstract&quot; (in the object-orientation sense of the word) in that it serves only as a parent relation to specialized relations of relative location.</iof-av:usageNote>
     </owl:ObjectProperty>
     <owl:Axiom>
@@ -2367,7 +2368,7 @@
         <skos:example>The measured datum &quot;55 degrees Celsius&quot; has &quot;55&quot; as literal value.</skos:example>
         <iof-av:naturalLanguageDefinition>If x &apos;datum value&apos; y, then x is a &apos;quality datum&apos;, and y is the literal value of x.</iof-av:naturalLanguageDefinition>
         <iof-av:usageNote>A literal value is uninterpreted. Provide a unit of measure, or other category, for a &apos;quality datum&apos; to be interpretable.</iof-av:usageNote>
-        <iof-av:usageNote>For numeric non-integer values, the recommended data type is xsd:float.</iof-av:usageNote>
+        <iof-av:usageNote>For numeric non-integer values, xsd:double (or xsd:decimal where exact decimal representation is required) is recommended.</iof-av:usageNote>
     </owl:DatatypeProperty>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://rds.posccaesar.org/ontology/lis14/rdl/datumValue"/>
@@ -2455,7 +2456,7 @@
         <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/prov#Activity"/>
         <rdfs:seeAlso>ISO 15926-2:2003 &apos;activity&apos;</rdfs:seeAlso>
         <skos:example>A pumping, an inspection, a report writing, a fastening (the activity of a bolt in holding two pieces together).</skos:example>
-        <skos:scopeNote>An &apos;activity&apos; may have temporal gaps. For example, intermittent operation of a heater over a week may be represented by a single &apos;activity&apos; individual; it will occupy a non-connected &apos;interval region&apos;. The details of each connected activity part (“singular activities”) may be modelled by relating the activity to &apos;interval&apos; individuals.</skos:scopeNote>
+        <skos:scopeNote>An &apos;activity&apos; may have temporal gaps. For example, intermittent operation of a heater over a week may be represented by a single &apos;activity&apos; individual; it will occupy a non-connected &apos;interval region&apos;. The details of each connected activity part (&quot;singular activities&quot;) may be modelled by relating the activity to &apos;interval&apos; individuals.</skos:scopeNote>
         <iof-av:naturalLanguageDefinition>A temporal entity in which one or more physical objects participate.</iof-av:naturalLanguageDefinition>
     </owl:Class>
     <owl:Axiom>
@@ -2893,7 +2894,7 @@
         <rdfs:seeAlso>ISO 15926-2:2003 &apos;spatial_location&apos;</rdfs:seeAlso>
         <skos:example>An outdoor plant area, an opening in a wall, the space inside an enclosure</skos:example>
         <iof-av:naturalLanguageDefinition>An object that is a region in space.</iof-av:naturalLanguageDefinition>
-        <iof-av:usageNote>IDO is an anthropocentric ontology in the sense that it disregards complexities of the deep theories of the physical sciences that have only negligible impact at the standard industrial scale. For example, this means ignoring cosmological effects on the average industry and adopting a geocentric model of the universe where there exists a commonly agreed upon stationary earthly “spatial reference system”.</iof-av:usageNote>
+        <iof-av:usageNote>IDO is an anthropocentric ontology in the sense that it disregards complexities of the deep theories of the physical sciences that have only negligible impact at the standard industrial scale. For example, this means ignoring cosmological effects on the average industry and adopting a geocentric model of the universe where there exists a commonly agreed upon stationary earthly &quot;spatial reference system&quot;.</iof-av:usageNote>
     </owl:Class>
     
 
@@ -2961,7 +2962,7 @@
         <rdfs:seeAlso>ISO 15926-2:2003 &apos;class_of_organization&apos;</rdfs:seeAlso>
         <skos:example>A standards body, a service team, a workgroup, a company</skos:example>
         <iof-av:adaptedFrom rdf:resource="https://spec.industrialontologies.org/ontology/core/Core/Organization"/>
-        <iof-av:naturalLanguageDefinition>An object comprising one or more persons who identify by some name and pursue a common set of plans and objectives.</iof-av:naturalLanguageDefinition>
+        <iof-av:naturalLanguageDefinition>An object that is identified by some name and is comprised of one or more persons who pursue a common set of plans and objectives.</iof-av:naturalLanguageDefinition>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://rds.posccaesar.org/ontology/lis14/rdl/Organization"/>
@@ -3044,7 +3045,7 @@
         <rdfs:seeAlso>ISO 15926-2:2003 &apos;physical_object&apos;</rdfs:seeAlso>
         <skos:example>A wall, a fluid stream, a welder, a printed manual, a seafloor.</skos:example>
         <iof-av:naturalLanguageDefinition>An object that occupies space and possesses mass.</iof-av:naturalLanguageDefinition>
-        <iof-av:usageNote>Installed software is considered a physical object.</iof-av:usageNote>
+        <iof-av:usageNote>Installed software, as a concretized information object, is considered a physical object.</iof-av:usageNote>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"/>
@@ -3056,7 +3057,7 @@
         <owl:annotatedSource rdf:resource="http://rds.posccaesar.org/ontology/lis14/rdl/PhysicalObject"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#seeAlso"/>
         <owl:annotatedTarget>ISO 15926-2:2003 &apos;physical_object&apos;</owl:annotatedTarget>
-        <iof-av:explanatoryNote>IDO asserts that &apos;physical object&apos; and &apos;activity&apos; are disjunct classes. In contrast to this, and according to a 4D approach, ISO 15926-2:2003, p. 26, states that &quot;physical_object and activity are not mutually exclusive. A possible_individual can be both&quot;.</iof-av:explanatoryNote>
+        <iof-av:explanatoryNote>IDO asserts that &apos;physical object&apos; and &apos;activity&apos; are disjoint classes. In contrast to this, and according to a 4D approach, ISO 15926-2:2003, p. 26, states that &quot;physical_object and activity are not mutually exclusive. A possible_individual can be both&quot;.</iof-av:explanatoryNote>
     </owl:Axiom>
     
 
