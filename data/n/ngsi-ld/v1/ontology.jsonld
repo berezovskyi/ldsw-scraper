@@ -1,0 +1,1056 @@
+[
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ContinuousTime",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#StateProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ContinuousValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#StateProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ContinuousValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#State"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#CoordinateBasedLocation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LocationProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LocationProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#DiscreteTime",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#StateProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:autos1"
+      }
+    ]
+  },
+  {
+    "@id": "_:autos1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ContinuousValue"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#DiscreteValue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#DiscreteValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#State"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#GeoProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#CoordinateBasedLocation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Geometry"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Geometry",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#GraphBasedLocation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LocationRelationship"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LocationRelationship",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Instantaneous",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Instantaneous"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:autos4"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:autos7"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#MeasurementProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Instantaneous"
+      }
+    ]
+  },
+  {
+    "@id": "_:autos4",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      },
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      },
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value"
+      }
+    ]
+  },
+  {
+    "@id": "_:autos7",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#SemiStatic",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#SemiStatic"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#SetBasedLocation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LocationRelationship"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Static",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Static"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#connectsTo",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#TransitiveProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#GraphBasedLocation"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#propertyChainAxiom": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#connectsTo"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObject"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObject",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasDirectPart",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasPart"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#propertyChainAxiom": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasDirectPart"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObject"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasPart",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#TransitiveProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#propertyChainAxiom": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasPart"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObject"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasMeasure",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#MeasurementProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Measurement"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Measurement",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObservationZone",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LocationRelationship"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:autos14"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#propertyChainAxiom": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObservationZone"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObject"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:autos14",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Zone"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Zone",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasOpertationZone",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LocationRelationship"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:autos19"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#propertyChainAxiom": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasOpertationZone"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObject"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:autos19",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Zone"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasState",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#StateProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#State"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#State",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#isContainedIn",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#TransitiveProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#SetBasedLocation"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#propertyChainAxiom": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#isContainedIn"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObject"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#isNodeOfGraph",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Graph"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#propertyChainAxiom": [
+      {
+        "@list": [
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#isNodeOfGraph"
+          },
+          {
+            "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#isSubGraphOf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Graph",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#isSubGraphOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#TransitiveProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Graph"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Graph"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#location",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#GeoProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#observationSpace",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#GeoProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#operationSpace",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#GeoProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ListRelationship",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Relationship"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#VectorValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#VectorValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Value"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#TemporalProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#createdAt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#TemporalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasValueList",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ListProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ListProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#VectorValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasObjectList",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ListRelationship"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasVocab",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#VocabProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#VocabProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#hasJson",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#JsonProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#JsonProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Property"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#modifiedAt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#TemporalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#observedAt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#TemporalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#deletedAt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#TemporalProperty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#unitCode",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#LineString",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Geometry"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Mobile",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:autos30"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "_:autos30",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#location"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#allValuesFrom": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Instantaneous"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Movable",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:autos31"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "_:autos31",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#location"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#allValuesFrom": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#SemiStatic"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Point",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Geometry"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Polygon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Geometry"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#ScalarValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#VectorValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Stationary",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:autos32"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Entity"
+      }
+    ]
+  },
+  {
+    "@id": "_:autos32",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#location"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#allValuesFrom": [
+      {
+        "@id": "https://uri.etsi.org/ngsi-ld/v1/ontology#Static"
+      }
+    ]
+  }
+]
