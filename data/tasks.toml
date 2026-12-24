@@ -619,6 +619,12 @@ uri = "http://www.w3.org/2002/07/owl#"
 path = "w3c/owl"
 
 [[tasks]]
-type = "conneg"
+type = "exact"
 uri = "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld"
-path = "ngsi-ld/ngsi-ld-core-context"
+path = "ngsi-ld/ngsi-ld-core-context.jsonld"
+accept = "application/ld+json"
+
+[[tasks]]
+type = "conneg"
+uri = "https://uri.etsi.org/ngsi-ld/v1/ontology"
+path = "ngsi-ld/v1/ontology"
